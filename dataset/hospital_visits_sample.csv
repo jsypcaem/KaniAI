@@ -1,0 +1,1001 @@
+visit_id,patient_id,facility_type,arrival_datetime,arrival_mode,chief_complaint,symptom_list,symptom_duration,symptom_onset_pattern,pain_score,communication_barrier_flag,intoxication_flag,suspected_system,season,day_of_week,shift,repeat_visit_flag
+V00033407,P0007912,UrgentCare,2024-07-11 10:50,Private Car,High blood pressure,high blood pressure; SOB; palpitations,3 days,Constant,4,No,No,Cardiovascular,Summer,Thursday,Morning,No
+V00000008,P0000002,ER,2024-10-10 18:56,Ambulance,Leg swelling,leg swelling; dizziness; chest pressure; palpitations,4 days,Sudden,6,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00029591,P0007020,UrgentCare,2024-01-19 23:09,Private Car,Chest discomfort,chest discomfort; SOB; dizziness; chest pressure,4 days,Sudden,6,No,No,Cardiovascular,Winter,Friday,Night,Yes
+V00041024,P0009716,ER,2024-04-20 13:30,Ambulance,COVID symptoms,covid symptoms; chills; malaise,2 days,Constant,2,No,No,Infectious,Spring,Saturday,Morning,Yes
+V00025074,P0005931,UrgentCare,2024-04-05 06:56,Ambulance,Leg swelling,leg swelling; SOB; palpitations; edema; chest pressure,1 days,Sudden,7,No,No,Cardiovascular,Spring,Friday,Night,Yes
+V00014378,P0003408,ER,2024-10-03 12:37,Ambulance,Wheezing,wheezing; sputum; fever,2 days,Gradual,6,No,No,Respiratory,Fall,Thursday,Morning,Yes
+V00018198,P0004317,UrgentCare,2024-04-12 08:41,Public Transport,Blood in stool,blood in stool; bloating; nausea,6 weeks,Progressive,4,No,No,Gastrointestinal,Spring,Friday,Morning,Yes
+V00038520,P0009119,OPD,2024-01-09 07:41,Private Car,Follow-up visit,follow-up visit; check-up; screening; asymptomatic,44 weeks,Gradual,2,No,No,General,Winter,Tuesday,Morning,Yes
+V00009842,P0002322,UrgentCare,2024-10-22 08:59,Public Transport,Headache,headache; numbness; confusion; headache; weakness,4 weeks,Gradual,3,No,No,Neurological,Fall,Tuesday,Morning,Yes
+V00026177,P0006204,UrgentCare,2024-01-20 08:46,Public Transport,Fracture,fracture; pain; deformity; swelling,1 days,Sudden,6,No,No,Trauma,Winter,Saturday,Morning,Yes
+V00000652,P0000162,ER,2024-07-13 18:53,Ambulance,Leg swelling,leg swelling; edema; palpitations; chest pressure; dizziness,2 days,Sudden,5,No,No,Cardiovascular,Summer,Saturday,Evening,Yes
+V00011528,P0002734,UrgentCare,2024-10-23 08:39,Public Transport,Agitation,agitation; insomnia; panic; anxiety,34 weeks,Gradual,0,Yes,No,Mental Health,Fall,Wednesday,Morning,No
+V00015394,P0003662,OPD,2024-10-06 08:10,Private Car,Panic attack,panic attack; insomnia; fatigue,2 weeks,Intermittent,0,No,No,Mental Health,Fall,Sunday,Morning,Yes
+V00013540,P0003200,ER,2024-01-16 09:20,Ambulance,Shortness of breath,shortness of breath; dyspnea; fever; cough; wheezing,5 days,Gradual,7,No,No,Respiratory,Winter,Tuesday,Morning,Yes
+V00026668,P0006329,OPD,2024-01-07 21:51,Public Transport,Routine examination,routine examination; screening; check-up,34 weeks,Gradual,0,No,No,General,Winter,Sunday,Evening,Yes
+V00023478,P0005556,UrgentCare,2024-04-02 19:57,Ambulance,Chest congestion,chest congestion; dyspnea; wheezing,3 days,Intermittent,3,No,No,Respiratory,Spring,Tuesday,Evening,Yes
+V00005719,P0001355,ER,2024-04-12 02:53,Ambulance,Fever,fever; malaise; chills; fever; body aches,1 days,Gradual,1,Yes,Yes,Infectious,Spring,Friday,Night,Yes
+V00027061,P0006419,ER,2024-10-11 19:11,Ambulance,Laceration,laceration; bruising; deformity; swelling,1 days,Sudden,7,Yes,No,Trauma,Fall,Friday,Evening,Yes
+V00009385,P0002212,UrgentCare,2024-10-17 17:18,Private Car,Lab results review,lab results review; check-up; follow-up,29 weeks,Gradual,1,No,No,General,Fall,Thursday,Evening,Yes
+V00037922,P0008975,UrgentCare,2024-07-23 20:39,Public Transport,Palpitations,palpitations; palpitations; SOB; chest pressure; edema,6 days,Progressive,6,No,No,Cardiovascular,Summer,Tuesday,Evening,Yes
+V00025441,P0006016,UrgentCare,2024-10-26 11:10,Public Transport,Anxiety,anxiety; fatigue; anxiety; panic,50 weeks,Intermittent,3,No,No,Mental Health,Fall,Saturday,Morning,Yes
+V00001006,P0000248,UrgentCare,2024-04-23 13:36,Private Car,Constipation,constipation; nausea; bloating; vomiting,2 weeks,Sudden,4,No,No,Gastrointestinal,Spring,Tuesday,Morning,Yes
+V00022228,P0005278,UrgentCare,2024-04-24 12:01,Private Car,High blood pressure,high blood pressure; palpitations; chest pressure,5 days,Sudden,4,No,No,Cardiovascular,Spring,Wednesday,Morning,No
+V00018645,P0004419,OPD,2024-10-19 16:18,Public Transport,Frequent urination,frequent urination; fatigue; polyuria; thirst; heat intolerance,13 weeks,Gradual,2,No,No,Endocrine,Fall,Saturday,Evening,Yes
+V00013083,P0003091,ER,2024-10-30 12:32,Private Car,Night sweats,night sweats; body aches; sweats,7 days,Gradual,0,No,No,Infectious,Fall,Wednesday,Morning,No
+V00004179,P0000997,ER,2024-07-09 06:53,Ambulance,Motor vehicle accident,motor vehicle accident; swelling; bruising,4 hours,Sudden,9,No,No,Trauma,Summer,Tuesday,Night,Yes
+V00002005,P0000486,OPD,2024-07-11 14:27,Private Car,Anxiety,anxiety; anxiety; panic; sadness; fatigue,28 weeks,Progressive,1,No,No,Mental Health,Summer,Thursday,Morning,Yes
+V00013049,P0003083,UrgentCare,2024-10-19 08:15,Private Car,Wheezing,wheezing; wheezing; cough; sputum; fever,3 weeks,Intermittent,4,No,No,Respiratory,Fall,Saturday,Morning,Yes
+V00023392,P0005535,ER,2024-07-14 15:22,Ambulance,Excessive thirst,excessive thirst; weight change; thirst; fatigue,29 weeks,Constant,0,No,No,Endocrine,Summer,Sunday,Evening,Yes
+V00041730,P0009886,ER,2024-07-11 15:21,Private Car,Chest pain,chest pain; edema; dizziness,6 days,Sudden,5,No,No,Cardiovascular,Summer,Thursday,Evening,No
+V00033346,P0007897,ER,2024-04-28 02:55,Ambulance,Back pain,back pain; stiffness; tenderness,1 days,Intermittent,8,No,No,Musculoskeletal,Spring,Sunday,Night,No
+V00026976,P0006403,ER,2024-07-29 21:07,Public Transport,Blood in stool,blood in stool; vomiting; diarrhea; bloating; nausea,11 weeks,Gradual,4,Yes,No,Gastrointestinal,Summer,Monday,Evening,Yes
+V00008476,P0001995,UrgentCare,2024-10-13 10:33,Walk-in,Laceration,laceration; pain; swelling; bruising; deformity,2 days,Constant,8,No,No,Trauma,Fall,Sunday,Morning,Yes
+V00037590,P0008895,UrgentCare,2024-07-12 08:12,Private Car,Shortness of breath,shortness of breath; palpitations; chest pressure; dizziness,6 days,Sudden,6,No,No,Cardiovascular,Summer,Friday,Morning,Yes
+V00005190,P0001236,OPD,2024-04-21 13:38,Public Transport,Vaccination,vaccination; follow-up; routine; asymptomatic; check-up,3 weeks,Sudden,0,No,No,General,Spring,Sunday,Morning,No
+V00031311,P0007425,OPD,2024-04-07 18:35,Private Car,Heat intolerance,heat intolerance; polyuria; fatigue; thirst; heat intolerance,49 weeks,Sudden,0,No,No,Endocrine,Spring,Sunday,Evening,Yes
+V00031326,P0007428,UrgentCare,2024-07-19 12:10,Private Car,Numbness,numbness; tremor; headache,5 weeks,Gradual,3,No,No,Neurological,Summer,Friday,Morning,Yes
+V00012478,P0002954,OPD,2024-10-22 06:33,Public Transport,Fatigue,fatigue; thirst; fatigue; polyuria,15 weeks,Gradual,2,No,No,Endocrine,Fall,Tuesday,Night,Yes
+V00038658,P0009155,OPD,2024-01-21 01:41,Public Transport,Numbness,numbness; confusion; numbness,11 weeks,Progressive,4,No,Yes,Neurological,Winter,Sunday,Night,Yes
+V00010172,P0002405,ER,2024-10-11 10:44,Private Car,Muscle pain,muscle pain; limited ROM; swelling; stiffness,3 days,Intermittent,10,No,No,Musculoskeletal,Fall,Friday,Morning,Yes
+V00007338,P0001732,UrgentCare,2024-04-22 21:39,Private Car,Chest discomfort,chest discomfort; chest pressure; palpitations; dizziness,5 days,Sudden,4,Yes,No,Cardiovascular,Spring,Monday,Evening,No
+V00014020,P0003312,OPD,2024-01-22 08:18,Ambulance,Laceration,laceration; pain; swelling; bleeding,5 days,Sudden,10,No,No,Trauma,Winter,Monday,Morning,Yes
+V00033985,P0008051,OPD,2024-07-26 13:29,Ambulance,Fall,fall; bleeding; bruising; pain,7 days,Gradual,9,No,No,Trauma,Summer,Friday,Morning,Yes
+V00000315,P0000082,ER,2024-10-09 12:26,Private Car,Chills,chills; chills; sweats; fever; malaise,4 days,Sudden,2,No,No,Infectious,Fall,Wednesday,Morning,No
+V00030694,P0007273,OPD,2024-04-23 13:49,Public Transport,Night sweats,night sweats; sweats; fever; body aches,3 days,Gradual,0,No,No,Infectious,Spring,Tuesday,Morning,Yes
+V00006811,P0001609,ER,2024-04-02 10:13,Ambulance,Infection,infection; fever; sweats; chills,4 days,Gradual,1,No,Yes,Infectious,Spring,Tuesday,Morning,Yes
+V00011147,P0002645,ER,2024-10-22 14:27,Ambulance,Chest discomfort,chest discomfort; dizziness; edema; chest pressure; palpitations,4 days,Progressive,7,No,No,Cardiovascular,Fall,Tuesday,Morning,Yes
+V00028831,P0006832,UrgentCare,2024-04-29 15:10,Private Car,Sleep problems,sleep problems; fatigue; panic; anxiety,13 weeks,Constant,2,No,No,Mental Health,Spring,Monday,Evening,Yes
+V00025255,P0005969,UrgentCare,2024-07-24 13:07,Public Transport,Chills,chills; sweats; body aches,3 days,Sudden,2,No,Yes,Infectious,Summer,Wednesday,Morning,Yes
+V00014751,P0003507,UrgentCare,2024-07-11 05:20,Public Transport,Tremor,tremor; tremor; numbness; weakness; confusion,4 days,Intermittent,5,No,No,Neurological,Summer,Thursday,Night,No
+V00033610,P0007958,UrgentCare,2024-01-02 15:05,Private Car,Nausea,nausea; nausea; bloating; vomiting; diarrhea,11 weeks,Sudden,6,No,No,Gastrointestinal,Winter,Tuesday,Evening,Yes
+V00036291,P0008590,ER,2024-04-22 10:56,Ambulance,Motor vehicle accident,motor vehicle accident; swelling; pain; bruising; deformity,4 hours,Sudden,8,No,No,Trauma,Spring,Monday,Morning,Yes
+V00023312,P0005510,UrgentCare,2024-04-29 09:06,Private Car,Weight gain,weight gain; heat intolerance; thirst,50 weeks,Progressive,1,No,No,Endocrine,Spring,Monday,Morning,Yes
+V00000323,P0000084,ER,2024-10-16 13:19,Walk-in,Laceration,laceration; bruising; deformity; bleeding; pain,5 days,Sudden,10,No,No,Trauma,Fall,Wednesday,Morning,Yes
+V00029833,P0007074,OPD,2024-10-26 16:39,Public Transport,Weight gain,weight gain; thirst; heat intolerance,43 weeks,Intermittent,1,No,No,Endocrine,Fall,Saturday,Evening,No
+V00015042,P0003578,UrgentCare,2024-07-12 17:04,Private Car,Chest congestion,chest congestion; sputum; dyspnea; fever; wheezing,3 weeks,Gradual,7,No,No,Respiratory,Summer,Friday,Evening,No
+V00035922,P0008506,UrgentCare,2024-10-10 20:28,Public Transport,High blood pressure,high blood pressure; palpitations; edema; SOB; chest pressure,3 days,Gradual,4,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00016717,P0003972,OPD,2024-07-09 11:45,Walk-in,Weight gain,weight gain; polyuria; thirst; fatigue,43 weeks,Constant,3,No,No,Endocrine,Summer,Tuesday,Morning,No
+V00011452,P0002714,ER,2024-10-11 07:52,Ambulance,Knee pain,knee pain; swelling; pain; stiffness; limited ROM,7 weeks,Gradual,9,No,No,Musculoskeletal,Fall,Friday,Morning,Yes
+V00033807,P0008004,ER,2024-07-20 08:01,Ambulance,Chest discomfort,chest discomfort; edema; SOB,2 days,Sudden,5,No,No,Cardiovascular,Summer,Saturday,Morning,No
+V00036833,P0008715,ER,2024-07-23 16:57,Ambulance,Panic attack,panic attack; sadness; fatigue; insomnia; anxiety,12 weeks,Sudden,2,No,No,Mental Health,Summer,Tuesday,Evening,No
+V00031943,P0007572,ER,2024-07-24 07:37,Private Car,Shortness of breath,shortness of breath; fever; cough; wheezing; sputum,7 days,Intermittent,7,Yes,No,Respiratory,Summer,Wednesday,Morning,No
+V00018986,P0004495,OPD,2024-01-02 14:32,Private Car,Panic attack,panic attack; panic; sadness; insomnia; anxiety,17 weeks,Sudden,2,No,No,Mental Health,Winter,Tuesday,Morning,Yes
+V00024647,P0005830,OPD,2024-01-16 09:52,Walk-in,Sleep problems,sleep problems; sadness; panic; anxiety,9 weeks,Intermittent,1,No,No,Mental Health,Winter,Tuesday,Morning,Yes
+V00000217,P0000057,OPD,2024-04-17 08:37,Private Car,Panic attack,panic attack; insomnia; panic,37 weeks,Progressive,1,No,No,Mental Health,Spring,Wednesday,Morning,No
+V00030497,P0007228,ER,2024-10-30 19:01,Ambulance,Difficulty speaking,difficulty speaking; confusion; tremor; numbness; headache,2 weeks,Intermittent,5,No,No,Neurological,Fall,Wednesday,Evening,Yes
+V00007721,P0001825,UrgentCare,2024-01-01 12:33,Ambulance,Panic attack,panic attack; fatigue; sadness; anxiety,34 weeks,Constant,1,No,No,Mental Health,Winter,Monday,Morning,Yes
+V00008890,P0002094,UrgentCare,2024-01-17 13:37,Private Car,Injury,injury; stiffness; tenderness; swelling; pain,2 days,Sudden,7,No,No,Musculoskeletal,Winter,Wednesday,Morning,Yes
+V00018514,P0004390,ER,2024-07-24 12:40,Ambulance,Constipation,constipation; bloating; diarrhea; pain,2 weeks,Sudden,7,No,No,Gastrointestinal,Summer,Wednesday,Morning,Yes
+V00007558,P0001788,ER,2024-10-03 21:44,Private Car,Medication refill,medication refill; screening; follow-up; check-up; routine,23 weeks,Gradual,3,No,No,General,Fall,Thursday,Evening,Yes
+V00038499,P0009113,ER,2024-07-30 21:56,Private Car,Chest pain,chest pain; edema; dizziness; SOB,7 days,Sudden,3,No,No,Cardiovascular,Summer,Tuesday,Evening,Yes
+V00035486,P0008406,ER,2024-07-23 15:47,Ambulance,Numbness,numbness; confusion; numbness; weakness; headache,6 weeks,Sudden,2,No,No,Neurological,Summer,Tuesday,Evening,Yes
+V00031860,P0007554,OPD,2024-07-16 05:03,Walk-in,Excessive thirst,excessive thirst; fatigue; polyuria; thirst; heat intolerance,32 weeks,Constant,3,No,No,Endocrine,Summer,Tuesday,Night,No
+V00021930,P0005205,OPD,2024-01-26 12:55,Private Car,Sleep problems,sleep problems; panic; fatigue,49 weeks,Gradual,2,No,No,Mental Health,Winter,Friday,Morning,No
+V00027652,P0006553,ER,2024-04-01 05:35,Public Transport,Lab results review,lab results review; screening; routine; check-up,4 weeks,Intermittent,1,No,No,General,Spring,Monday,Night,No
+V00020358,P0004825,OPD,2024-07-21 06:20,Private Car,COVID symptoms,covid symptoms; body aches; fever,6 days,Progressive,2,No,No,Infectious,Summer,Sunday,Night,Yes
+V00019850,P0004698,ER,2024-04-14 21:44,Ambulance,Follow-up visit,follow-up visit; asymptomatic; check-up,36 weeks,Sudden,1,No,No,General,Spring,Sunday,Evening,Yes
+V00016251,P0003867,UrgentCare,2024-01-11 07:28,Public Transport,Shortness of breath,shortness of breath; dizziness; chest pressure,4 days,Gradual,5,No,No,Cardiovascular,Winter,Thursday,Morning,Yes
+V00001279,P0000307,OPD,2024-01-25 02:54,Private Car,Fever and cough,fever and cough; cough; sputum; wheezing; fever,5 days,Gradual,1,No,No,Respiratory,Winter,Thursday,Night,No
+V00017972,P0004260,OPD,2024-07-16 09:36,Private Car,Shortness of breath,shortness of breath; SOB; dizziness,2 days,Intermittent,4,No,No,Cardiovascular,Summer,Tuesday,Morning,Yes
+V00039267,P0009304,UrgentCare,2024-07-11 06:08,Ambulance,Weight loss,weight loss; polyuria; thirst; fatigue; heat intolerance,49 weeks,Intermittent,2,No,No,Endocrine,Summer,Thursday,Night,Yes
+V00023340,P0005520,UrgentCare,2024-07-07 17:58,Walk-in,Excessive thirst,excessive thirst; heat intolerance; polyuria,2 weeks,Progressive,0,No,No,Endocrine,Summer,Sunday,Evening,Yes
+V00000963,P0000239,ER,2024-01-23 16:33,Public Transport,Cough,cough; sputum; fever; dyspnea,2 weeks,Intermittent,3,No,No,Respiratory,Winter,Tuesday,Evening,Yes
+V00030687,P0007271,UrgentCare,2024-04-30 09:39,Public Transport,Dizziness,dizziness; weakness; numbness,1 days,Intermittent,4,No,No,Neurological,Spring,Tuesday,Morning,Yes
+V00025701,P0006081,UrgentCare,2024-04-13 07:07,Private Car,Dizziness,dizziness; headache; numbness; confusion; weakness,2 weeks,Gradual,4,No,No,Neurological,Spring,Saturday,Morning,No
+V00004242,P0001013,ER,2024-04-18 10:21,Ambulance,Joint pain,joint pain; pain; limited ROM; tenderness,6 days,Gradual,7,No,No,Musculoskeletal,Spring,Thursday,Morning,Yes
+V00022285,P0005292,UrgentCare,2024-07-10 05:19,Walk-in,Nausea,nausea; bloating; pain,6 weeks,Progressive,5,Yes,No,Gastrointestinal,Summer,Wednesday,Night,Yes
+V00032150,P0007619,OPD,2024-04-30 09:52,Public Transport,Cough,cough; wheezing; dyspnea; cough,5 weeks,Sudden,2,No,No,Respiratory,Spring,Tuesday,Morning,No
+V00019206,P0004542,UrgentCare,2024-04-20 16:15,Ambulance,Laceration,laceration; deformity; bruising; bleeding; swelling,6 days,Progressive,10,No,No,Trauma,Spring,Saturday,Evening,Yes
+V00034659,P0008208,UrgentCare,2024-10-12 09:25,Private Car,Abdominal pain,abdominal pain; pain; vomiting; bloating,6 days,Progressive,6,No,No,Gastrointestinal,Fall,Saturday,Morning,Yes
+V00012236,P0002897,UrgentCare,2024-10-31 09:50,Private Car,Weakness,weakness; weakness; numbness; tremor,3 days,Sudden,4,No,No,Neurological,Fall,Thursday,Morning,No
+V00017480,P0004150,UrgentCare,2024-10-10 07:51,Public Transport,Fever,fever; fever; malaise,6 days,Progressive,6,No,No,Infectious,Fall,Thursday,Morning,Yes
+V00002339,P0000565,ER,2024-01-13 14:56,Private Car,Abdominal pain,abdominal pain; diarrhea; nausea; pain; vomiting,7 days,Gradual,4,No,No,Gastrointestinal,Winter,Saturday,Morning,Yes
+V00037306,P0008826,ER,2024-01-05 13:22,Walk-in,Cough,cough; cough; wheezing,2 weeks,Sudden,3,No,No,Respiratory,Winter,Friday,Morning,Yes
+V00011057,P0002622,ER,2024-01-23 14:14,Private Car,Motor vehicle accident,motor vehicle accident; pain; bleeding; deformity; swelling,5 hours,Sudden,8,No,No,Trauma,Winter,Tuesday,Morning,No
+V00000803,P0000200,OPD,2024-04-12 06:50,Private Car,Palpitations,palpitations; SOB; palpitations,3 days,Sudden,3,No,No,Cardiovascular,Spring,Friday,Night,No
+V00037676,P0008914,OPD,2024-01-05 09:59,Private Car,Shortness of breath,shortness of breath; SOB; edema,1 days,Constant,3,No,No,Cardiovascular,Winter,Friday,Morning,Yes
+V00036781,P0008705,OPD,2024-04-22 06:11,Private Car,Weight gain,weight gain; polyuria; weight change; thirst,47 weeks,Gradual,2,No,No,Endocrine,Spring,Monday,Night,Yes
+V00040683,P0009635,ER,2024-10-11 17:28,Ambulance,Palpitations,palpitations; chest pressure; SOB; edema,7 days,Sudden,3,Yes,No,Cardiovascular,Fall,Friday,Evening,Yes
+V00011961,P0002835,ER,2024-01-03 16:22,Public Transport,Sore throat,sore throat; sputum; cough; wheezing,7 days,Gradual,0,No,No,Respiratory,Winter,Wednesday,Evening,No
+V00025707,P0006082,ER,2024-10-01 18:03,Private Car,Fever and cough,fever and cough; wheezing; dyspnea,7 weeks,Intermittent,1,Yes,No,Respiratory,Fall,Tuesday,Evening,Yes
+V00039740,P0009406,OPD,2024-01-03 17:15,Private Car,Chest congestion,chest congestion; wheezing; cough; dyspnea,4 days,Progressive,0,No,No,Respiratory,Winter,Wednesday,Evening,Yes
+V00017927,P0004250,ER,2024-04-08 10:08,Private Car,Dizziness,dizziness; confusion; weakness,7 days,Sudden,1,No,No,Neurological,Spring,Monday,Morning,Yes
+V00003503,P0000834,OPD,2024-01-14 08:00,Private Car,Palpitations,palpitations; edema; dizziness; SOB; palpitations,7 days,Sudden,4,No,No,Cardiovascular,Winter,Sunday,Morning,Yes
+V00039291,P0009310,UrgentCare,2024-07-06 20:18,Private Car,Chest discomfort,chest discomfort; SOB; edema,6 days,Sudden,5,No,Yes,Cardiovascular,Summer,Saturday,Evening,Yes
+V00040269,P0009538,OPD,2024-04-15 19:13,Public Transport,Medication refill,medication refill; screening; asymptomatic; follow-up; check-up,9 weeks,Progressive,1,No,Yes,General,Spring,Monday,Evening,No
+V00023161,P0005475,ER,2024-01-03 10:28,Private Car,Fatigue,fatigue; fatigue; thirst; polyuria; heat intolerance,17 weeks,Gradual,3,No,No,Endocrine,Winter,Wednesday,Morning,Yes
+V00039534,P0009362,ER,2024-07-01 06:47,Private Car,Leg swelling,leg swelling; SOB; edema; dizziness,7 days,Sudden,3,No,No,Cardiovascular,Summer,Monday,Night,No
+V00038798,P0009190,ER,2024-10-17 18:28,Private Car,Injury,injury; swelling; stiffness; pain,3 weeks,Sudden,7,No,No,Musculoskeletal,Fall,Thursday,Evening,No
+V00015522,P0003690,ER,2024-10-25 18:23,Ambulance,Fall,fall; pain; bruising; swelling; bleeding,1 days,Sudden,8,No,No,Trauma,Fall,Friday,Evening,Yes
+V00008846,P0002083,UrgentCare,2024-10-24 00:09,Private Car,Lab results review,lab results review; asymptomatic; follow-up,25 weeks,Intermittent,2,No,No,General,Fall,Thursday,Night,Yes
+V00000355,P0000091,UrgentCare,2024-01-08 11:44,Walk-in,High blood pressure,high blood pressure; chest pressure; dizziness; SOB,7 days,Sudden,4,No,No,Cardiovascular,Winter,Monday,Morning,No
+V00027338,P0006478,ER,2024-01-06 19:04,Public Transport,Neck pain,neck pain; pain; stiffness,9 weeks,Sudden,7,No,No,Musculoskeletal,Winter,Saturday,Evening,Yes
+V00005534,P0001315,OPD,2024-04-03 02:54,Public Transport,Routine examination,routine examination; follow-up; asymptomatic; routine; screening,36 weeks,Sudden,0,No,No,General,Spring,Wednesday,Night,Yes
+V00030637,P0007260,ER,2024-01-06 06:33,Ambulance,Neck pain,neck pain; limited ROM; stiffness; pain,7 days,Progressive,10,No,No,Musculoskeletal,Winter,Saturday,Night,No
+V00040237,P0009530,UrgentCare,2024-01-16 07:18,Private Car,Weight gain,weight gain; weight change; heat intolerance; polyuria; thirst,13 weeks,Sudden,0,No,No,Endocrine,Winter,Tuesday,Morning,Yes
+V00028304,P0006710,UrgentCare,2024-01-19 12:17,Private Car,Fainting,fainting; edema; dizziness,2 days,Sudden,4,No,No,Cardiovascular,Winter,Friday,Morning,No
+V00040628,P0009624,ER,2024-01-05 13:21,Walk-in,Burn,burn; deformity; pain,4 days,Sudden,10,Yes,No,Trauma,Winter,Friday,Morning,Yes
+V00009173,P0002161,OPD,2024-10-20 13:57,Public Transport,COVID symptoms,covid symptoms; sweats; fever; body aches; malaise,7 days,Intermittent,2,No,No,Infectious,Fall,Sunday,Morning,Yes
+V00041595,P0009853,ER,2024-04-02 08:27,Ambulance,Abdominal pain,abdominal pain; diarrhea; vomiting; pain; nausea,3 days,Intermittent,6,No,No,Gastrointestinal,Spring,Tuesday,Morning,No
+V00014816,P0003523,UrgentCare,2024-10-19 17:37,Private Car,COVID symptoms,covid symptoms; body aches; chills; malaise,6 days,Progressive,2,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00038420,P0009096,OPD,2024-10-06 06:49,Walk-in,Suicidal thoughts,suicidal thoughts; panic; insomnia; sadness; fatigue,4 weeks,Gradual,2,No,No,Mental Health,Fall,Sunday,Night,Yes
+V00011336,P0002687,ER,2024-10-14 12:02,Private Car,Laceration,laceration; bruising; swelling; bleeding; pain,2 days,Sudden,9,No,No,Trauma,Fall,Monday,Morning,Yes
+V00033739,P0007989,ER,2024-04-28 05:48,Private Car,Chest pain,chest pain; dizziness; palpitations; chest pressure,5 days,Sudden,7,No,No,Cardiovascular,Spring,Sunday,Night,Yes
+V00025938,P0006144,ER,2024-04-13 13:32,Walk-in,Blood in stool,blood in stool; bloating; vomiting; diarrhea,2 weeks,Gradual,7,No,No,Gastrointestinal,Spring,Saturday,Morning,No
+V00000625,P0000157,ER,2024-07-08 21:47,Walk-in,Fever and cough,fever and cough; fever; cough; sputum,4 days,Sudden,7,Yes,No,Respiratory,Summer,Monday,Evening,Yes
+V00031256,P0007413,UrgentCare,2024-01-19 11:18,Private Car,Suicidal thoughts,suicidal thoughts; panic; fatigue; sadness; insomnia,48 weeks,Sudden,3,No,No,Mental Health,Winter,Friday,Morning,Yes
+V00008232,P0001943,ER,2024-10-26 03:17,Ambulance,Motor vehicle accident,motor vehicle accident; pain; bleeding,4 hours,Sudden,8,No,No,Trauma,Fall,Saturday,Night,Yes
+V00021115,P0005004,ER,2024-01-22 20:54,Private Car,Chest congestion,chest congestion; dyspnea; sputum; cough; wheezing,2 weeks,Gradual,1,No,No,Respiratory,Winter,Monday,Evening,Yes
+V00030535,P0007236,UrgentCare,2024-10-09 11:31,Private Car,Excessive thirst,excessive thirst; weight change; heat intolerance; thirst; polyuria,2 weeks,Gradual,1,No,No,Endocrine,Fall,Wednesday,Morning,Yes
+V00009937,P0002345,ER,2024-10-17 23:56,Walk-in,Lab results review,lab results review; check-up; follow-up; screening; asymptomatic,22 weeks,Intermittent,3,No,No,General,Fall,Thursday,Night,Yes
+V00013076,P0003090,ER,2024-07-06 15:37,Private Car,Palpitations,palpitations; palpitations; SOB; edema; chest pressure,5 days,Sudden,5,No,No,Cardiovascular,Summer,Saturday,Evening,No
+V00002182,P0000527,UrgentCare,2024-04-30 13:24,Private Car,Nausea,nausea; nausea; bloating,2 days,Constant,6,No,No,Gastrointestinal,Spring,Tuesday,Morning,Yes
+V00027143,P0006435,OPD,2024-07-01 09:35,Public Transport,COVID symptoms,covid symptoms; fever; malaise; body aches,1 days,Constant,0,No,No,Infectious,Summer,Monday,Morning,Yes
+V00030900,P0007327,ER,2024-10-05 20:47,Private Car,Night sweats,night sweats; sweats; body aches; fever,1 days,Gradual,7,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00030431,P0007213,ER,2024-10-23 14:56,Ambulance,Shoulder pain,shoulder pain; tenderness; swelling,3 weeks,Gradual,9,No,No,Musculoskeletal,Fall,Wednesday,Morning,Yes
+V00027612,P0006542,ER,2024-07-30 13:00,Private Car,Shoulder pain,shoulder pain; tenderness; pain; limited ROM,1 days,Sudden,8,No,No,Musculoskeletal,Summer,Tuesday,Morning,Yes
+V00033955,P0008047,ER,2024-04-19 08:58,Ambulance,Shortness of breath,shortness of breath; fever; cough; wheezing; dyspnea,5 weeks,Sudden,6,No,No,Respiratory,Spring,Friday,Morning,No
+V00022207,P0005273,OPD,2024-07-25 10:40,Public Transport,Agitation,agitation; sadness; panic; insomnia; fatigue,44 weeks,Progressive,1,Yes,No,Mental Health,Summer,Thursday,Morning,No
+V00031002,P0007357,OPD,2024-01-22 21:01,Walk-in,Weight loss,weight loss; weight change; heat intolerance,18 weeks,Intermittent,0,No,No,Endocrine,Winter,Monday,Evening,No
+V00001604,P0000386,ER,2024-10-26 23:21,Ambulance,Burn,burn; bleeding; pain,3 days,Sudden,10,No,Yes,Trauma,Fall,Saturday,Night,Yes
+V00004200,P0001002,UrgentCare,2024-10-29 17:09,Public Transport,Check-up,check-up; asymptomatic; routine,25 weeks,Progressive,0,No,No,General,Fall,Tuesday,Evening,Yes
+V00023153,P0005473,ER,2024-10-26 14:22,Public Transport,Infection,infection; sweats; chills; fever,4 days,Intermittent,2,No,No,Infectious,Fall,Saturday,Morning,Yes
+V00009738,P0002299,ER,2024-07-14 08:20,Ambulance,Heat intolerance,heat intolerance; polyuria; heat intolerance; fatigue,15 weeks,Progressive,1,No,No,Endocrine,Summer,Sunday,Morning,No
+V00033705,P0007981,ER,2024-04-22 19:14,Ambulance,Agitation,agitation; anxiety; fatigue; insomnia; panic,27 weeks,Intermittent,2,No,No,Mental Health,Spring,Monday,Evening,Yes
+V00040714,P0009642,UrgentCare,2024-01-05 20:52,Public Transport,Seizure,seizure; confusion; headache; numbness; weakness,5 weeks,Sudden,4,Yes,No,Neurological,Winter,Friday,Evening,No
+V00040835,P0009673,OPD,2024-10-02 23:24,Private Car,Weakness,weakness; weakness; confusion; numbness,3 days,Gradual,3,No,No,Neurological,Fall,Wednesday,Night,Yes
+V00027291,P0006468,ER,2024-10-17 20:04,Private Car,Leg swelling,leg swelling; chest pressure; palpitations; edema; dizziness,1 days,Gradual,7,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00038918,P0009217,ER,2024-01-08 08:31,Ambulance,Laceration,laceration; bleeding; bruising; deformity,4 days,Sudden,8,No,No,Trauma,Winter,Monday,Morning,No
+V00003706,P0000881,OPD,2024-10-07 08:56,Walk-in,Infection,infection; fever; body aches; sweats,3 days,Intermittent,3,No,No,Infectious,Fall,Monday,Morning,Yes
+V00025367,P0005996,OPD,2024-01-25 14:50,Public Transport,Anxiety,anxiety; panic; insomnia; anxiety,23 weeks,Intermittent,1,No,No,Mental Health,Winter,Thursday,Morning,Yes
+V00037976,P0008988,UrgentCare,2024-04-09 08:09,Walk-in,Chest pain,chest pain; palpitations; SOB; chest pressure,5 days,Gradual,4,No,No,Cardiovascular,Spring,Tuesday,Morning,Yes
+V00021097,P0005001,ER,2024-04-30 11:56,Ambulance,Suicidal thoughts,suicidal thoughts; panic; sadness; anxiety,10 weeks,Intermittent,1,No,No,Mental Health,Spring,Tuesday,Morning,No
+V00038778,P0009186,UrgentCare,2024-01-03 09:07,Private Car,Check-up,check-up; follow-up; screening; routine; check-up,5 weeks,Intermittent,3,No,No,General,Winter,Wednesday,Morning,No
+V00025973,P0006153,OPD,2024-01-19 20:04,Walk-in,Shortness of breath,shortness of breath; dyspnea; wheezing; cough,5 weeks,Intermittent,1,No,No,Respiratory,Winter,Friday,Evening,Yes
+V00002323,P0000559,ER,2024-10-11 08:12,Ambulance,Weight loss,weight loss; fatigue; polyuria; weight change; thirst,20 weeks,Constant,1,No,No,Endocrine,Fall,Friday,Morning,Yes
+V00024714,P0005844,UrgentCare,2024-04-08 07:35,Walk-in,Laceration,laceration; bruising; swelling; pain; bleeding,3 days,Gradual,10,No,Yes,Trauma,Spring,Monday,Morning,Yes
+V00001488,P0000355,UrgentCare,2024-04-26 06:09,Private Car,Flu-like symptoms,flu-like symptoms; body aches; sweats; chills; fever,5 days,Sudden,6,No,No,Infectious,Spring,Friday,Night,Yes
+V00005370,P0001276,UrgentCare,2024-01-27 06:30,Walk-in,Abdominal pain,abdominal pain; diarrhea; bloating; vomiting; pain,1 days,Intermittent,6,No,No,Gastrointestinal,Winter,Saturday,Night,No
+V00010596,P0002510,OPD,2024-04-17 11:17,Private Car,Fatigue,fatigue; weight change; thirst; polyuria,40 weeks,Gradual,2,No,No,Endocrine,Spring,Wednesday,Morning,Yes
+V00031089,P0007379,ER,2024-01-27 20:50,Ambulance,Constipation,constipation; bloating; diarrhea; pain,2 weeks,Sudden,7,No,No,Gastrointestinal,Winter,Saturday,Evening,Yes
+V00009371,P0002209,UrgentCare,2024-10-18 14:30,Private Car,Frequent urination,frequent urination; heat intolerance; thirst; polyuria,34 weeks,Gradual,1,No,No,Endocrine,Fall,Friday,Morning,No
+V00012650,P0002994,OPD,2024-10-17 06:40,Public Transport,Blood in stool,blood in stool; diarrhea; pain; bloating; nausea,8 weeks,Intermittent,6,Yes,No,Gastrointestinal,Fall,Thursday,Night,Yes
+V00026721,P0006341,UrgentCare,2024-01-14 07:10,Private Car,Check-up,check-up; screening; routine; follow-up,26 weeks,Sudden,0,No,No,General,Winter,Sunday,Morning,Yes
+V00011012,P0002611,ER,2024-07-04 13:14,Public Transport,Wheezing,wheezing; cough; fever,3 days,Progressive,7,No,No,Respiratory,Summer,Thursday,Morning,Yes
+V00034777,P0008233,ER,2024-07-05 14:09,Private Car,Blood in stool,blood in stool; diarrhea; pain,8 weeks,Constant,4,No,No,Gastrointestinal,Summer,Friday,Morning,Yes
+V00025457,P0006021,OPD,2024-01-26 13:06,Private Car,Palpitations,palpitations; SOB; dizziness; palpitations; edema,2 days,Sudden,5,No,No,Cardiovascular,Winter,Friday,Morning,No
+V00020442,P0004845,ER,2024-01-21 23:51,Public Transport,Chest discomfort,chest discomfort; palpitations; edema; SOB; chest pressure,7 days,Sudden,3,No,No,Cardiovascular,Winter,Sunday,Night,No
+V00005501,P0001308,ER,2024-07-28 23:26,Ambulance,Panic attack,panic attack; anxiety; insomnia; sadness,48 weeks,Intermittent,0,No,No,Mental Health,Summer,Sunday,Night,Yes
+V00041059,P0009726,UrgentCare,2024-10-12 20:46,Private Car,Neck pain,neck pain; swelling; pain,10 weeks,Sudden,9,No,No,Musculoskeletal,Fall,Saturday,Evening,Yes
+V00006683,P0001583,OPD,2024-07-09 14:44,Private Car,Difficulty breathing,difficulty breathing; sputum; dyspnea; wheezing; cough,6 weeks,Sudden,4,No,No,Respiratory,Summer,Tuesday,Morning,Yes
+V00030368,P0007197,OPD,2024-04-16 19:26,Private Car,Heat intolerance,heat intolerance; heat intolerance; fatigue; polyuria,34 weeks,Gradual,0,No,No,Endocrine,Spring,Tuesday,Evening,Yes
+V00017738,P0004209,ER,2024-04-19 17:21,Private Car,Leg swelling,leg swelling; SOB; chest pressure; dizziness; palpitations,1 days,Sudden,6,No,No,Cardiovascular,Spring,Friday,Evening,Yes
+V00012968,P0003066,UrgentCare,2024-04-01 07:21,Ambulance,Medication refill,medication refill; check-up; follow-up,44 weeks,Sudden,0,No,No,General,Spring,Monday,Morning,Yes
+V00039711,P0009401,UrgentCare,2024-10-04 08:17,Public Transport,COVID symptoms,covid symptoms; chills; fever,5 days,Sudden,3,No,No,Infectious,Fall,Friday,Morning,Yes
+V00025983,P0006155,OPD,2024-10-17 08:29,Private Car,Follow-up visit,follow-up visit; routine; asymptomatic; follow-up,33 weeks,Gradual,3,No,No,General,Fall,Thursday,Morning,Yes
+V00006497,P0001543,OPD,2024-10-08 17:31,Public Transport,Panic attack,panic attack; fatigue; anxiety; sadness; insomnia,22 weeks,Sudden,1,No,No,Mental Health,Fall,Tuesday,Evening,Yes
+V00003435,P0000822,UrgentCare,2024-10-06 06:12,Private Car,Sore throat,sore throat; fever; wheezing,2 days,Constant,5,No,No,Respiratory,Fall,Sunday,Night,Yes
+V00007779,P0001840,ER,2024-01-17 06:36,Ambulance,Neck pain,neck pain; pain; swelling; limited ROM,11 weeks,Intermittent,9,No,No,Musculoskeletal,Winter,Wednesday,Night,No
+V00033662,P0007970,UrgentCare,2024-10-13 10:36,Private Car,Infection,infection; chills; body aches; malaise; fever,5 days,Gradual,2,No,No,Infectious,Fall,Sunday,Morning,Yes
+V00019303,P0004564,ER,2024-01-11 03:03,Ambulance,Chest discomfort,chest discomfort; SOB; dizziness,3 days,Sudden,5,No,No,Cardiovascular,Winter,Thursday,Night,Yes
+V00036663,P0008681,OPD,2024-04-14 02:47,Ambulance,Back pain,back pain; swelling; tenderness; limited ROM; stiffness,1 days,Constant,9,No,Yes,Musculoskeletal,Spring,Sunday,Night,Yes
+V00030878,P0007321,OPD,2024-04-24 19:00,Walk-in,Vaccination,vaccination; asymptomatic; screening; check-up; follow-up,47 weeks,Gradual,0,No,No,General,Spring,Wednesday,Evening,Yes
+V00025749,P0006093,ER,2024-04-29 00:27,Public Transport,Sleep problems,sleep problems; anxiety; fatigue; sadness; insomnia,40 weeks,Gradual,3,Yes,No,Mental Health,Spring,Monday,Night,Yes
+V00008872,P0002088,OPD,2024-10-09 14:51,Private Car,Frequent urination,frequent urination; polyuria; thirst,27 weeks,Intermittent,3,No,No,Endocrine,Fall,Wednesday,Morning,Yes
+V00039937,P0009457,ER,2024-01-17 13:20,Public Transport,Injury,injury; limited ROM; pain; swelling; tenderness,7 weeks,Sudden,7,No,No,Musculoskeletal,Winter,Wednesday,Morning,Yes
+V00002400,P0000580,ER,2024-10-15 05:54,Walk-in,Fall,fall; swelling; pain; tenderness,5 days,Progressive,8,No,No,Musculoskeletal,Fall,Tuesday,Night,Yes
+V00019696,P0004654,ER,2024-10-30 08:57,Private Car,Heartburn,heartburn; diarrhea; nausea,6 weeks,Constant,3,No,No,Gastrointestinal,Fall,Wednesday,Morning,Yes
+V00034305,P0008128,ER,2024-10-27 03:04,Ambulance,Injury,injury; stiffness; tenderness,2 days,Sudden,8,No,No,Musculoskeletal,Fall,Sunday,Night,No
+V00012141,P0002874,OPD,2024-10-09 07:35,Walk-in,Vaccination,vaccination; follow-up; check-up; asymptomatic,48 weeks,Intermittent,0,No,No,General,Fall,Wednesday,Morning,Yes
+V00012031,P0002849,OPD,2024-04-20 20:50,Walk-in,Follow-up visit,follow-up visit; follow-up; asymptomatic; check-up,26 weeks,Sudden,3,No,No,General,Spring,Saturday,Evening,No
+V00013129,P0003104,ER,2024-10-14 02:39,Ambulance,Injury,injury; limited ROM; swelling; tenderness; pain,7 weeks,Constant,9,No,No,Musculoskeletal,Fall,Monday,Night,Yes
+V00021489,P0005095,ER,2024-07-17 15:21,Private Car,Shortness of breath,shortness of breath; SOB; chest pressure,6 days,Sudden,4,No,No,Cardiovascular,Summer,Wednesday,Evening,No
+V00022009,P0005225,ER,2024-10-01 05:56,Ambulance,High blood pressure,high blood pressure; dizziness; chest pressure,7 days,Gradual,4,No,No,Cardiovascular,Fall,Tuesday,Night,No
+V00020821,P0004931,UrgentCare,2024-04-02 22:23,Ambulance,Abdominal pain,abdominal pain; diarrhea; bloating,3 weeks,Sudden,3,No,No,Gastrointestinal,Spring,Tuesday,Evening,Yes
+V00008756,P0002063,ER,2024-04-05 12:15,Ambulance,Chest discomfort,chest discomfort; SOB; palpitations,3 days,Sudden,3,No,No,Cardiovascular,Spring,Friday,Morning,No
+V00035725,P0008461,ER,2024-07-04 09:42,Ambulance,Memory problems,memory problems; weakness; headache; confusion,5 days,Intermittent,5,No,No,Neurological,Summer,Thursday,Morning,Yes
+V00000656,P0000162,ER,2024-10-09 03:03,Public Transport,Excessive thirst,excessive thirst; thirst; polyuria; fatigue,21 weeks,Progressive,1,No,No,Endocrine,Fall,Wednesday,Night,Yes
+V00031422,P0007449,ER,2024-07-02 12:06,Private Car,Chest discomfort,chest discomfort; SOB; palpitations; chest pressure,2 days,Sudden,4,No,No,Cardiovascular,Summer,Tuesday,Morning,Yes
+V00028820,P0006829,ER,2024-01-26 10:44,Public Transport,Wheezing,wheezing; dyspnea; fever; cough; sputum,5 weeks,Gradual,3,No,No,Respiratory,Winter,Friday,Morning,Yes
+V00022115,P0005250,UrgentCare,2024-04-16 08:36,Private Car,Anxiety,anxiety; anxiety; sadness; insomnia; fatigue,6 weeks,Gradual,1,No,Yes,Mental Health,Spring,Tuesday,Morning,Yes
+V00007194,P0001698,OPD,2024-04-19 15:44,Private Car,Excessive thirst,excessive thirst; fatigue; weight change,25 weeks,Progressive,2,No,No,Endocrine,Spring,Friday,Evening,Yes
+V00000801,P0000198,UrgentCare,2024-01-02 11:48,Public Transport,Chest pain,chest pain; dizziness; palpitations; edema; chest pressure,4 days,Sudden,6,No,No,Cardiovascular,Winter,Tuesday,Morning,Yes
+V00029915,P0007092,ER,2024-01-02 14:37,Ambulance,Sports injury,sports injury; bleeding; swelling; pain; deformity,2 days,Gradual,9,No,No,Trauma,Winter,Tuesday,Morning,Yes
+V00008892,P0002094,UrgentCare,2024-10-17 18:14,Private Car,Hallucinations,hallucinations; fatigue; anxiety; sadness; insomnia,20 weeks,Intermittent,3,No,No,Mental Health,Fall,Thursday,Evening,Yes
+V00030093,P0007133,OPD,2024-04-07 16:05,Private Car,Frequent urination,frequent urination; weight change; heat intolerance; polyuria; fatigue,31 weeks,Gradual,0,No,No,Endocrine,Spring,Sunday,Evening,Yes
+V00040996,P0009710,UrgentCare,2024-10-04 22:42,Walk-in,Chest discomfort,chest discomfort; dizziness; chest pressure; SOB,5 days,Constant,4,No,No,Cardiovascular,Fall,Friday,Evening,Yes
+V00024229,P0005735,UrgentCare,2024-07-04 16:52,Private Car,Wheezing,wheezing; fever; dyspnea,11 weeks,Sudden,7,No,No,Respiratory,Summer,Thursday,Evening,Yes
+V00022315,P0005298,ER,2024-07-20 07:32,Public Transport,Difficulty speaking,difficulty speaking; numbness; weakness; headache; tremor,3 weeks,Sudden,0,No,No,Neurological,Summer,Saturday,Morning,Yes
+V00026456,P0006273,OPD,2024-10-31 19:32,Walk-in,Wheezing,wheezing; sputum; cough; dyspnea; wheezing,4 days,Gradual,2,No,No,Respiratory,Fall,Thursday,Evening,Yes
+V00021414,P0005075,UrgentCare,2024-04-09 20:34,Private Car,Weakness,weakness; tremor; numbness; headache; confusion,6 days,Intermittent,1,No,No,Neurological,Spring,Tuesday,Evening,Yes
+V00015020,P0003573,OPD,2024-04-02 05:39,Private Car,Chills,chills; body aches; sweats,4 days,Constant,2,No,No,Infectious,Spring,Tuesday,Night,No
+V00035358,P0008376,UrgentCare,2024-10-23 10:34,Ambulance,Hallucinations,hallucinations; fatigue; insomnia,23 weeks,Progressive,2,No,No,Mental Health,Fall,Wednesday,Morning,Yes
+V00018971,P0004491,UrgentCare,2024-10-23 18:14,Private Car,Joint pain,joint pain; stiffness; limited ROM; tenderness; swelling,7 weeks,Constant,10,No,No,Musculoskeletal,Fall,Wednesday,Evening,Yes
+V00035098,P0008310,OPD,2024-01-11 10:42,Private Car,Chills,chills; malaise; chills; fever,3 days,Sudden,4,No,No,Infectious,Winter,Thursday,Morning,No
+V00011593,P0002753,UrgentCare,2024-01-05 15:05,Private Car,Dizziness,dizziness; confusion; tremor; headache,6 days,Constant,4,No,No,Neurological,Winter,Friday,Evening,Yes
+V00023074,P0005457,ER,2024-04-26 10:19,Private Car,Vaccination,vaccination; asymptomatic; screening,34 weeks,Gradual,2,No,No,General,Spring,Friday,Morning,Yes
+V00014737,P0003504,ER,2024-01-26 21:41,Walk-in,Hallucinations,hallucinations; sadness; anxiety,22 weeks,Progressive,0,No,No,Mental Health,Winter,Friday,Evening,Yes
+V00031469,P0007462,OPD,2024-01-18 14:18,Private Car,Flu-like symptoms,flu-like symptoms; malaise; body aches; chills; fever,2 days,Sudden,2,No,No,Infectious,Winter,Thursday,Morning,No
+V00007686,P0001817,OPD,2024-01-14 17:36,Walk-in,Fatigue,fatigue; thirst; polyuria,12 weeks,Gradual,1,No,No,Endocrine,Winter,Sunday,Evening,No
+V00037247,P0008809,ER,2024-07-05 08:07,Private Car,Nausea,nausea; nausea; diarrhea,7 weeks,Gradual,4,No,No,Gastrointestinal,Summer,Friday,Morning,Yes
+V00030057,P0007126,UrgentCare,2024-10-03 08:03,Walk-in,Fainting,fainting; palpitations; chest pressure,1 days,Sudden,4,No,No,Cardiovascular,Fall,Thursday,Morning,No
+V00038419,P0009096,UrgentCare,2024-04-23 04:26,Private Car,Chest pain,chest pain; SOB; dizziness; edema; chest pressure,3 days,Intermittent,3,No,No,Cardiovascular,Spring,Tuesday,Night,Yes
+V00023498,P0005559,ER,2024-01-03 18:28,Public Transport,Difficulty breathing,difficulty breathing; fever; sputum,1 days,Sudden,2,No,No,Respiratory,Winter,Wednesday,Evening,Yes
+V00023693,P0005610,UrgentCare,2024-10-24 10:07,Public Transport,Night sweats,night sweats; sweats; fever; malaise,7 days,Gradual,3,Yes,No,Infectious,Fall,Thursday,Morning,Yes
+V00017225,P0004092,OPD,2024-10-05 13:39,Private Car,Weight gain,weight gain; thirst; polyuria; heat intolerance; fatigue,43 weeks,Constant,1,No,No,Endocrine,Fall,Saturday,Morning,Yes
+V00040297,P0009544,ER,2024-10-17 11:08,Ambulance,Muscle pain,muscle pain; stiffness; pain; limited ROM; tenderness,2 days,Constant,8,No,No,Musculoskeletal,Fall,Thursday,Morning,Yes
+V00025064,P0005929,ER,2024-07-04 14:49,Ambulance,Motor vehicle accident,motor vehicle accident; bleeding; swelling,1 hours,Progressive,10,No,No,Trauma,Summer,Thursday,Morning,Yes
+V00031354,P0007435,ER,2024-04-16 14:08,Private Car,Infection,infection; body aches; fever; malaise,7 days,Intermittent,7,No,No,Infectious,Spring,Tuesday,Morning,Yes
+V00027505,P0006518,UrgentCare,2024-01-05 06:31,Private Car,Fever,fever; chills; sweats; body aches,3 days,Intermittent,5,No,No,Infectious,Winter,Friday,Night,Yes
+V00003924,P0000931,OPD,2024-01-23 05:05,Public Transport,Chest congestion,chest congestion; fever; cough; dyspnea; sputum,6 days,Gradual,0,No,No,Respiratory,Winter,Tuesday,Night,No
+V00019296,P0004562,ER,2024-10-20 07:31,Ambulance,Check-up,check-up; check-up; routine,48 weeks,Gradual,0,No,No,General,Fall,Sunday,Morning,Yes
+V00003029,P0000727,ER,2024-04-19 20:59,Ambulance,Excessive thirst,excessive thirst; weight change; thirst; fatigue,14 weeks,Gradual,3,No,No,Endocrine,Spring,Friday,Evening,Yes
+V00035604,P0008433,UrgentCare,2024-07-11 22:41,Public Transport,Constipation,constipation; vomiting; pain; diarrhea,6 days,Gradual,6,No,No,Gastrointestinal,Summer,Thursday,Evening,Yes
+V00014887,P0003542,OPD,2024-01-10 09:52,Private Car,Heartburn,heartburn; bloating; pain,1 days,Progressive,4,No,No,Gastrointestinal,Winter,Wednesday,Morning,Yes
+V00000344,P0000089,OPD,2024-07-01 13:41,Private Car,Fatigue,fatigue; polyuria; thirst; fatigue; heat intolerance,22 weeks,Gradual,3,No,No,Endocrine,Summer,Monday,Morning,No
+V00009390,P0002214,ER,2024-10-17 04:40,Public Transport,Head injury,head injury; swelling; pain; bruising; bleeding,1 days,Sudden,7,No,No,Trauma,Fall,Thursday,Night,No
+V00012690,P0003003,OPD,2024-04-22 08:38,Private Car,Infection,infection; malaise; sweats; body aches,5 days,Gradual,3,No,No,Infectious,Spring,Monday,Morning,No
+V00033882,P0008026,ER,2024-07-31 10:35,Walk-in,Flu-like symptoms,flu-like symptoms; body aches; malaise; sweats; fever,7 days,Constant,7,No,No,Infectious,Summer,Wednesday,Morning,No
+V00031334,P0007430,ER,2024-01-02 21:21,Ambulance,Shoulder pain,shoulder pain; stiffness; limited ROM; pain; tenderness,6 weeks,Gradual,7,No,No,Musculoskeletal,Winter,Tuesday,Evening,Yes
+V00010649,P0002522,ER,2024-01-14 05:35,Public Transport,Fracture,fracture; deformity; swelling; pain,3 days,Constant,7,No,No,Trauma,Winter,Sunday,Night,Yes
+V00027672,P0006558,ER,2024-04-21 16:46,Private Car,Fatigue,fatigue; fatigue; polyuria; weight change; heat intolerance,41 weeks,Progressive,0,No,No,Endocrine,Spring,Sunday,Evening,Yes
+V00005776,P0001367,OPD,2024-01-22 06:08,Private Car,Flu-like symptoms,flu-like symptoms; body aches; chills; sweats; fever,5 days,Sudden,5,No,No,Infectious,Winter,Monday,Night,Yes
+V00041386,P0009801,ER,2024-04-21 13:29,Ambulance,Neck pain,neck pain; swelling; tenderness; pain,3 weeks,Intermittent,10,Yes,No,Musculoskeletal,Spring,Sunday,Morning,Yes
+V00041347,P0009789,UrgentCare,2024-04-08 05:54,Public Transport,Frequent urination,frequent urination; weight change; heat intolerance; polyuria,17 weeks,Gradual,1,No,No,Endocrine,Spring,Monday,Night,Yes
+V00011197,P0002658,OPD,2024-10-13 18:32,Private Car,Chest congestion,chest congestion; sputum; cough; fever; wheezing,7 days,Gradual,0,No,No,Respiratory,Fall,Sunday,Evening,Yes
+V00004773,P0001140,OPD,2024-04-13 14:13,Private Car,Sleep problems,sleep problems; fatigue; sadness; anxiety; insomnia,45 weeks,Intermittent,0,No,No,Mental Health,Spring,Saturday,Morning,Yes
+V00031697,P0007518,ER,2024-01-07 09:15,Public Transport,Abdominal pain,abdominal pain; diarrhea; pain; vomiting,6 days,Sudden,7,No,No,Gastrointestinal,Winter,Sunday,Morning,No
+V00018538,P0004395,ER,2024-10-26 09:12,Walk-in,Chest pain,chest pain; chest pressure; edema; dizziness,6 days,Gradual,3,No,No,Cardiovascular,Fall,Saturday,Morning,Yes
+V00002869,P0000690,OPD,2024-10-28 08:10,Private Car,Check-up,check-up; check-up; routine; follow-up,41 weeks,Gradual,3,Yes,No,General,Fall,Monday,Morning,Yes
+V00009762,P0002305,ER,2024-04-19 02:26,Ambulance,Chest congestion,chest congestion; sputum; dyspnea; wheezing,7 days,Sudden,5,No,No,Respiratory,Spring,Friday,Night,No
+V00021389,P0005068,ER,2024-04-30 07:00,Public Transport,Head injury,head injury; bruising; swelling; deformity,3 days,Sudden,8,No,No,Trauma,Spring,Tuesday,Morning,Yes
+V00028974,P0006869,UrgentCare,2024-10-16 10:45,Private Car,Cough,cough; sputum; wheezing; fever; dyspnea,8 weeks,Gradual,3,No,No,Respiratory,Fall,Wednesday,Morning,No
+V00002646,P0000640,ER,2024-10-16 09:37,Ambulance,Laceration,laceration; swelling; bleeding; pain; bruising,2 days,Sudden,9,No,No,Trauma,Fall,Wednesday,Morning,Yes
+V00004450,P0001065,OPD,2024-10-23 18:03,Walk-in,Excessive thirst,excessive thirst; polyuria; heat intolerance; fatigue,8 weeks,Progressive,1,No,No,Endocrine,Fall,Wednesday,Evening,No
+V00030360,P0007194,ER,2024-07-21 11:21,Ambulance,Sports injury,sports injury; pain; deformity,5 days,Intermittent,10,No,No,Trauma,Summer,Sunday,Morning,Yes
+V00029653,P0007033,OPD,2024-04-06 07:01,Private Car,Vomiting,vomiting; vomiting; nausea; pain,7 days,Intermittent,6,No,No,Gastrointestinal,Spring,Saturday,Morning,Yes
+V00039205,P0009290,UrgentCare,2024-01-07 19:23,Private Car,Diarrhea,diarrhea; nausea; vomiting; pain,8 weeks,Progressive,5,No,No,Gastrointestinal,Winter,Sunday,Evening,No
+V00021446,P0005082,OPD,2024-10-29 04:20,Private Car,COVID symptoms,covid symptoms; chills; sweats; fever; body aches,4 days,Intermittent,4,No,No,Infectious,Fall,Tuesday,Night,Yes
+V00007707,P0001821,OPD,2024-01-12 23:14,Public Transport,Frequent urination,frequent urination; fatigue; heat intolerance,21 weeks,Gradual,1,No,No,Endocrine,Winter,Friday,Night,Yes
+V00027614,P0006542,ER,2024-07-17 09:28,Private Car,Head injury,head injury; bruising; pain; swelling; bleeding,7 days,Gradual,8,No,Yes,Trauma,Summer,Wednesday,Morning,Yes
+V00039610,P0009379,OPD,2024-01-01 15:00,Private Car,Medication refill,medication refill; follow-up; screening; check-up,43 weeks,Gradual,0,No,No,General,Winter,Monday,Evening,Yes
+V00001994,P0000483,ER,2024-04-30 08:29,Private Car,Medication refill,medication refill; asymptomatic; routine,27 weeks,Gradual,0,No,No,General,Spring,Tuesday,Morning,No
+V00028425,P0006734,ER,2024-01-17 19:52,Ambulance,Heat intolerance,heat intolerance; weight change; polyuria; heat intolerance,51 weeks,Progressive,1,No,No,Endocrine,Winter,Wednesday,Evening,Yes
+V00007812,P0001846,UrgentCare,2024-07-25 08:31,Private Car,Excessive thirst,excessive thirst; weight change; thirst; fatigue; heat intolerance,6 weeks,Gradual,0,No,No,Endocrine,Summer,Thursday,Morning,Yes
+V00018628,P0004416,ER,2024-04-25 22:52,Ambulance,Difficulty speaking,difficulty speaking; tremor; weakness; confusion,1 days,Gradual,6,No,No,Neurological,Spring,Thursday,Evening,Yes
+V00018726,P0004440,UrgentCare,2024-04-12 08:23,Public Transport,Fever,fever; sweats; malaise; chills,4 days,Constant,0,No,No,Infectious,Spring,Friday,Morning,Yes
+V00028546,P0006765,UrgentCare,2024-07-16 11:34,Walk-in,Diarrhea,diarrhea; vomiting; diarrhea; nausea; bloating,2 days,Gradual,3,No,No,Gastrointestinal,Summer,Tuesday,Morning,No
+V00036651,P0008677,ER,2024-04-30 14:41,Ambulance,Abdominal pain,abdominal pain; pain; nausea; bloating,2 days,Progressive,7,No,No,Gastrointestinal,Spring,Tuesday,Morning,Yes
+V00025682,P0006076,UrgentCare,2024-10-14 06:13,Walk-in,Chest discomfort,chest discomfort; edema; palpitations; dizziness; SOB,4 days,Sudden,4,No,No,Cardiovascular,Fall,Monday,Night,Yes
+V00033108,P0007838,OPD,2024-04-16 11:09,Ambulance,Back pain,back pain; pain; stiffness,4 days,Intermittent,7,No,No,Musculoskeletal,Spring,Tuesday,Morning,Yes
+V00015745,P0003746,UrgentCare,2024-01-24 09:15,Public Transport,Cough,cough; cough; dyspnea; wheezing; sputum,8 weeks,Gradual,5,No,No,Respiratory,Winter,Wednesday,Morning,Yes
+V00035593,P0008431,ER,2024-07-05 12:07,Ambulance,Chest pain,chest pain; SOB; edema,7 days,Sudden,7,No,No,Cardiovascular,Summer,Friday,Morning,Yes
+V00005383,P0001280,UrgentCare,2024-04-10 08:40,Private Car,Difficulty speaking,difficulty speaking; confusion; numbness,3 days,Sudden,5,No,No,Neurological,Spring,Wednesday,Morning,No
+V00012379,P0002933,ER,2024-07-31 08:17,Private Car,COVID symptoms,covid symptoms; body aches; sweats; fever,6 days,Sudden,5,No,No,Infectious,Summer,Wednesday,Morning,Yes
+V00036210,P0008572,UrgentCare,2024-10-01 12:12,Private Car,Depression,depression; panic; anxiety,26 weeks,Progressive,2,No,No,Mental Health,Fall,Tuesday,Morning,Yes
+V00009163,P0002158,OPD,2024-04-07 10:16,Walk-in,Fatigue,fatigue; weight change; fatigue; heat intolerance,11 weeks,Intermittent,2,No,No,Endocrine,Spring,Sunday,Morning,Yes
+V00038310,P0009070,ER,2024-07-04 13:57,Private Car,Back pain,back pain; pain; stiffness; tenderness,2 days,Progressive,9,No,No,Musculoskeletal,Summer,Thursday,Morning,Yes
+V00041771,P0009896,UrgentCare,2024-10-16 11:44,Public Transport,Numbness,numbness; weakness; numbness; tremor; headache,8 weeks,Gradual,0,No,No,Neurological,Fall,Wednesday,Morning,Yes
+V00026324,P0006239,ER,2024-01-14 01:37,Private Car,Seizure,seizure; numbness; weakness; headache; tremor,7 weeks,Gradual,6,No,No,Neurological,Winter,Sunday,Night,Yes
+V00011236,P0002667,OPD,2024-01-18 01:57,Public Transport,Agitation,agitation; panic; anxiety; insomnia,34 weeks,Gradual,0,No,No,Mental Health,Winter,Thursday,Night,Yes
+V00026743,P0006346,ER,2024-10-17 18:13,Ambulance,Palpitations,palpitations; chest pressure; SOB; palpitations,3 days,Sudden,5,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00012242,P0002899,UrgentCare,2024-04-11 15:33,Private Car,Weight loss,weight loss; fatigue; thirst; weight change; heat intolerance,17 weeks,Gradual,1,Yes,No,Endocrine,Spring,Thursday,Evening,Yes
+V00016841,P0004000,OPD,2024-04-07 08:32,Public Transport,Shortness of breath,shortness of breath; dyspnea; wheezing,3 days,Sudden,2,No,No,Respiratory,Spring,Sunday,Morning,Yes
+V00033566,P0007947,ER,2024-10-16 11:50,Ambulance,Leg swelling,leg swelling; dizziness; edema; palpitations; chest pressure,1 days,Sudden,6,No,No,Cardiovascular,Fall,Wednesday,Morning,Yes
+V00000466,P0000119,UrgentCare,2024-04-03 06:17,Private Car,Muscle pain,muscle pain; pain; limited ROM; tenderness,7 weeks,Sudden,8,No,No,Musculoskeletal,Spring,Wednesday,Night,No
+V00030835,P0007310,ER,2024-07-14 11:46,Private Car,Palpitations,palpitations; edema; SOB; chest pressure,6 days,Sudden,7,No,No,Cardiovascular,Summer,Sunday,Morning,Yes
+V00018307,P0004342,ER,2024-04-06 08:43,Private Car,Lab results review,lab results review; follow-up; check-up,36 weeks,Intermittent,0,No,Yes,General,Spring,Saturday,Morning,Yes
+V00002248,P0000544,UrgentCare,2024-07-11 12:03,Private Car,Chills,chills; malaise; body aches; chills; sweats,7 days,Gradual,5,No,No,Infectious,Summer,Thursday,Morning,Yes
+V00009289,P0002187,OPD,2024-01-07 04:30,Walk-in,Fever and cough,fever and cough; wheezing; cough,6 weeks,Sudden,3,No,No,Respiratory,Winter,Sunday,Night,Yes
+V00037326,P0008831,UrgentCare,2024-10-04 23:10,Walk-in,Difficulty speaking,difficulty speaking; weakness; headache,5 days,Gradual,7,Yes,No,Neurological,Fall,Friday,Night,Yes
+V00002508,P0000610,ER,2024-10-15 09:15,Private Car,Diarrhea,diarrhea; bloating; diarrhea; nausea; vomiting,8 weeks,Gradual,7,No,No,Gastrointestinal,Fall,Tuesday,Morning,Yes
+V00029908,P0007090,ER,2024-07-05 00:23,Ambulance,Laceration,laceration; bruising; pain; swelling; bleeding,2 days,Sudden,8,No,No,Trauma,Summer,Friday,Night,Yes
+V00036596,P0008664,OPD,2024-04-19 14:10,Walk-in,Wheezing,wheezing; dyspnea; sputum,11 weeks,Sudden,1,No,No,Respiratory,Spring,Friday,Morning,Yes
+V00039390,P0009330,ER,2024-10-29 08:18,Private Car,Fever,fever; fever; sweats; chills,7 days,Sudden,7,No,No,Infectious,Fall,Tuesday,Morning,Yes
+V00037435,P0008857,ER,2024-10-19 18:50,Ambulance,Diarrhea,diarrhea; vomiting; nausea,5 weeks,Sudden,5,No,No,Gastrointestinal,Fall,Saturday,Evening,Yes
+V00042143,P0009986,ER,2024-07-09 19:27,Public Transport,Burn,burn; bleeding; deformity; swelling,1 days,Sudden,7,No,No,Trauma,Summer,Tuesday,Evening,No
+V00040145,P0009507,OPD,2024-07-29 08:00,Public Transport,Depression,depression; fatigue; panic; sadness; anxiety,21 weeks,Gradual,3,Yes,No,Mental Health,Summer,Monday,Morning,Yes
+V00010099,P0002391,UrgentCare,2024-07-19 05:41,Private Car,Fever and cough,fever and cough; wheezing; fever,4 days,Gradual,1,No,No,Respiratory,Summer,Friday,Night,No
+V00027369,P0006487,ER,2024-07-10 06:47,Public Transport,Agitation,agitation; anxiety; panic,49 weeks,Gradual,2,No,No,Mental Health,Summer,Wednesday,Night,No
+V00030418,P0007211,UrgentCare,2024-04-19 11:05,Public Transport,Blood in stool,blood in stool; vomiting; diarrhea,2 days,Progressive,4,Yes,No,Gastrointestinal,Spring,Friday,Morning,No
+V00027233,P0006456,ER,2024-10-04 07:33,Ambulance,Blood in stool,blood in stool; pain; diarrhea; vomiting,7 days,Progressive,3,No,No,Gastrointestinal,Fall,Friday,Morning,Yes
+V00031651,P0007507,UrgentCare,2024-04-24 12:39,Private Car,Routine examination,routine examination; routine; check-up; screening,38 weeks,Sudden,0,No,No,General,Spring,Wednesday,Morning,No
+V00038489,P0009111,ER,2024-10-17 12:49,Ambulance,Tremor,tremor; headache; weakness; numbness,4 weeks,Intermittent,4,No,No,Neurological,Fall,Thursday,Morning,Yes
+V00005402,P0001285,UrgentCare,2024-07-26 11:24,Private Car,Lab results review,lab results review; asymptomatic; follow-up,12 weeks,Gradual,0,No,No,General,Summer,Friday,Morning,Yes
+V00025577,P0006052,ER,2024-07-06 15:37,Private Car,High blood pressure,high blood pressure; edema; chest pressure,7 days,Gradual,7,No,No,Cardiovascular,Summer,Saturday,Evening,Yes
+V00026136,P0006193,ER,2024-04-04 19:51,Walk-in,Constipation,constipation; bloating; nausea,7 weeks,Intermittent,5,No,No,Gastrointestinal,Spring,Thursday,Evening,Yes
+V00022675,P0005371,ER,2024-01-12 10:59,Private Car,Fall,fall; pain; tenderness; stiffness,10 weeks,Progressive,7,No,No,Musculoskeletal,Winter,Friday,Morning,Yes
+V00006770,P0001602,UrgentCare,2024-04-25 07:41,Public Transport,Frequent urination,frequent urination; fatigue; thirst; weight change; polyuria,3 weeks,Gradual,1,No,No,Endocrine,Spring,Thursday,Morning,Yes
+V00017920,P0004249,UrgentCare,2024-07-04 13:39,Ambulance,Laceration,laceration; deformity; swelling,3 days,Sudden,9,No,No,Trauma,Summer,Thursday,Morning,No
+V00016759,P0003981,UrgentCare,2024-07-20 22:24,Walk-in,Fever,fever; sweats; body aches; fever; chills,3 days,Gradual,0,No,No,Infectious,Summer,Saturday,Evening,Yes
+V00014595,P0003466,ER,2024-01-24 15:20,Ambulance,Injury,injury; limited ROM; stiffness; swelling,1 days,Gradual,8,Yes,No,Musculoskeletal,Winter,Wednesday,Evening,No
+V00021766,P0005165,ER,2024-01-24 06:06,Private Car,Fatigue,fatigue; weight change; thirst; heat intolerance,44 weeks,Gradual,2,No,Yes,Endocrine,Winter,Wednesday,Night,No
+V00001571,P0000378,ER,2024-07-10 22:47,Private Car,Fall,fall; bruising; deformity; pain; swelling,3 days,Sudden,7,No,No,Trauma,Summer,Wednesday,Evening,Yes
+V00038410,P0009094,ER,2024-07-30 10:41,Private Car,Heartburn,heartburn; bloating; nausea; vomiting; pain,7 weeks,Sudden,5,No,No,Gastrointestinal,Summer,Tuesday,Morning,No
+V00025947,P0006146,UrgentCare,2024-10-24 20:09,Private Car,Wheezing,wheezing; wheezing; sputum; cough,2 weeks,Sudden,6,No,No,Respiratory,Fall,Thursday,Evening,No
+V00017411,P0004133,ER,2024-01-20 06:02,Private Car,Difficulty speaking,difficulty speaking; tremor; weakness,6 days,Constant,1,Yes,No,Neurological,Winter,Saturday,Night,No
+V00013965,P0003295,ER,2024-01-07 16:21,Public Transport,Abdominal pain,abdominal pain; pain; vomiting; diarrhea,2 weeks,Sudden,7,Yes,No,Gastrointestinal,Winter,Sunday,Evening,Yes
+V00040966,P0009704,UrgentCare,2024-01-03 07:43,Ambulance,Palpitations,palpitations; chest pressure; SOB,6 days,Sudden,4,No,No,Cardiovascular,Winter,Wednesday,Morning,No
+V00009729,P0002296,ER,2024-01-11 19:42,Private Car,Chest pain,chest pain; chest pressure; edema; dizziness,4 days,Intermittent,5,No,No,Cardiovascular,Winter,Thursday,Evening,Yes
+V00008140,P0001922,UrgentCare,2024-07-11 06:52,Private Car,Vaccination,vaccination; check-up; routine; screening,31 weeks,Sudden,2,No,No,General,Summer,Thursday,Night,Yes
+V00021571,P0005114,UrgentCare,2024-10-08 10:52,Private Car,Sleep problems,sleep problems; fatigue; sadness,16 weeks,Gradual,3,No,No,Mental Health,Fall,Tuesday,Morning,Yes
+V00012833,P0003034,OPD,2024-04-03 05:02,Private Car,Wheezing,wheezing; dyspnea; cough; fever,2 weeks,Sudden,3,No,No,Respiratory,Spring,Wednesday,Night,No
+V00006309,P0001495,ER,2024-10-15 09:42,Private Car,Rash,rash; malaise; fever,6 days,Sudden,7,Yes,No,Infectious,Fall,Tuesday,Morning,Yes
+V00034857,P0008251,ER,2024-04-19 15:01,Private Car,Chills,chills; sweats; body aches; malaise,5 days,Constant,7,No,No,Infectious,Spring,Friday,Evening,Yes
+V00029828,P0007072,UrgentCare,2024-04-04 12:04,Private Car,Blood in stool,blood in stool; nausea; diarrhea; pain,2 weeks,Sudden,6,No,Yes,Gastrointestinal,Spring,Thursday,Morning,Yes
+V00023070,P0005455,ER,2024-07-02 09:50,Private Car,Anxiety,anxiety; insomnia; fatigue,39 weeks,Sudden,1,No,No,Mental Health,Summer,Tuesday,Morning,Yes
+V00005458,P0001298,ER,2024-01-20 14:35,Ambulance,Fall,fall; stiffness; swelling; pain; limited ROM,1 days,Progressive,6,No,No,Musculoskeletal,Winter,Saturday,Morning,No
+V00026158,P0006198,ER,2024-10-16 08:08,Public Transport,Heartburn,heartburn; vomiting; pain; nausea; diarrhea,8 weeks,Gradual,7,No,No,Gastrointestinal,Fall,Wednesday,Morning,Yes
+V00001415,P0000339,ER,2024-01-15 05:48,Ambulance,Flu-like symptoms,flu-like symptoms; chills; body aches; malaise; sweats,7 days,Gradual,1,No,No,Infectious,Winter,Monday,Night,No
+V00019302,P0004564,OPD,2024-04-29 06:13,Walk-in,Difficulty speaking,difficulty speaking; tremor; numbness; weakness; confusion,3 days,Gradual,4,No,No,Neurological,Spring,Monday,Night,Yes
+V00022233,P0005278,UrgentCare,2024-07-16 08:58,Public Transport,Weight loss,weight loss; thirst; weight change; polyuria,28 weeks,Gradual,1,No,No,Endocrine,Summer,Tuesday,Morning,Yes
+V00002894,P0000696,ER,2024-07-09 08:36,Ambulance,Laceration,laceration; bleeding; deformity; bruising; swelling,5 days,Intermittent,6,No,No,Trauma,Summer,Tuesday,Morning,Yes
+V00029309,P0006952,ER,2024-01-11 16:48,Private Car,Fracture,fracture; swelling; bruising; deformity; bleeding,2 days,Constant,8,No,No,Trauma,Winter,Thursday,Evening,Yes
+V00039078,P0009261,ER,2024-01-23 12:40,Public Transport,Weakness,weakness; tremor; confusion,9 weeks,Gradual,7,No,No,Neurological,Winter,Tuesday,Morning,Yes
+V00013006,P0003075,OPD,2024-04-04 08:31,Private Car,Panic attack,panic attack; fatigue; sadness; panic,24 weeks,Gradual,0,No,No,Mental Health,Spring,Thursday,Morning,Yes
+V00031950,P0007573,ER,2024-01-13 16:28,Ambulance,Difficulty speaking,difficulty speaking; tremor; weakness; confusion,7 weeks,Sudden,3,No,No,Neurological,Winter,Saturday,Evening,Yes
+V00029221,P0006930,ER,2024-01-14 17:53,Walk-in,Fracture,fracture; deformity; swelling; pain; bleeding,5 days,Progressive,9,No,No,Trauma,Winter,Sunday,Evening,Yes
+V00026298,P0006233,ER,2024-01-20 14:38,Private Car,Medication refill,medication refill; screening; follow-up,29 weeks,Gradual,1,No,No,General,Winter,Saturday,Morning,No
+V00020782,P0004921,ER,2024-07-31 10:28,Private Car,Vomiting,vomiting; pain; bloating; diarrhea; vomiting,11 weeks,Intermittent,7,No,No,Gastrointestinal,Summer,Wednesday,Morning,Yes
+V00037841,P0008957,ER,2024-07-23 12:50,Walk-in,Night sweats,night sweats; fever; malaise; body aches,6 days,Gradual,0,Yes,No,Infectious,Summer,Tuesday,Morning,No
+V00022713,P0005379,ER,2024-04-29 01:14,Ambulance,Rash,rash; chills; sweats; fever,7 days,Intermittent,1,No,No,Infectious,Spring,Monday,Night,Yes
+V00015005,P0003568,UrgentCare,2024-04-12 05:51,Private Car,Difficulty breathing,difficulty breathing; fever; sputum,5 days,Gradual,6,No,No,Respiratory,Spring,Friday,Night,Yes
+V00011223,P0002665,ER,2024-10-22 15:53,Private Car,Head injury,head injury; bleeding; pain; deformity; bruising,3 days,Gradual,10,Yes,No,Trauma,Fall,Tuesday,Evening,Yes
+V00010037,P0002371,OPD,2024-04-10 17:55,Public Transport,Weight loss,weight loss; weight change; polyuria; thirst,34 weeks,Sudden,2,No,No,Endocrine,Spring,Wednesday,Evening,Yes
+V00006294,P0001492,ER,2024-07-26 06:16,Private Car,Back pain,back pain; pain; tenderness; swelling; stiffness,10 weeks,Progressive,9,Yes,No,Musculoskeletal,Summer,Friday,Night,Yes
+V00034123,P0008084,ER,2024-01-28 09:09,Ambulance,Injury,injury; tenderness; limited ROM; swelling; stiffness,6 days,Gradual,9,No,No,Musculoskeletal,Winter,Sunday,Morning,Yes
+V00003720,P0000883,ER,2024-10-12 07:24,Ambulance,Sports injury,sports injury; bleeding; bruising; swelling,4 days,Gradual,8,No,No,Trauma,Fall,Saturday,Morning,Yes
+V00019858,P0004699,ER,2024-10-04 14:00,Public Transport,Heat intolerance,heat intolerance; polyuria; heat intolerance; weight change; thirst,17 weeks,Constant,2,No,No,Endocrine,Fall,Friday,Morning,Yes
+V00015383,P0003660,ER,2024-04-18 13:14,Ambulance,Neck pain,neck pain; pain; swelling; stiffness,5 days,Gradual,8,No,No,Musculoskeletal,Spring,Thursday,Morning,Yes
+V00003116,P0000745,OPD,2024-01-21 21:50,Public Transport,Flu-like symptoms,flu-like symptoms; fever; body aches,6 days,Constant,5,No,No,Infectious,Winter,Sunday,Evening,Yes
+V00028864,P0006842,ER,2024-04-04 21:26,Walk-in,Hallucinations,hallucinations; insomnia; fatigue,13 weeks,Gradual,1,No,No,Mental Health,Spring,Thursday,Evening,Yes
+V00031210,P0007404,ER,2024-04-22 18:58,Ambulance,Agitation,agitation; sadness; anxiety; insomnia,43 weeks,Gradual,2,No,No,Mental Health,Spring,Monday,Evening,No
+V00040194,P0009520,OPD,2024-10-27 10:40,Public Transport,Sore throat,sore throat; cough; wheezing; sputum,7 days,Constant,5,No,No,Respiratory,Fall,Sunday,Morning,Yes
+V00012354,P0002926,UrgentCare,2024-04-29 09:23,Public Transport,Heat intolerance,heat intolerance; thirst; polyuria,49 weeks,Gradual,3,No,No,Endocrine,Spring,Monday,Morning,No
+V00011071,P0002625,OPD,2024-07-07 06:57,Private Car,Follow-up visit,follow-up visit; routine; screening,16 weeks,Intermittent,1,No,No,General,Summer,Sunday,Night,Yes
+V00020378,P0004830,OPD,2024-10-05 08:21,Public Transport,Frequent urination,frequent urination; heat intolerance; fatigue; weight change,23 weeks,Gradual,3,No,No,Endocrine,Fall,Saturday,Morning,No
+V00032580,P0007709,ER,2024-01-28 15:50,Private Car,Laceration,laceration; deformity; bruising; swelling; bleeding,2 days,Progressive,7,No,No,Trauma,Winter,Sunday,Evening,Yes
+V00024904,P0005891,UrgentCare,2024-07-08 14:25,Public Transport,Routine examination,routine examination; routine; screening; asymptomatic,50 weeks,Intermittent,1,No,No,General,Summer,Monday,Morning,No
+V00031046,P0007368,OPD,2024-10-26 09:14,Public Transport,Panic attack,panic attack; panic; fatigue,37 weeks,Intermittent,2,No,No,Mental Health,Fall,Saturday,Morning,No
+V00020183,P0004780,UrgentCare,2024-10-21 08:02,Public Transport,Anxiety,anxiety; panic; insomnia,38 weeks,Gradual,2,No,No,Mental Health,Fall,Monday,Morning,No
+V00002991,P0000719,UrgentCare,2024-01-28 16:24,Private Car,Dizziness,dizziness; headache; confusion; numbness,5 weeks,Intermittent,2,No,No,Neurological,Winter,Sunday,Evening,Yes
+V00007218,P0001702,UrgentCare,2024-01-11 08:40,Public Transport,Lab results review,lab results review; asymptomatic; check-up,34 weeks,Sudden,2,No,No,General,Winter,Thursday,Morning,Yes
+V00008344,P0001966,UrgentCare,2024-04-06 21:15,Public Transport,Vomiting,vomiting; pain; bloating; nausea,11 weeks,Gradual,3,No,No,Gastrointestinal,Spring,Saturday,Evening,Yes
+V00028114,P0006666,OPD,2024-10-08 07:37,Private Car,Rash,rash; chills; fever,2 days,Sudden,6,Yes,No,Infectious,Fall,Tuesday,Morning,Yes
+V00025469,P0006024,UrgentCare,2024-01-27 07:01,Private Car,Leg swelling,leg swelling; edema; dizziness; SOB; chest pressure,1 days,Sudden,4,No,No,Cardiovascular,Winter,Saturday,Morning,Yes
+V00013688,P0003232,OPD,2024-07-27 13:48,Private Car,Anxiety,anxiety; sadness; panic,44 weeks,Gradual,1,Yes,No,Mental Health,Summer,Saturday,Morning,Yes
+V00033607,P0007958,ER,2024-07-03 22:42,Public Transport,Excessive thirst,excessive thirst; fatigue; polyuria; weight change; thirst,14 weeks,Gradual,0,No,No,Endocrine,Summer,Wednesday,Evening,Yes
+V00001403,P0000336,ER,2024-10-24 16:57,Public Transport,Chest discomfort,chest discomfort; chest pressure; SOB,3 days,Sudden,7,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00005427,P0001291,UrgentCare,2024-10-20 06:27,Public Transport,Shortness of breath,shortness of breath; dizziness; chest pressure,4 days,Progressive,4,No,No,Cardiovascular,Fall,Sunday,Night,Yes
+V00011356,P0002691,ER,2024-01-17 02:07,Ambulance,Leg swelling,leg swelling; edema; palpitations; chest pressure,7 days,Sudden,6,No,No,Cardiovascular,Winter,Wednesday,Night,Yes
+V00021582,P0005117,UrgentCare,2024-04-22 21:08,Private Car,Night sweats,night sweats; fever; chills; malaise,7 days,Sudden,3,No,No,Infectious,Spring,Monday,Evening,Yes
+V00040768,P0009657,UrgentCare,2024-10-26 12:28,Public Transport,Frequent urination,frequent urination; heat intolerance; fatigue; weight change,18 weeks,Gradual,3,No,No,Endocrine,Fall,Saturday,Morning,Yes
+V00028032,P0006642,ER,2024-01-21 20:02,Private Car,Tremor,tremor; tremor; numbness,1 days,Sudden,0,No,No,Neurological,Winter,Sunday,Evening,Yes
+V00017667,P0004190,ER,2024-04-29 00:31,Ambulance,Chest pain,chest pain; chest pressure; edema; palpitations; SOB,7 days,Sudden,3,No,No,Cardiovascular,Spring,Monday,Night,Yes
+V00003019,P0000724,ER,2024-10-01 13:08,Ambulance,Injury,injury; pain; tenderness,5 days,Constant,10,No,No,Musculoskeletal,Fall,Tuesday,Morning,Yes
+V00006325,P0001498,ER,2024-07-25 08:55,Ambulance,Shortness of breath,shortness of breath; palpitations; SOB; edema; dizziness,2 days,Gradual,5,No,No,Cardiovascular,Summer,Thursday,Morning,Yes
+V00009662,P0002282,OPD,2024-10-24 13:56,Walk-in,Follow-up visit,follow-up visit; routine; asymptomatic,23 weeks,Sudden,0,No,No,General,Fall,Thursday,Morning,Yes
+V00038496,P0009113,UrgentCare,2024-01-14 16:45,Walk-in,Rash,rash; fever; malaise; chills,4 days,Gradual,6,No,No,Infectious,Winter,Sunday,Evening,Yes
+V00039226,P0009295,UrgentCare,2024-04-01 13:50,Public Transport,Difficulty breathing,difficulty breathing; fever; wheezing; dyspnea; cough,3 weeks,Progressive,6,No,No,Respiratory,Spring,Monday,Morning,No
+V00002758,P0000667,ER,2024-04-06 10:32,Public Transport,Numbness,numbness; weakness; numbness,8 weeks,Progressive,6,No,No,Neurological,Spring,Saturday,Morning,Yes
+V00036901,P0008728,ER,2024-01-13 21:04,Public Transport,Blood in stool,blood in stool; vomiting; nausea; pain; diarrhea,4 weeks,Gradual,5,No,No,Gastrointestinal,Winter,Saturday,Evening,Yes
+V00004153,P0000988,UrgentCare,2024-07-18 07:31,Private Car,Excessive thirst,excessive thirst; polyuria; thirst,51 weeks,Intermittent,1,No,No,Endocrine,Summer,Thursday,Morning,Yes
+V00008905,P0002098,OPD,2024-10-11 20:23,Ambulance,Follow-up visit,follow-up visit; routine; follow-up,32 weeks,Sudden,3,Yes,No,General,Fall,Friday,Evening,No
+V00024312,P0005755,OPD,2024-10-13 12:36,Walk-in,Weight gain,weight gain; fatigue; polyuria; heat intolerance; thirst,35 weeks,Gradual,1,No,No,Endocrine,Fall,Sunday,Morning,No
+V00015416,P0003668,ER,2024-07-10 18:17,Walk-in,Chest pain,chest pain; edema; dizziness; palpitations,2 days,Sudden,6,Yes,No,Cardiovascular,Summer,Wednesday,Evening,Yes
+V00004860,P0001159,ER,2024-04-01 17:34,Ambulance,Shortness of breath,shortness of breath; chest pressure; edema; dizziness,4 days,Sudden,6,No,No,Cardiovascular,Spring,Monday,Evening,No
+V00003026,P0000726,OPD,2024-10-17 17:15,Private Car,COVID symptoms,covid symptoms; chills; fever; sweats,3 days,Intermittent,2,No,No,Infectious,Fall,Thursday,Evening,Yes
+V00030496,P0007228,ER,2024-10-12 14:32,Ambulance,Sports injury,sports injury; swelling; bruising; bleeding,5 days,Sudden,9,No,No,Trauma,Fall,Saturday,Morning,Yes
+V00025013,P0005917,OPD,2024-07-04 09:45,Public Transport,Memory problems,memory problems; tremor; numbness; weakness,5 weeks,Sudden,4,No,No,Neurological,Summer,Thursday,Morning,No
+V00002349,P0000567,ER,2024-10-22 04:12,Public Transport,Burn,burn; deformity; bleeding; pain,4 days,Sudden,6,No,No,Trauma,Fall,Tuesday,Night,No
+V00025433,P0006014,ER,2024-10-13 06:36,Public Transport,Difficulty breathing,difficulty breathing; cough; dyspnea; fever,4 days,Sudden,7,No,No,Respiratory,Fall,Sunday,Night,Yes
+V00024421,P0005779,OPD,2024-07-07 16:35,Public Transport,Motor vehicle accident,motor vehicle accident; swelling; pain; bruising,2 hours,Sudden,6,No,No,Trauma,Summer,Sunday,Evening,Yes
+V00005877,P0001390,ER,2024-10-01 11:01,Ambulance,Tremor,tremor; weakness; numbness,10 weeks,Intermittent,6,No,No,Neurological,Fall,Tuesday,Morning,Yes
+V00034076,P0008075,ER,2024-04-23 14:36,Walk-in,Laceration,laceration; deformity; swelling; bruising,3 days,Sudden,8,No,Yes,Trauma,Spring,Tuesday,Morning,Yes
+V00015962,P0003797,OPD,2024-04-29 08:16,Public Transport,Panic attack,panic attack; sadness; anxiety,8 weeks,Sudden,1,No,No,Mental Health,Spring,Monday,Morning,Yes
+V00018502,P0004388,ER,2024-04-08 17:01,Ambulance,High blood pressure,high blood pressure; palpitations; edema,4 days,Sudden,6,No,No,Cardiovascular,Spring,Monday,Evening,No
+V00006515,P0001546,ER,2024-04-29 11:33,Ambulance,Night sweats,night sweats; malaise; fever; sweats,1 days,Progressive,5,No,No,Infectious,Spring,Monday,Morning,Yes
+V00026636,P0006321,OPD,2024-10-26 21:11,Private Car,COVID symptoms,covid symptoms; malaise; fever,6 days,Constant,0,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00022705,P0005377,ER,2024-07-15 10:54,Private Car,Abdominal pain,abdominal pain; bloating; diarrhea; pain; vomiting,5 weeks,Progressive,6,Yes,No,Gastrointestinal,Summer,Monday,Morning,Yes
+V00030018,P0007114,UrgentCare,2024-01-20 14:07,Private Car,Sore throat,sore throat; wheezing; sputum,6 days,Sudden,0,No,No,Respiratory,Winter,Saturday,Morning,Yes
+V00007135,P0001683,UrgentCare,2024-04-27 08:20,Private Car,Palpitations,palpitations; SOB; edema,5 days,Sudden,5,No,No,Cardiovascular,Spring,Saturday,Morning,Yes
+V00035116,P0008316,UrgentCare,2024-10-22 20:31,Public Transport,Check-up,check-up; routine; follow-up,26 weeks,Sudden,1,No,No,General,Fall,Tuesday,Evening,No
+V00039679,P0009394,ER,2024-01-02 06:13,Ambulance,Muscle pain,muscle pain; pain; limited ROM; swelling,5 weeks,Gradual,9,No,No,Musculoskeletal,Winter,Tuesday,Night,No
+V00025155,P0005947,OPD,2024-01-25 16:11,Walk-in,Joint pain,joint pain; stiffness; pain; tenderness,6 days,Intermittent,6,No,No,Musculoskeletal,Winter,Thursday,Evening,Yes
+V00037739,P0008928,ER,2024-01-14 14:03,Private Car,Tremor,tremor; numbness; tremor; headache; confusion,9 weeks,Sudden,2,No,No,Neurological,Winter,Sunday,Morning,Yes
+V00019960,P0004725,ER,2024-10-24 18:10,Public Transport,Excessive thirst,excessive thirst; polyuria; heat intolerance,10 weeks,Sudden,3,Yes,No,Endocrine,Fall,Thursday,Evening,Yes
+V00026008,P0006161,ER,2024-04-29 15:17,Ambulance,Chest discomfort,chest discomfort; chest pressure; SOB,3 days,Gradual,5,No,No,Cardiovascular,Spring,Monday,Evening,Yes
+V00002151,P0000521,ER,2024-04-06 16:33,Public Transport,Difficulty speaking,difficulty speaking; weakness; confusion; headache; tremor,2 days,Intermittent,7,No,Yes,Neurological,Spring,Saturday,Evening,No
+V00026295,P0006232,ER,2024-07-09 08:02,Ambulance,Back pain,back pain; limited ROM; stiffness; swelling; tenderness,2 days,Sudden,9,No,No,Musculoskeletal,Summer,Tuesday,Morning,No
+V00026405,P0006258,ER,2024-04-07 23:07,Ambulance,Fracture,fracture; deformity; pain,6 days,Progressive,8,No,No,Trauma,Spring,Sunday,Night,Yes
+V00002542,P0000619,ER,2024-07-18 12:35,Ambulance,Flu-like symptoms,flu-like symptoms; fever; sweats; chills; body aches,6 days,Sudden,7,No,No,Infectious,Summer,Thursday,Morning,No
+V00012081,P0002859,UrgentCare,2024-10-03 13:40,Private Car,Constipation,constipation; bloating; diarrhea,6 weeks,Sudden,7,No,No,Gastrointestinal,Fall,Thursday,Morning,Yes
+V00024611,P0005823,ER,2024-07-28 14:14,Walk-in,Anxiety,anxiety; anxiety; panic; insomnia,34 weeks,Constant,2,No,No,Mental Health,Summer,Sunday,Morning,Yes
+V00025889,P0006131,ER,2024-04-08 06:48,Private Car,Back pain,back pain; swelling; tenderness; stiffness; pain,4 days,Progressive,7,Yes,No,Musculoskeletal,Spring,Monday,Night,Yes
+V00023431,P0005543,ER,2024-07-29 10:48,Private Car,Flu-like symptoms,flu-like symptoms; body aches; malaise,2 days,Gradual,5,No,No,Infectious,Summer,Monday,Morning,Yes
+V00007877,P0001861,ER,2024-01-18 02:12,Public Transport,COVID symptoms,covid symptoms; malaise; fever,1 days,Sudden,4,No,No,Infectious,Winter,Thursday,Night,No
+V00013215,P0003126,UrgentCare,2024-04-10 17:49,Private Car,Agitation,agitation; fatigue; sadness; insomnia; panic,42 weeks,Progressive,3,No,No,Mental Health,Spring,Wednesday,Evening,No
+V00016432,P0003906,OPD,2024-04-09 18:51,Public Transport,Fatigue,fatigue; polyuria; heat intolerance; fatigue; thirst,19 weeks,Progressive,3,No,No,Endocrine,Spring,Tuesday,Evening,Yes
+V00022590,P0005355,UrgentCare,2024-04-19 00:52,Public Transport,Weight loss,weight loss; fatigue; heat intolerance; thirst,16 weeks,Gradual,1,No,No,Endocrine,Spring,Friday,Night,Yes
+V00016614,P0003946,UrgentCare,2024-10-31 17:29,Ambulance,High blood pressure,high blood pressure; edema; chest pressure; SOB,3 days,Sudden,6,No,No,Cardiovascular,Fall,Thursday,Evening,Yes
+V00003943,P0000937,ER,2024-04-14 22:38,Walk-in,Heartburn,heartburn; vomiting; bloating; diarrhea; nausea,2 weeks,Progressive,5,No,No,Gastrointestinal,Spring,Sunday,Evening,Yes
+V00035369,P0008379,ER,2024-07-15 19:05,Ambulance,Blood in stool,blood in stool; bloating; diarrhea; nausea; vomiting,4 weeks,Intermittent,4,No,No,Gastrointestinal,Summer,Monday,Evening,No
+V00023895,P0005661,ER,2024-10-12 16:30,Walk-in,Night sweats,night sweats; fever; malaise,2 days,Progressive,3,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00040611,P0009619,OPD,2024-04-06 10:22,Walk-in,COVID symptoms,covid symptoms; sweats; fever; chills,5 days,Sudden,3,No,No,Infectious,Spring,Saturday,Morning,No
+V00017438,P0004140,ER,2024-10-01 06:42,Private Car,Palpitations,palpitations; dizziness; SOB; chest pressure,5 days,Sudden,7,No,No,Cardiovascular,Fall,Tuesday,Night,Yes
+V00028850,P0006837,UrgentCare,2024-01-26 10:51,Private Car,Leg swelling,leg swelling; edema; palpitations,3 days,Sudden,3,No,No,Cardiovascular,Winter,Friday,Morning,Yes
+V00001378,P0000330,UrgentCare,2024-01-26 07:25,Private Car,Hallucinations,hallucinations; anxiety; panic,43 weeks,Gradual,1,No,No,Mental Health,Winter,Friday,Morning,Yes
+V00006889,P0001627,ER,2024-04-10 11:18,Public Transport,Dizziness,dizziness; confusion; headache,5 weeks,Progressive,6,No,No,Neurological,Spring,Wednesday,Morning,No
+V00022078,P0005241,ER,2024-04-13 22:02,Walk-in,Lab results review,lab results review; screening; routine; follow-up,41 weeks,Intermittent,2,No,No,General,Spring,Saturday,Evening,No
+V00014958,P0003558,UrgentCare,2024-10-25 05:10,Private Car,COVID symptoms,covid symptoms; malaise; fever,5 days,Progressive,5,No,No,Infectious,Fall,Friday,Night,Yes
+V00014311,P0003389,OPD,2024-07-30 03:53,Private Car,Wheezing,wheezing; sputum; dyspnea; cough; wheezing,4 days,Sudden,0,No,No,Respiratory,Summer,Tuesday,Night,Yes
+V00004161,P0000991,OPD,2024-01-14 19:10,Walk-in,Weight loss,weight loss; heat intolerance; fatigue; polyuria,44 weeks,Progressive,3,No,No,Endocrine,Winter,Sunday,Evening,Yes
+V00015866,P0003776,ER,2024-07-22 17:15,Public Transport,Vomiting,vomiting; bloating; nausea; diarrhea; pain,4 days,Progressive,7,No,No,Gastrointestinal,Summer,Monday,Evening,Yes
+V00023026,P0005447,ER,2024-10-29 06:30,Ambulance,Numbness,numbness; weakness; numbness; confusion,5 days,Gradual,4,No,No,Neurological,Fall,Tuesday,Night,No
+V00040469,P0009586,UrgentCare,2024-10-07 10:20,Private Car,Fatigue,fatigue; weight change; heat intolerance; thirst,11 weeks,Intermittent,1,Yes,No,Endocrine,Fall,Monday,Morning,Yes
+V00002001,P0000484,UrgentCare,2024-01-01 20:41,Private Car,Rash,rash; chills; body aches,1 days,Sudden,5,No,No,Infectious,Winter,Monday,Evening,Yes
+V00006632,P0001572,ER,2024-07-17 14:43,Ambulance,Dizziness,dizziness; weakness; numbness,9 weeks,Intermittent,1,No,No,Neurological,Summer,Wednesday,Morning,Yes
+V00032968,P0007802,UrgentCare,2024-04-02 06:51,Ambulance,Weight loss,weight loss; heat intolerance; thirst,50 weeks,Progressive,1,No,No,Endocrine,Spring,Tuesday,Night,Yes
+V00034363,P0008141,ER,2024-01-28 10:53,Private Car,Knee pain,knee pain; swelling; pain; limited ROM,2 days,Sudden,7,Yes,No,Musculoskeletal,Winter,Sunday,Morning,Yes
+V00006015,P0001424,ER,2024-01-03 07:02,Ambulance,Palpitations,palpitations; palpitations; dizziness; edema; SOB,1 days,Sudden,5,Yes,No,Cardiovascular,Winter,Wednesday,Morning,Yes
+V00040622,P0009622,ER,2024-07-20 16:08,Ambulance,Head injury,head injury; swelling; bruising; deformity,4 days,Sudden,8,Yes,Yes,Trauma,Summer,Saturday,Evening,Yes
+V00005564,P0001321,OPD,2024-10-10 08:53,Private Car,Wheezing,wheezing; wheezing; fever,2 days,Sudden,1,No,No,Respiratory,Fall,Thursday,Morning,Yes
+V00011844,P0002810,OPD,2024-07-01 15:21,Private Car,Burn,burn; bruising; bleeding,4 days,Sudden,7,No,No,Trauma,Summer,Monday,Evening,Yes
+V00022378,P0005312,ER,2024-10-27 11:43,Ambulance,Blood in stool,blood in stool; nausea; diarrhea,2 days,Gradual,5,No,No,Gastrointestinal,Fall,Sunday,Morning,Yes
+V00020480,P0004853,OPD,2024-07-13 23:24,Ambulance,Motor vehicle accident,motor vehicle accident; pain; bleeding; bruising,5 hours,Sudden,6,No,No,Trauma,Summer,Saturday,Night,No
+V00006479,P0001537,ER,2024-01-06 22:38,Ambulance,Shortness of breath,shortness of breath; dizziness; edema; SOB,2 days,Sudden,3,No,No,Cardiovascular,Winter,Saturday,Evening,Yes
+V00031990,P0007584,OPD,2024-01-26 06:30,Public Transport,Infection,infection; malaise; sweats,4 days,Gradual,1,No,No,Infectious,Winter,Friday,Night,No
+V00003231,P0000775,UrgentCare,2024-01-10 15:47,Private Car,Routine examination,routine examination; follow-up; routine; asymptomatic,8 weeks,Intermittent,3,No,No,General,Winter,Wednesday,Evening,Yes
+V00039322,P0009316,UrgentCare,2024-07-07 09:17,Private Car,Nausea,nausea; vomiting; nausea; pain,6 weeks,Intermittent,4,Yes,No,Gastrointestinal,Summer,Sunday,Morning,Yes
+V00014608,P0003470,UrgentCare,2024-04-07 22:31,Public Transport,Chest congestion,chest congestion; sputum; cough; wheezing,2 days,Sudden,4,No,No,Respiratory,Spring,Sunday,Evening,Yes
+V00015432,P0003672,UrgentCare,2024-10-21 23:30,Ambulance,Weight gain,weight gain; polyuria; heat intolerance; weight change,44 weeks,Gradual,1,No,No,Endocrine,Fall,Monday,Night,Yes
+V00006709,P0001589,ER,2024-10-19 19:27,Private Car,Fainting,fainting; SOB; edema,1 days,Sudden,6,No,No,Cardiovascular,Fall,Saturday,Evening,Yes
+V00013558,P0003204,ER,2024-07-02 12:52,Ambulance,Head injury,head injury; bleeding; bruising; pain,1 days,Sudden,8,No,No,Trauma,Summer,Tuesday,Morning,Yes
+V00024610,P0005823,ER,2024-01-09 09:42,Public Transport,Shoulder pain,shoulder pain; tenderness; pain; stiffness,7 weeks,Gradual,7,No,No,Musculoskeletal,Winter,Tuesday,Morning,Yes
+V00031062,P0007372,ER,2024-07-17 18:51,Ambulance,Weakness,weakness; numbness; weakness,6 days,Constant,0,No,No,Neurological,Summer,Wednesday,Evening,No
+V00006883,P0001625,UrgentCare,2024-07-04 19:44,Private Car,Frequent urination,frequent urination; weight change; fatigue,27 weeks,Sudden,0,No,No,Endocrine,Summer,Thursday,Evening,Yes
+V00032066,P0007598,ER,2024-04-26 08:02,Ambulance,Fall,fall; deformity; pain; swelling; bruising,5 days,Sudden,9,No,Yes,Trauma,Spring,Friday,Morning,Yes
+V00015460,P0003679,ER,2024-10-30 18:51,Ambulance,Tremor,tremor; headache; weakness; numbness,5 weeks,Progressive,7,Yes,No,Neurological,Fall,Wednesday,Evening,No
+V00016931,P0004021,ER,2024-01-07 10:45,Ambulance,Burn,burn; bruising; bleeding,4 days,Progressive,8,No,No,Trauma,Winter,Sunday,Morning,Yes
+V00013745,P0003246,UrgentCare,2024-04-18 14:29,Walk-in,Laceration,laceration; swelling; pain,1 days,Sudden,9,No,No,Trauma,Spring,Thursday,Morning,No
+V00016523,P0003928,UrgentCare,2024-10-01 10:58,Private Car,Sore throat,sore throat; cough; fever; wheezing; dyspnea,7 days,Sudden,6,No,No,Respiratory,Fall,Tuesday,Morning,Yes
+V00022665,P0005370,OPD,2024-01-20 08:14,Private Car,Shortness of breath,shortness of breath; dizziness; palpitations; SOB,6 days,Gradual,3,No,No,Cardiovascular,Winter,Saturday,Morning,Yes
+V00020136,P0004768,ER,2024-04-10 10:30,Public Transport,Joint pain,joint pain; swelling; stiffness; tenderness; limited ROM,2 days,Sudden,6,No,No,Musculoskeletal,Spring,Wednesday,Morning,No
+V00031784,P0007537,UrgentCare,2024-01-23 07:45,Ambulance,Weakness,weakness; weakness; numbness; tremor,5 days,Sudden,1,No,No,Neurological,Winter,Tuesday,Morning,No
+V00012610,P0002985,OPD,2024-04-02 12:38,Public Transport,Difficulty breathing,difficulty breathing; dyspnea; cough; wheezing,2 days,Gradual,3,No,No,Respiratory,Spring,Tuesday,Morning,Yes
+V00011681,P0002772,ER,2024-04-04 09:55,Public Transport,Chest congestion,chest congestion; dyspnea; sputum; cough; wheezing,6 days,Gradual,4,No,No,Respiratory,Spring,Thursday,Morning,No
+V00036857,P0008719,ER,2024-10-26 13:21,Ambulance,Head injury,head injury; bleeding; bruising,5 days,Gradual,6,No,No,Trauma,Fall,Saturday,Morning,Yes
+V00014899,P0003544,OPD,2024-10-11 14:17,Private Car,COVID symptoms,covid symptoms; body aches; sweats,7 days,Gradual,1,No,Yes,Infectious,Fall,Friday,Morning,Yes
+V00021715,P0005151,UrgentCare,2024-07-17 03:57,Private Car,Suicidal thoughts,suicidal thoughts; insomnia; sadness,44 weeks,Gradual,0,No,No,Mental Health,Summer,Wednesday,Night,No
+V00005267,P0001254,OPD,2024-01-11 06:31,Private Car,Wheezing,wheezing; cough; sputum; dyspnea; fever,8 weeks,Sudden,1,No,No,Respiratory,Winter,Thursday,Night,Yes
+V00024774,P0005858,UrgentCare,2024-07-22 12:24,Private Car,Blood in stool,blood in stool; diarrhea; vomiting; pain,1 days,Sudden,3,Yes,No,Gastrointestinal,Summer,Monday,Morning,Yes
+V00039196,P0009287,UrgentCare,2024-01-20 06:52,Walk-in,Chest congestion,chest congestion; fever; wheezing; dyspnea,5 weeks,Gradual,5,No,No,Respiratory,Winter,Saturday,Night,Yes
+V00001688,P0000408,UrgentCare,2024-07-04 07:23,Public Transport,Agitation,agitation; anxiety; sadness; insomnia; panic,23 weeks,Gradual,1,No,No,Mental Health,Summer,Thursday,Morning,Yes
+V00025759,P0006095,ER,2024-10-25 15:52,Public Transport,Shortness of breath,shortness of breath; sputum; fever; cough,9 weeks,Sudden,6,No,No,Respiratory,Fall,Friday,Evening,Yes
+V00003582,P0000852,ER,2024-10-11 22:41,Ambulance,Difficulty speaking,difficulty speaking; weakness; tremor; numbness; confusion,8 weeks,Sudden,4,No,No,Neurological,Fall,Friday,Evening,No
+V00025530,P0006042,OPD,2024-04-15 17:15,Private Car,Rash,rash; body aches; malaise; fever,3 days,Constant,6,No,No,Infectious,Spring,Monday,Evening,Yes
+V00036530,P0008648,UrgentCare,2024-10-12 07:39,Public Transport,Weight loss,weight loss; heat intolerance; fatigue,18 weeks,Intermittent,2,Yes,No,Endocrine,Fall,Saturday,Morning,Yes
+V00031085,P0007378,UrgentCare,2024-01-23 08:43,Ambulance,Rash,rash; body aches; sweats,1 days,Gradual,3,No,No,Infectious,Winter,Tuesday,Morning,Yes
+V00009933,P0002344,ER,2024-01-26 08:55,Private Car,Motor vehicle accident,motor vehicle accident; swelling; deformity,3 hours,Sudden,9,No,No,Trauma,Winter,Friday,Morning,Yes
+V00000749,P0000185,OPD,2024-07-27 15:28,Walk-in,Lab results review,lab results review; screening; follow-up; asymptomatic; check-up,16 weeks,Sudden,3,No,Yes,General,Summer,Saturday,Evening,Yes
+V00021441,P0005081,UrgentCare,2024-01-11 18:48,Public Transport,Difficulty breathing,difficulty breathing; fever; cough; sputum,8 weeks,Gradual,6,Yes,No,Respiratory,Winter,Thursday,Evening,No
+V00007380,P0001742,ER,2024-01-28 03:42,Ambulance,Anxiety,anxiety; sadness; insomnia; fatigue,28 weeks,Intermittent,0,No,No,Mental Health,Winter,Sunday,Night,Yes
+V00019379,P0004583,UrgentCare,2024-07-04 11:19,Ambulance,Dizziness,dizziness; confusion; headache; tremor; weakness,1 days,Sudden,2,No,No,Neurological,Summer,Thursday,Morning,Yes
+V00034653,P0008206,ER,2024-07-04 21:04,Walk-in,Blood in stool,blood in stool; bloating; pain,2 days,Sudden,6,Yes,Yes,Gastrointestinal,Summer,Thursday,Evening,Yes
+V00023692,P0005610,UrgentCare,2024-01-06 21:07,Private Car,Cough,cough; wheezing; dyspnea; fever; cough,5 days,Gradual,6,No,No,Respiratory,Winter,Saturday,Evening,No
+V00041576,P0009846,OPD,2024-01-07 20:04,Private Car,Frequent urination,frequent urination; fatigue; polyuria; weight change,40 weeks,Gradual,3,No,No,Endocrine,Winter,Sunday,Evening,No
+V00034572,P0008187,OPD,2024-10-02 07:10,Private Car,Vaccination,vaccination; asymptomatic; follow-up; screening; check-up,4 weeks,Sudden,3,No,No,General,Fall,Wednesday,Morning,Yes
+V00029841,P0007076,UrgentCare,2024-07-26 03:57,Private Car,Depression,depression; insomnia; anxiety; fatigue,6 weeks,Gradual,1,No,No,Mental Health,Summer,Friday,Night,No
+V00041815,P0009906,ER,2024-10-05 15:19,Public Transport,Flu-like symptoms,flu-like symptoms; sweats; chills; body aches,4 days,Progressive,7,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00018399,P0004363,OPD,2024-01-18 05:08,Public Transport,Shortness of breath,shortness of breath; edema; palpitations; SOB,3 days,Intermittent,6,No,No,Cardiovascular,Winter,Thursday,Night,Yes
+V00030775,P0007295,ER,2024-04-03 20:15,Ambulance,Fainting,fainting; palpitations; chest pressure,3 days,Gradual,7,No,No,Cardiovascular,Spring,Wednesday,Evening,Yes
+V00012053,P0002853,UrgentCare,2024-07-16 05:37,Public Transport,Constipation,constipation; nausea; diarrhea,4 days,Intermittent,6,No,No,Gastrointestinal,Summer,Tuesday,Night,Yes
+V00042152,P0009988,UrgentCare,2024-10-18 12:20,Private Car,Wheezing,wheezing; wheezing; fever; dyspnea,6 days,Constant,4,No,No,Respiratory,Fall,Friday,Morning,Yes
+V00028228,P0006692,ER,2024-04-05 12:00,Private Car,Fainting,fainting; edema; dizziness,5 days,Sudden,7,No,No,Cardiovascular,Spring,Friday,Morning,Yes
+V00028127,P0006669,UrgentCare,2024-01-24 21:11,Private Car,Shoulder pain,shoulder pain; tenderness; limited ROM,2 weeks,Sudden,6,No,No,Musculoskeletal,Winter,Wednesday,Evening,Yes
+V00011547,P0002740,ER,2024-10-25 08:13,Walk-in,Fainting,fainting; edema; SOB,1 days,Sudden,7,No,No,Cardiovascular,Fall,Friday,Morning,No
+V00000533,P0000135,OPD,2024-07-03 09:25,Public Transport,Depression,depression; sadness; insomnia; anxiety; panic,30 weeks,Gradual,2,No,No,Mental Health,Summer,Wednesday,Morning,Yes
+V00003417,P0000818,UrgentCare,2024-04-20 00:07,Walk-in,Heat intolerance,heat intolerance; heat intolerance; thirst; fatigue; polyuria,42 weeks,Intermittent,2,No,No,Endocrine,Spring,Saturday,Night,Yes
+V00004035,P0000958,OPD,2024-07-02 09:47,Walk-in,Heat intolerance,heat intolerance; polyuria; heat intolerance; weight change,7 weeks,Gradual,3,No,No,Endocrine,Summer,Tuesday,Morning,Yes
+V00040046,P0009485,ER,2024-04-12 17:43,Ambulance,Headache,headache; tremor; confusion; numbness; headache,7 weeks,Gradual,2,Yes,No,Neurological,Spring,Friday,Evening,Yes
+V00016165,P0003847,ER,2024-01-27 05:15,Ambulance,Head injury,head injury; bruising; deformity; bleeding; pain,5 days,Sudden,8,No,No,Trauma,Winter,Saturday,Night,Yes
+V00021352,P0005062,ER,2024-04-11 20:09,Private Car,Neck pain,neck pain; pain; limited ROM; tenderness,2 days,Gradual,10,No,Yes,Musculoskeletal,Spring,Thursday,Evening,Yes
+V00027462,P0006508,OPD,2024-04-25 00:34,Public Transport,Medication refill,medication refill; check-up; routine; screening,23 weeks,Progressive,0,No,No,General,Spring,Thursday,Night,Yes
+V00020140,P0004768,UrgentCare,2024-04-01 10:43,Ambulance,Burn,burn; deformity; bruising,7 days,Sudden,7,No,No,Trauma,Spring,Monday,Morning,Yes
+V00010064,P0002382,UrgentCare,2024-01-05 03:44,Private Car,Seizure,seizure; confusion; tremor,3 weeks,Sudden,6,No,No,Neurological,Winter,Friday,Night,Yes
+V00037986,P0008992,ER,2024-04-17 11:50,Public Transport,Tremor,tremor; weakness; tremor; confusion,7 weeks,Gradual,3,No,Yes,Neurological,Spring,Wednesday,Morning,Yes
+V00004856,P0001157,UrgentCare,2024-04-11 06:46,Private Car,Flu-like symptoms,flu-like symptoms; malaise; body aches,1 days,Sudden,2,No,No,Infectious,Spring,Thursday,Night,No
+V00019594,P0004629,ER,2024-10-04 17:21,Ambulance,Sleep problems,sleep problems; insomnia; fatigue; panic,31 weeks,Gradual,0,No,No,Mental Health,Fall,Friday,Evening,Yes
+V00027474,P0006511,OPD,2024-04-04 18:06,Private Car,Vaccination,vaccination; routine; check-up,2 weeks,Progressive,0,No,No,General,Spring,Thursday,Evening,Yes
+V00015999,P0003804,OPD,2024-10-26 09:04,Walk-in,Heat intolerance,heat intolerance; fatigue; polyuria; heat intolerance,14 weeks,Gradual,2,No,No,Endocrine,Fall,Saturday,Morning,Yes
+V00014105,P0003333,ER,2024-10-15 10:40,Ambulance,Difficulty speaking,difficulty speaking; numbness; weakness; tremor,4 days,Sudden,5,Yes,No,Neurological,Fall,Tuesday,Morning,No
+V00016029,P0003812,UrgentCare,2024-10-20 07:03,Public Transport,Back pain,back pain; limited ROM; stiffness; tenderness; pain,2 days,Gradual,6,No,No,Musculoskeletal,Fall,Sunday,Morning,No
+V00017729,P0004206,UrgentCare,2024-07-23 06:51,Ambulance,Difficulty speaking,difficulty speaking; tremor; headache,7 days,Progressive,1,Yes,No,Neurological,Summer,Tuesday,Night,Yes
+V00027487,P0006514,UrgentCare,2024-07-06 09:02,Private Car,Fever and cough,fever and cough; cough; fever; wheezing; sputum,7 days,Constant,0,No,No,Respiratory,Summer,Saturday,Morning,Yes
+V00003929,P0000933,ER,2024-01-15 13:36,Public Transport,Vomiting,vomiting; nausea; bloating; diarrhea; pain,10 weeks,Progressive,7,Yes,No,Gastrointestinal,Winter,Monday,Morning,Yes
+V00026979,P0006403,ER,2024-10-21 15:21,Ambulance,Chills,chills; chills; malaise; sweats; fever,3 days,Constant,5,No,No,Infectious,Fall,Monday,Evening,Yes
+V00033377,P0007904,ER,2024-10-16 18:33,Ambulance,Motor vehicle accident,motor vehicle accident; bleeding; deformity,1 hours,Sudden,9,Yes,No,Trauma,Fall,Wednesday,Evening,No
+V00025425,P0006013,ER,2024-04-04 08:36,Ambulance,Back pain,back pain; tenderness; stiffness,5 weeks,Progressive,8,No,No,Musculoskeletal,Spring,Thursday,Morning,Yes
+V00030995,P0007354,OPD,2024-04-06 22:41,Private Car,Fever,fever; malaise; sweats; fever,6 days,Gradual,3,No,No,Infectious,Spring,Saturday,Evening,No
+V00012221,P0002892,OPD,2024-07-22 13:27,Walk-in,Head injury,head injury; deformity; bruising; bleeding; pain,2 days,Sudden,6,No,No,Trauma,Summer,Monday,Morning,Yes
+V00033247,P0007872,OPD,2024-10-13 07:01,Ambulance,Injury,injury; stiffness; limited ROM; swelling,2 days,Intermittent,10,No,No,Musculoskeletal,Fall,Sunday,Morning,No
+V00030371,P0007198,UrgentCare,2024-01-25 09:09,Ambulance,Panic attack,panic attack; fatigue; sadness; insomnia,7 weeks,Progressive,0,No,No,Mental Health,Winter,Thursday,Morning,No
+V00034838,P0008247,UrgentCare,2024-10-01 22:59,Public Transport,Abdominal pain,abdominal pain; vomiting; nausea; pain; diarrhea,3 days,Gradual,3,No,Yes,Gastrointestinal,Fall,Tuesday,Evening,Yes
+V00021454,P0005085,UrgentCare,2024-07-08 08:03,Walk-in,Depression,depression; insomnia; panic; fatigue,43 weeks,Progressive,1,No,No,Mental Health,Summer,Monday,Morning,Yes
+V00003520,P0000839,UrgentCare,2024-01-04 10:00,Ambulance,Follow-up visit,follow-up visit; screening; check-up; asymptomatic,2 weeks,Constant,0,No,No,General,Winter,Thursday,Morning,No
+V00023781,P0005630,OPD,2024-04-03 17:43,Private Car,Lab results review,lab results review; screening; routine; asymptomatic,6 weeks,Sudden,3,No,No,General,Spring,Wednesday,Evening,Yes
+V00025285,P0005977,OPD,2024-01-05 19:47,Private Car,Excessive thirst,excessive thirst; heat intolerance; fatigue,27 weeks,Intermittent,0,No,No,Endocrine,Winter,Friday,Evening,Yes
+V00032668,P0007730,ER,2024-10-02 08:00,Public Transport,Medication refill,medication refill; routine; follow-up; screening,37 weeks,Constant,2,No,No,General,Fall,Wednesday,Morning,Yes
+V00031596,P0007491,UrgentCare,2024-04-03 04:54,Private Car,Excessive thirst,excessive thirst; thirst; polyuria; weight change,3 weeks,Gradual,3,No,No,Endocrine,Spring,Wednesday,Night,No
+V00030657,P0007265,ER,2024-10-27 11:40,Public Transport,Back pain,back pain; stiffness; pain,6 weeks,Gradual,7,No,No,Musculoskeletal,Fall,Sunday,Morning,Yes
+V00025927,P0006141,ER,2024-10-28 20:05,Ambulance,High blood pressure,high blood pressure; chest pressure; SOB,6 days,Sudden,6,No,No,Cardiovascular,Fall,Monday,Evening,Yes
+V00018341,P0004349,ER,2024-07-09 20:57,Walk-in,Chest discomfort,chest discomfort; palpitations; chest pressure,5 days,Sudden,7,No,No,Cardiovascular,Summer,Tuesday,Evening,Yes
+V00001332,P0000319,ER,2024-07-22 06:41,Ambulance,Night sweats,night sweats; malaise; chills; sweats; fever,2 days,Intermittent,4,No,No,Infectious,Summer,Monday,Night,Yes
+V00006483,P0001539,ER,2024-01-15 12:17,Public Transport,Wheezing,wheezing; sputum; fever; cough; wheezing,10 weeks,Sudden,2,No,No,Respiratory,Winter,Monday,Morning,No
+V00038689,P0009161,UrgentCare,2024-01-10 07:16,Public Transport,Difficulty breathing,difficulty breathing; sputum; cough; fever,10 weeks,Progressive,6,No,No,Respiratory,Winter,Wednesday,Morning,Yes
+V00006073,P0001439,ER,2024-01-26 18:08,Private Car,Flu-like symptoms,flu-like symptoms; chills; sweats,6 days,Sudden,1,Yes,No,Infectious,Winter,Friday,Evening,No
+V00015966,P0003798,OPD,2024-07-26 09:21,Private Car,Cough,cough; cough; fever,9 weeks,Sudden,2,No,No,Respiratory,Summer,Friday,Morning,No
+V00034079,P0008075,ER,2024-10-20 17:45,Ambulance,Shortness of breath,shortness of breath; palpitations; edema,3 days,Sudden,5,No,Yes,Cardiovascular,Fall,Sunday,Evening,Yes
+V00006187,P0001468,ER,2024-10-03 13:10,Private Car,Weight gain,weight gain; heat intolerance; polyuria; fatigue; thirst,41 weeks,Sudden,3,No,No,Endocrine,Fall,Thursday,Morning,No
+V00012559,P0002973,UrgentCare,2024-04-13 07:21,Private Car,Cough,cough; cough; wheezing; sputum,1 days,Sudden,5,No,No,Respiratory,Spring,Saturday,Morning,Yes
+V00018091,P0004291,ER,2024-10-15 09:52,Public Transport,Difficulty speaking,difficulty speaking; weakness; confusion; tremor,5 weeks,Intermittent,3,No,No,Neurological,Fall,Tuesday,Morning,Yes
+V00033212,P0007863,OPD,2024-01-18 18:47,Walk-in,Weight loss,weight loss; fatigue; weight change; polyuria,8 weeks,Intermittent,3,No,No,Endocrine,Winter,Thursday,Evening,No
+V00031764,P0007532,UrgentCare,2024-04-24 05:24,Private Car,Check-up,check-up; follow-up; asymptomatic; check-up,10 weeks,Progressive,1,No,No,General,Spring,Wednesday,Night,Yes
+V00041744,P0009889,ER,2024-04-25 12:27,Public Transport,Injury,injury; tenderness; pain,5 days,Gradual,7,No,No,Musculoskeletal,Spring,Thursday,Morning,Yes
+V00024290,P0005749,ER,2024-07-03 00:02,Public Transport,Palpitations,palpitations; chest pressure; SOB; palpitations; dizziness,1 days,Sudden,3,No,No,Cardiovascular,Summer,Wednesday,Night,Yes
+V00014002,P0003307,ER,2024-04-06 08:55,Walk-in,Headache,headache; weakness; headache; confusion; tremor,5 days,Gradual,2,No,No,Neurological,Spring,Saturday,Morning,Yes
+V00025263,P0005970,OPD,2024-01-06 14:11,Public Transport,Flu-like symptoms,flu-like symptoms; chills; body aches; malaise; fever,1 days,Sudden,1,Yes,No,Infectious,Winter,Saturday,Morning,Yes
+V00032583,P0007710,ER,2024-10-03 12:43,Private Car,Nausea,nausea; nausea; pain; diarrhea; bloating,3 days,Gradual,7,No,No,Gastrointestinal,Fall,Thursday,Morning,Yes
+V00038958,P0009227,UrgentCare,2024-01-07 09:21,Public Transport,Chest pain,chest pain; palpitations; edema; chest pressure; dizziness,3 days,Sudden,3,No,No,Cardiovascular,Winter,Sunday,Morning,No
+V00023689,P0005609,ER,2024-07-14 06:37,Private Car,Vaccination,vaccination; routine; follow-up; screening,19 weeks,Sudden,2,No,No,General,Summer,Sunday,Night,Yes
+V00037367,P0008842,UrgentCare,2024-04-11 08:57,Walk-in,Cough,cough; fever; sputum,5 days,Gradual,0,No,No,Respiratory,Spring,Thursday,Morning,Yes
+V00034033,P0008062,ER,2024-10-05 05:46,Private Car,Burn,burn; deformity; bleeding; bruising,7 days,Sudden,9,No,No,Trauma,Fall,Saturday,Night,No
+V00012641,P0002992,UrgentCare,2024-01-25 06:58,Private Car,Fainting,fainting; chest pressure; palpitations,3 days,Sudden,4,No,No,Cardiovascular,Winter,Thursday,Night,Yes
+V00031192,P0007400,ER,2024-01-16 08:01,Public Transport,Fall,fall; bruising; deformity,7 days,Sudden,8,No,No,Trauma,Winter,Tuesday,Morning,Yes
+V00028853,P0006838,UrgentCare,2024-07-16 21:39,Public Transport,Panic attack,panic attack; anxiety; insomnia; fatigue; panic,12 weeks,Intermittent,1,No,Yes,Mental Health,Summer,Tuesday,Evening,Yes
+V00002827,P0000683,UrgentCare,2024-01-12 12:02,Ambulance,High blood pressure,high blood pressure; palpitations; dizziness; SOB,7 days,Gradual,7,No,No,Cardiovascular,Winter,Friday,Morning,Yes
+V00034539,P0008180,ER,2024-10-14 09:14,Ambulance,High blood pressure,high blood pressure; edema; palpitations; chest pressure; SOB,3 days,Sudden,6,No,No,Cardiovascular,Fall,Monday,Morning,No
+V00035320,P0008367,ER,2024-04-10 11:55,Public Transport,Muscle pain,muscle pain; tenderness; swelling; stiffness,6 days,Gradual,10,Yes,No,Musculoskeletal,Spring,Wednesday,Morning,Yes
+V00002609,P0000631,ER,2024-07-08 08:26,Ambulance,Chest discomfort,chest discomfort; edema; dizziness; SOB,6 days,Constant,5,No,No,Cardiovascular,Summer,Monday,Morning,Yes
+V00012314,P0002916,ER,2024-07-23 15:51,Private Car,Muscle pain,muscle pain; swelling; stiffness,2 days,Sudden,10,No,No,Musculoskeletal,Summer,Tuesday,Evening,Yes
+V00023937,P0005670,ER,2024-01-13 16:26,Ambulance,Infection,infection; chills; sweats,5 days,Constant,3,Yes,No,Infectious,Winter,Saturday,Evening,Yes
+V00032645,P0007724,ER,2024-10-06 15:50,Private Car,Diarrhea,diarrhea; diarrhea; pain; bloating,7 weeks,Intermittent,7,No,No,Gastrointestinal,Fall,Sunday,Evening,Yes
+V00030947,P0007340,ER,2024-10-04 12:12,Ambulance,Numbness,numbness; confusion; numbness,4 weeks,Sudden,2,No,No,Neurological,Fall,Friday,Morning,Yes
+V00013331,P0003154,ER,2024-10-15 07:16,Private Car,Weight gain,weight gain; heat intolerance; thirst; fatigue; weight change,23 weeks,Gradual,3,No,No,Endocrine,Fall,Tuesday,Morning,Yes
+V00001396,P0000335,UrgentCare,2024-04-24 14:48,Ambulance,Palpitations,palpitations; dizziness; chest pressure; edema,7 days,Constant,3,No,No,Cardiovascular,Spring,Wednesday,Morning,Yes
+V00040625,P0009623,ER,2024-07-10 12:54,Private Car,Sleep problems,sleep problems; panic; insomnia; sadness; anxiety,4 weeks,Intermittent,1,No,No,Mental Health,Summer,Wednesday,Morning,No
+V00032391,P0007672,UrgentCare,2024-10-30 12:50,Ambulance,Shortness of breath,shortness of breath; SOB; edema,4 days,Sudden,3,Yes,No,Cardiovascular,Fall,Wednesday,Morning,Yes
+V00018433,P0004372,ER,2024-04-24 17:18,Private Car,Agitation,agitation; panic; sadness; insomnia; fatigue,26 weeks,Gradual,2,Yes,No,Mental Health,Spring,Wednesday,Evening,Yes
+V00028795,P0006824,OPD,2024-07-21 21:26,Public Transport,Chest congestion,chest congestion; dyspnea; fever,2 days,Constant,3,No,No,Respiratory,Summer,Sunday,Evening,Yes
+V00003735,P0000887,OPD,2024-01-26 08:18,Private Car,Depression,depression; sadness; insomnia; panic; anxiety,33 weeks,Gradual,0,No,No,Mental Health,Winter,Friday,Morning,Yes
+V00038069,P0009010,UrgentCare,2024-10-10 04:08,Walk-in,Sore throat,sore throat; wheezing; sputum,8 weeks,Intermittent,6,No,No,Respiratory,Fall,Thursday,Night,Yes
+V00004742,P0001132,UrgentCare,2024-07-02 08:21,Ambulance,Chest discomfort,chest discomfort; chest pressure; edema; dizziness,1 days,Sudden,6,No,No,Cardiovascular,Summer,Tuesday,Morning,No
+V00007987,P0001886,ER,2024-04-08 11:40,Private Car,Laceration,laceration; swelling; pain; bleeding,7 days,Sudden,8,No,No,Trauma,Spring,Monday,Morning,Yes
+V00039298,P0009312,ER,2024-07-01 05:30,Ambulance,Weight loss,weight loss; polyuria; weight change; fatigue,40 weeks,Progressive,3,Yes,No,Endocrine,Summer,Monday,Night,No
+V00015911,P0003787,OPD,2024-04-05 21:45,Private Car,Cough,cough; sputum; wheezing; dyspnea; fever,10 weeks,Gradual,5,Yes,Yes,Respiratory,Spring,Friday,Evening,Yes
+V00018240,P0004324,UrgentCare,2024-07-01 15:04,Ambulance,Difficulty speaking,difficulty speaking; weakness; numbness,4 days,Intermittent,3,No,No,Neurological,Summer,Monday,Evening,Yes
+V00025424,P0006013,ER,2024-07-08 11:51,Public Transport,Routine examination,routine examination; follow-up; screening,22 weeks,Intermittent,3,Yes,No,General,Summer,Monday,Morning,No
+V00022989,P0005440,OPD,2024-04-24 22:21,Public Transport,Vaccination,vaccination; follow-up; screening,27 weeks,Intermittent,1,No,No,General,Spring,Wednesday,Evening,Yes
+V00026698,P0006336,UrgentCare,2024-10-03 07:02,Private Car,Difficulty speaking,difficulty speaking; numbness; confusion; weakness,5 days,Constant,3,No,Yes,Neurological,Fall,Thursday,Morning,Yes
+V00033328,P0007892,UrgentCare,2024-07-03 19:16,Private Car,Heat intolerance,heat intolerance; thirst; polyuria,44 weeks,Intermittent,1,No,No,Endocrine,Summer,Wednesday,Evening,Yes
+V00035419,P0008392,ER,2024-04-26 15:54,Private Car,Sleep problems,sleep problems; anxiety; panic; fatigue; sadness,47 weeks,Constant,2,Yes,No,Mental Health,Spring,Friday,Evening,Yes
+V00014837,P0003528,OPD,2024-01-12 04:32,Walk-in,Fatigue,fatigue; heat intolerance; weight change; polyuria,46 weeks,Sudden,0,No,No,Endocrine,Winter,Friday,Night,Yes
+V00035574,P0008427,ER,2024-07-28 06:03,Ambulance,Leg swelling,leg swelling; palpitations; chest pressure; SOB,1 days,Intermittent,6,Yes,No,Cardiovascular,Summer,Sunday,Night,Yes
+V00031875,P0007559,ER,2024-01-27 11:21,Private Car,Shortness of breath,shortness of breath; palpitations; SOB,3 days,Progressive,6,No,No,Cardiovascular,Winter,Saturday,Morning,No
+V00018761,P0004447,OPD,2024-04-27 22:53,Private Car,Fall,fall; bruising; pain; bleeding; swelling,6 days,Sudden,8,No,No,Trauma,Spring,Saturday,Evening,Yes
+V00022620,P0005360,UrgentCare,2024-01-04 08:32,Ambulance,Fainting,fainting; chest pressure; palpitations; SOB; dizziness,6 days,Sudden,5,Yes,No,Cardiovascular,Winter,Thursday,Morning,Yes
+V00017910,P0004246,UrgentCare,2024-04-17 21:21,Public Transport,Motor vehicle accident,motor vehicle accident; bruising; deformity,3 hours,Sudden,8,Yes,No,Trauma,Spring,Wednesday,Evening,Yes
+V00032020,P0007590,ER,2024-01-23 17:59,Ambulance,Fainting,fainting; chest pressure; dizziness; palpitations,7 days,Sudden,6,No,No,Cardiovascular,Winter,Tuesday,Evening,Yes
+V00011714,P0002777,OPD,2024-04-18 21:34,Walk-in,Lab results review,lab results review; asymptomatic; screening; routine,22 weeks,Constant,1,No,Yes,General,Spring,Thursday,Evening,Yes
+V00009104,P0002144,OPD,2024-01-16 08:31,Walk-in,Sore throat,sore throat; fever; sputum,7 days,Gradual,3,No,No,Respiratory,Winter,Tuesday,Morning,No
+V00029654,P0007034,UrgentCare,2024-10-22 20:54,Public Transport,Weight loss,weight loss; heat intolerance; thirst; polyuria; fatigue,6 weeks,Intermittent,0,No,No,Endocrine,Fall,Tuesday,Evening,No
+V00027183,P0006444,ER,2024-07-02 04:48,Ambulance,Cough,cough; sputum; dyspnea; cough,4 weeks,Constant,2,No,No,Respiratory,Summer,Tuesday,Night,Yes
+V00026934,P0006392,OPD,2024-04-18 16:40,Public Transport,Fatigue,fatigue; fatigue; thirst; heat intolerance; polyuria,43 weeks,Gradual,0,No,Yes,Endocrine,Spring,Thursday,Evening,Yes
+V00020574,P0004874,ER,2024-01-18 07:28,Public Transport,Weakness,weakness; numbness; tremor; headache,3 days,Gradual,0,No,No,Neurological,Winter,Thursday,Morning,Yes
+V00027401,P0006493,ER,2024-01-19 10:16,Ambulance,Difficulty speaking,difficulty speaking; weakness; headache,2 days,Sudden,3,No,No,Neurological,Winter,Friday,Morning,Yes
+V00007432,P0001756,ER,2024-07-01 06:56,Private Car,Injury,injury; swelling; limited ROM; stiffness,10 weeks,Sudden,7,No,No,Musculoskeletal,Summer,Monday,Night,Yes
+V00015533,P0003692,ER,2024-10-31 13:22,Private Car,Palpitations,palpitations; edema; chest pressure; SOB,2 days,Intermittent,7,No,No,Cardiovascular,Fall,Thursday,Morning,Yes
+V00035042,P0008298,ER,2024-07-08 10:39,Ambulance,High blood pressure,high blood pressure; edema; chest pressure; dizziness; palpitations,4 days,Sudden,5,No,No,Cardiovascular,Summer,Monday,Morning,Yes
+V00021670,P0005136,UrgentCare,2024-01-23 12:42,Walk-in,Difficulty breathing,difficulty breathing; sputum; dyspnea; cough,1 days,Gradual,3,No,No,Respiratory,Winter,Tuesday,Morning,Yes
+V00010485,P0002480,UrgentCare,2024-01-19 21:46,Public Transport,Rash,rash; chills; fever; body aches,3 days,Intermittent,7,No,No,Infectious,Winter,Friday,Evening,Yes
+V00030483,P0007224,UrgentCare,2024-10-15 10:04,Ambulance,Chills,chills; body aches; malaise,2 days,Gradual,4,No,No,Infectious,Fall,Tuesday,Morning,Yes
+V00031268,P0007416,ER,2024-10-28 17:06,Private Car,Blood in stool,blood in stool; bloating; vomiting,3 weeks,Sudden,5,No,No,Gastrointestinal,Fall,Monday,Evening,Yes
+V00017209,P0004087,OPD,2024-07-31 13:54,Private Car,Follow-up visit,follow-up visit; asymptomatic; follow-up; routine; check-up,49 weeks,Gradual,2,No,No,General,Summer,Wednesday,Morning,Yes
+V00002515,P0000612,OPD,2024-01-09 16:36,Walk-in,Medication refill,medication refill; routine; check-up; screening,13 weeks,Constant,2,Yes,No,General,Winter,Tuesday,Evening,No
+V00039484,P0009352,ER,2024-04-17 04:22,Walk-in,Fall,fall; deformity; bleeding; pain; swelling,1 days,Sudden,6,No,No,Trauma,Spring,Wednesday,Night,No
+V00028571,P0006771,ER,2024-01-18 16:25,Walk-in,Infection,infection; sweats; fever; body aches,7 days,Progressive,7,No,No,Infectious,Winter,Thursday,Evening,Yes
+V00013959,P0003294,OPD,2024-04-19 14:27,Walk-in,Medication refill,medication refill; asymptomatic; check-up,48 weeks,Sudden,0,No,No,General,Spring,Friday,Morning,Yes
+V00013735,P0003244,ER,2024-10-13 15:20,Ambulance,Fever and cough,fever and cough; cough; sputum,9 weeks,Gradual,0,No,No,Respiratory,Fall,Sunday,Evening,No
+V00036863,P0008720,ER,2024-04-10 17:55,Walk-in,Laceration,laceration; bleeding; pain,7 days,Gradual,7,No,No,Trauma,Spring,Wednesday,Evening,Yes
+V00002636,P0000637,UrgentCare,2024-07-15 14:51,Ambulance,Seizure,seizure; numbness; headache; confusion,11 weeks,Gradual,1,No,No,Neurological,Summer,Monday,Morning,Yes
+V00011552,P0002741,ER,2024-01-09 11:48,Public Transport,Difficulty speaking,difficulty speaking; weakness; confusion,1 days,Gradual,6,No,No,Neurological,Winter,Tuesday,Morning,No
+V00040441,P0009579,UrgentCare,2024-10-05 07:21,Private Car,Medication refill,medication refill; routine; check-up; follow-up; screening,8 weeks,Sudden,3,Yes,No,General,Fall,Saturday,Morning,Yes
+V00009011,P0002122,ER,2024-04-28 08:14,Private Car,Vaccination,vaccination; screening; check-up; routine,6 weeks,Sudden,0,No,No,General,Spring,Sunday,Morning,Yes
+V00020135,P0004767,ER,2024-01-01 20:06,Public Transport,Seizure,seizure; confusion; headache; numbness,6 days,Sudden,2,No,No,Neurological,Winter,Monday,Evening,Yes
+V00016722,P0003973,ER,2024-07-03 14:55,Public Transport,Weight loss,weight loss; heat intolerance; polyuria; fatigue,30 weeks,Constant,1,No,No,Endocrine,Summer,Wednesday,Morning,Yes
+V00028632,P0006787,ER,2024-04-04 11:21,Public Transport,Difficulty speaking,difficulty speaking; weakness; numbness; tremor; confusion,2 weeks,Gradual,3,No,No,Neurological,Spring,Thursday,Morning,Yes
+V00038923,P0009218,ER,2024-10-29 17:07,Private Car,Fall,fall; pain; swelling; stiffness,3 days,Sudden,6,No,No,Musculoskeletal,Fall,Tuesday,Evening,No
+V00015237,P0003621,UrgentCare,2024-04-04 06:13,Private Car,Back pain,back pain; swelling; stiffness; pain,5 weeks,Intermittent,7,No,No,Musculoskeletal,Spring,Thursday,Night,No
+V00002386,P0000575,ER,2024-07-24 10:39,Ambulance,Burn,burn; pain; swelling; bleeding; deformity,5 days,Sudden,9,No,No,Trauma,Summer,Wednesday,Morning,Yes
+V00012051,P0002853,ER,2024-07-10 11:19,Private Car,Joint pain,joint pain; tenderness; stiffness,5 weeks,Sudden,10,No,No,Musculoskeletal,Summer,Wednesday,Morning,No
+V00041436,P0009813,ER,2024-07-02 21:12,Private Car,Chest pain,chest pain; dizziness; SOB; edema; palpitations,4 days,Gradual,4,No,No,Cardiovascular,Summer,Tuesday,Evening,Yes
+V00012956,P0003063,ER,2024-10-05 08:36,Ambulance,Head injury,head injury; bleeding; swelling; deformity; pain,5 days,Constant,7,No,No,Trauma,Fall,Saturday,Morning,Yes
+V00014126,P0003339,ER,2024-10-01 05:22,Public Transport,Motor vehicle accident,motor vehicle accident; bleeding; deformity; swelling; bruising,3 hours,Progressive,9,No,Yes,Trauma,Fall,Tuesday,Night,Yes
+V00025423,P0006012,OPD,2024-07-30 03:59,Public Transport,Vomiting,vomiting; vomiting; pain; bloating; diarrhea,10 weeks,Sudden,6,Yes,No,Gastrointestinal,Summer,Tuesday,Night,Yes
+V00010348,P0002448,UrgentCare,2024-10-26 03:46,Public Transport,Numbness,numbness; tremor; headache; confusion; numbness,3 weeks,Gradual,5,No,No,Neurological,Fall,Saturday,Night,Yes
+V00022172,P0005266,UrgentCare,2024-07-05 23:07,Private Car,Fever,fever; fever; malaise,4 days,Sudden,5,No,No,Infectious,Summer,Friday,Night,No
+V00015483,P0003683,ER,2024-04-18 09:03,Ambulance,Fever,fever; malaise; chills; fever; sweats,1 days,Sudden,7,No,No,Infectious,Spring,Thursday,Morning,Yes
+V00012180,P0002881,UrgentCare,2024-07-20 06:07,Private Car,Shoulder pain,shoulder pain; limited ROM; swelling; tenderness; pain,7 days,Sudden,7,No,No,Musculoskeletal,Summer,Saturday,Night,Yes
+V00012328,P0002919,ER,2024-04-05 20:13,Ambulance,Follow-up visit,follow-up visit; check-up; asymptomatic; screening,6 weeks,Intermittent,0,Yes,No,General,Spring,Friday,Evening,No
+V00024185,P0005726,UrgentCare,2024-07-15 09:29,Private Car,High blood pressure,high blood pressure; edema; chest pressure; SOB; palpitations,5 days,Gradual,4,No,No,Cardiovascular,Summer,Monday,Morning,Yes
+V00034245,P0008113,UrgentCare,2024-07-02 06:01,Walk-in,Rash,rash; chills; fever,3 days,Constant,4,No,No,Infectious,Summer,Tuesday,Night,Yes
+V00042125,P0009979,ER,2024-10-11 09:38,Private Car,Muscle pain,muscle pain; stiffness; limited ROM; pain,8 weeks,Gradual,7,No,No,Musculoskeletal,Fall,Friday,Morning,No
+V00012901,P0003049,UrgentCare,2024-10-20 08:34,Public Transport,Abdominal pain,abdominal pain; nausea; vomiting; bloating; pain,9 weeks,Sudden,5,No,No,Gastrointestinal,Fall,Sunday,Morning,Yes
+V00001292,P0000310,UrgentCare,2024-10-23 07:40,Ambulance,Laceration,laceration; bleeding; deformity,7 days,Sudden,7,No,No,Trauma,Fall,Wednesday,Morning,No
+V00032165,P0007622,OPD,2024-04-12 06:17,Public Transport,Cough,cough; sputum; wheezing; cough,10 weeks,Sudden,6,No,No,Respiratory,Spring,Friday,Night,Yes
+V00027634,P0006547,OPD,2024-07-10 20:51,Public Transport,Weight gain,weight gain; polyuria; fatigue; heat intolerance; weight change,4 weeks,Gradual,0,Yes,No,Endocrine,Summer,Wednesday,Evening,Yes
+V00026317,P0006237,UrgentCare,2024-07-03 08:47,Private Car,Shortness of breath,shortness of breath; cough; fever,9 weeks,Intermittent,3,No,No,Respiratory,Summer,Wednesday,Morning,No
+V00008123,P0001917,ER,2024-10-22 18:26,Private Car,Diarrhea,diarrhea; nausea; vomiting,4 days,Gradual,3,Yes,No,Gastrointestinal,Fall,Tuesday,Evening,Yes
+V00014760,P0003509,ER,2024-04-05 20:13,Walk-in,Fatigue,fatigue; weight change; fatigue,16 weeks,Intermittent,3,No,No,Endocrine,Spring,Friday,Evening,Yes
+V00040161,P0009512,UrgentCare,2024-01-23 13:31,Private Car,Anxiety,anxiety; sadness; fatigue,45 weeks,Gradual,1,No,No,Mental Health,Winter,Tuesday,Morning,Yes
+V00017632,P0004183,OPD,2024-10-21 10:43,Public Transport,Agitation,agitation; anxiety; insomnia,51 weeks,Gradual,3,No,No,Mental Health,Fall,Monday,Morning,Yes
+V00010830,P0002567,ER,2024-10-17 18:11,Public Transport,Chest discomfort,chest discomfort; SOB; palpitations,1 days,Sudden,7,No,No,Cardiovascular,Fall,Thursday,Evening,No
+V00015969,P0003798,ER,2024-07-18 19:37,Public Transport,Seizure,seizure; weakness; headache,11 weeks,Gradual,3,No,No,Neurological,Summer,Thursday,Evening,Yes
+V00041583,P0009847,UrgentCare,2024-07-23 23:23,Private Car,Vomiting,vomiting; pain; vomiting; bloating; nausea,4 weeks,Intermittent,6,No,No,Gastrointestinal,Summer,Tuesday,Night,Yes
+V00016202,P0003856,OPD,2024-07-25 23:53,Private Car,Blood in stool,blood in stool; nausea; bloating; vomiting; pain,4 days,Gradual,6,Yes,No,Gastrointestinal,Summer,Thursday,Night,Yes
+V00035452,P0008400,OPD,2024-04-05 23:12,Public Transport,High blood pressure,high blood pressure; palpitations; SOB; edema,5 days,Sudden,4,No,No,Cardiovascular,Spring,Friday,Night,No
+V00014112,P0003336,UrgentCare,2024-04-20 23:14,Walk-in,Sore throat,sore throat; cough; sputum,10 weeks,Sudden,4,No,No,Respiratory,Spring,Saturday,Night,Yes
+V00038737,P0009175,ER,2024-04-05 15:09,Private Car,Heartburn,heartburn; bloating; vomiting; nausea,8 weeks,Intermittent,5,No,No,Gastrointestinal,Spring,Friday,Evening,No
+V00031080,P0007377,ER,2024-04-07 09:30,Ambulance,Fainting,fainting; dizziness; SOB; palpitations,5 days,Gradual,6,No,No,Cardiovascular,Spring,Sunday,Morning,Yes
+V00040028,P0009482,ER,2024-04-02 23:27,Ambulance,Neck pain,neck pain; tenderness; swelling; limited ROM,2 weeks,Intermittent,10,No,No,Musculoskeletal,Spring,Tuesday,Night,No
+V00004337,P0001035,OPD,2024-01-22 22:26,Public Transport,Cough,cough; wheezing; cough; sputum; dyspnea,7 days,Sudden,0,No,No,Respiratory,Winter,Monday,Evening,No
+V00033975,P0008050,UrgentCare,2024-07-25 18:19,Private Car,Leg swelling,leg swelling; palpitations; chest pressure; edema,1 days,Sudden,6,No,No,Cardiovascular,Summer,Thursday,Evening,Yes
+V00025790,P0006103,UrgentCare,2024-10-23 11:59,Public Transport,Motor vehicle accident,motor vehicle accident; deformity; pain; bleeding,5 hours,Sudden,6,No,No,Trauma,Fall,Wednesday,Morning,No
+V00015885,P0003780,OPD,2024-07-14 02:07,Public Transport,Chest congestion,chest congestion; fever; dyspnea,4 weeks,Sudden,0,No,No,Respiratory,Summer,Sunday,Night,No
+V00014439,P0003425,ER,2024-10-08 12:12,Public Transport,Weakness,weakness; confusion; weakness; tremor,11 weeks,Constant,2,No,No,Neurological,Fall,Tuesday,Morning,Yes
+V00011190,P0002656,OPD,2024-04-05 19:45,Private Car,Heat intolerance,heat intolerance; heat intolerance; fatigue; weight change; thirst,46 weeks,Intermittent,1,No,No,Endocrine,Spring,Friday,Evening,Yes
+V00035476,P0008405,ER,2024-10-08 12:57,Private Car,Anxiety,anxiety; fatigue; anxiety,7 weeks,Gradual,2,Yes,No,Mental Health,Fall,Tuesday,Morning,No
+V00012897,P0003048,ER,2024-10-25 19:00,Private Car,Fall,fall; bruising; bleeding; swelling,1 days,Sudden,7,No,No,Trauma,Fall,Friday,Evening,Yes
+V00040424,P0009575,OPD,2024-07-28 13:29,Private Car,Frequent urination,frequent urination; weight change; heat intolerance; fatigue; polyuria,17 weeks,Intermittent,1,No,No,Endocrine,Summer,Sunday,Morning,Yes
+V00036672,P0008683,UrgentCare,2024-07-11 12:41,Private Car,Shoulder pain,shoulder pain; limited ROM; pain,5 weeks,Intermittent,10,No,No,Musculoskeletal,Summer,Thursday,Morning,Yes
+V00012161,P0002878,ER,2024-07-14 20:13,Public Transport,Flu-like symptoms,flu-like symptoms; sweats; body aches,6 days,Intermittent,6,No,No,Infectious,Summer,Sunday,Evening,No
+V00033409,P0007912,ER,2024-10-22 19:23,Ambulance,Memory problems,memory problems; weakness; confusion,11 weeks,Progressive,5,No,No,Neurological,Fall,Tuesday,Evening,Yes
+V00012608,P0002984,ER,2024-04-04 11:55,Ambulance,Headache,headache; tremor; confusion,7 days,Gradual,2,No,No,Neurological,Spring,Thursday,Morning,Yes
+V00008859,P0002086,UrgentCare,2024-04-18 13:58,Public Transport,Chest congestion,chest congestion; cough; fever,3 weeks,Progressive,3,No,No,Respiratory,Spring,Thursday,Morning,Yes
+V00013950,P0003292,ER,2024-07-22 10:47,Public Transport,High blood pressure,high blood pressure; dizziness; chest pressure; SOB; palpitations,1 days,Gradual,3,Yes,No,Cardiovascular,Summer,Monday,Morning,No
+V00039760,P0009410,ER,2024-07-10 10:03,Private Car,Memory problems,memory problems; confusion; headache,3 days,Sudden,1,No,No,Neurological,Summer,Wednesday,Morning,Yes
+V00024713,P0005844,UrgentCare,2024-07-15 17:03,Public Transport,Weight gain,weight gain; thirst; heat intolerance,39 weeks,Progressive,0,No,No,Endocrine,Summer,Monday,Evening,Yes
+V00032803,P0007759,UrgentCare,2024-10-16 14:22,Private Car,Vaccination,vaccination; asymptomatic; follow-up; screening,4 weeks,Intermittent,3,No,No,General,Fall,Wednesday,Morning,Yes
+V00029414,P0006976,UrgentCare,2024-10-03 14:32,Ambulance,Knee pain,knee pain; limited ROM; swelling,4 weeks,Gradual,8,No,No,Musculoskeletal,Fall,Thursday,Morning,Yes
+V00018968,P0004491,OPD,2024-01-10 18:34,Public Transport,Chest discomfort,chest discomfort; dizziness; chest pressure; edema; SOB,5 days,Gradual,4,No,No,Cardiovascular,Winter,Wednesday,Evening,Yes
+V00002580,P0000627,UrgentCare,2024-01-11 10:02,Private Car,Night sweats,night sweats; fever; body aches,4 days,Progressive,4,No,No,Infectious,Winter,Thursday,Morning,No
+V00023874,P0005655,ER,2024-10-31 09:35,Ambulance,Fracture,fracture; bleeding; pain; deformity; bruising,1 days,Sudden,6,Yes,No,Trauma,Fall,Thursday,Morning,No
+V00037309,P0008827,UrgentCare,2024-01-21 14:44,Public Transport,Nausea,nausea; nausea; pain; diarrhea; bloating,3 days,Sudden,4,No,No,Gastrointestinal,Winter,Sunday,Morning,No
+V00008719,P0002054,ER,2024-01-05 15:42,Private Car,Chest congestion,chest congestion; sputum; wheezing; cough,6 weeks,Intermittent,4,No,No,Respiratory,Winter,Friday,Evening,Yes
+V00037638,P0008905,OPD,2024-01-03 08:38,Public Transport,Difficulty breathing,difficulty breathing; sputum; cough,6 weeks,Sudden,1,No,No,Respiratory,Winter,Wednesday,Morning,Yes
+V00023128,P0005468,OPD,2024-01-28 14:28,Walk-in,Wheezing,wheezing; wheezing; cough,1 days,Sudden,0,Yes,No,Respiratory,Winter,Sunday,Morning,Yes
+V00024826,P0005870,OPD,2024-01-06 18:59,Walk-in,Check-up,check-up; check-up; screening; routine; asymptomatic,39 weeks,Sudden,2,No,No,General,Winter,Saturday,Evening,Yes
+V00022149,P0005258,OPD,2024-01-06 14:10,Walk-in,Frequent urination,frequent urination; fatigue; weight change; thirst,29 weeks,Gradual,1,No,No,Endocrine,Winter,Saturday,Morning,Yes
+V00041973,P0009943,ER,2024-10-15 05:07,Public Transport,Difficulty breathing,difficulty breathing; fever; sputum; dyspnea; cough,11 weeks,Sudden,0,No,No,Respiratory,Fall,Tuesday,Night,No
+V00004658,P0001112,ER,2024-10-07 11:23,Ambulance,Numbness,numbness; numbness; headache; weakness,7 weeks,Sudden,5,No,Yes,Neurological,Fall,Monday,Morning,Yes
+V00038721,P0009169,ER,2024-01-25 08:15,Ambulance,Numbness,numbness; headache; numbness; confusion; tremor,8 weeks,Sudden,2,No,No,Neurological,Winter,Thursday,Morning,Yes
+V00007526,P0001780,OPD,2024-01-23 05:10,Walk-in,Depression,depression; fatigue; insomnia,16 weeks,Gradual,0,No,No,Mental Health,Winter,Tuesday,Night,Yes
+V00017864,P0004237,UrgentCare,2024-10-22 11:38,Walk-in,Shortness of breath,shortness of breath; SOB; dizziness; chest pressure; edema,2 days,Intermittent,6,No,No,Cardiovascular,Fall,Tuesday,Morning,Yes
+V00037386,P0008845,OPD,2024-04-23 11:22,Private Car,Medication refill,medication refill; check-up; screening,22 weeks,Progressive,1,No,No,General,Spring,Tuesday,Morning,Yes
+V00009393,P0002214,ER,2024-04-02 04:19,Private Car,Shortness of breath,shortness of breath; chest pressure; dizziness; edema,3 days,Sudden,3,Yes,No,Cardiovascular,Spring,Tuesday,Night,Yes
+V00025389,P0006002,ER,2024-07-22 01:56,Public Transport,Chest pain,chest pain; edema; chest pressure; SOB; palpitations,7 days,Sudden,7,No,No,Cardiovascular,Summer,Monday,Night,No
+V00008351,P0001967,UrgentCare,2024-10-30 06:17,Public Transport,Fatigue,fatigue; fatigue; weight change,17 weeks,Intermittent,0,No,No,Endocrine,Fall,Wednesday,Night,Yes
+V00007871,P0001858,OPD,2024-10-01 20:09,Walk-in,Agitation,agitation; insomnia; panic; anxiety; fatigue,17 weeks,Gradual,0,Yes,No,Mental Health,Fall,Tuesday,Evening,Yes
+V00022237,P0005280,OPD,2024-01-05 19:18,Private Car,Shortness of breath,shortness of breath; palpitations; dizziness; SOB,4 days,Gradual,4,No,No,Cardiovascular,Winter,Friday,Evening,No
+V00020006,P0004738,ER,2024-10-03 07:23,Public Transport,Anxiety,anxiety; panic; insomnia; anxiety; sadness,3 weeks,Gradual,2,No,No,Mental Health,Fall,Thursday,Morning,Yes
+V00037520,P0008876,ER,2024-10-22 17:50,Ambulance,Anxiety,anxiety; panic; anxiety; sadness,39 weeks,Gradual,0,No,No,Mental Health,Fall,Tuesday,Evening,Yes
+V00032117,P0007611,ER,2024-10-26 19:34,Ambulance,Sore throat,sore throat; sputum; wheezing; cough,2 weeks,Constant,4,No,No,Respiratory,Fall,Saturday,Evening,Yes
+V00023264,P0005498,OPD,2024-01-20 06:05,Public Transport,Excessive thirst,excessive thirst; heat intolerance; thirst; fatigue; polyuria,43 weeks,Gradual,2,No,No,Endocrine,Winter,Saturday,Night,No
+V00000735,P0000181,OPD,2024-04-18 13:09,Private Car,Rash,rash; fever; malaise,2 days,Gradual,3,No,No,Infectious,Spring,Thursday,Morning,Yes
+V00028693,P0006800,OPD,2024-10-15 18:09,Public Transport,Vaccination,vaccination; screening; routine; asymptomatic,47 weeks,Sudden,2,No,No,General,Fall,Tuesday,Evening,Yes
+V00008091,P0001911,OPD,2024-07-29 10:26,Private Car,Frequent urination,frequent urination; fatigue; heat intolerance,8 weeks,Intermittent,3,No,No,Endocrine,Summer,Monday,Morning,No
+V00018481,P0004383,OPD,2024-01-08 09:30,Private Car,Excessive thirst,excessive thirst; polyuria; heat intolerance; fatigue; weight change,50 weeks,Gradual,3,No,No,Endocrine,Winter,Monday,Morning,Yes
+V00032943,P0007795,UrgentCare,2024-04-20 13:35,Ambulance,Shortness of breath,shortness of breath; fever; cough; dyspnea; wheezing,11 weeks,Intermittent,6,No,No,Respiratory,Spring,Saturday,Morning,Yes
+V00018695,P0004432,ER,2024-04-04 10:56,Ambulance,Shortness of breath,shortness of breath; SOB; palpitations,4 days,Sudden,7,No,No,Cardiovascular,Spring,Thursday,Morning,Yes
+V00002159,P0000522,OPD,2024-04-18 22:33,Public Transport,Cough,cough; wheezing; sputum; cough; dyspnea,6 weeks,Constant,3,No,No,Respiratory,Spring,Thursday,Evening,Yes
+V00017386,P0004127,ER,2024-07-25 20:27,Private Car,Sleep problems,sleep problems; sadness; fatigue; panic; insomnia,15 weeks,Intermittent,0,No,No,Mental Health,Summer,Thursday,Evening,No
+V00032513,P0007694,ER,2024-01-26 04:57,Private Car,Neck pain,neck pain; pain; stiffness; swelling,2 weeks,Sudden,7,Yes,No,Musculoskeletal,Winter,Friday,Night,Yes
+V00015119,P0003596,ER,2024-10-31 11:39,Private Car,Chest congestion,chest congestion; fever; dyspnea; wheezing; cough,8 weeks,Intermittent,6,No,No,Respiratory,Fall,Thursday,Morning,Yes
+V00005504,P0001309,ER,2024-01-27 09:43,Ambulance,Heartburn,heartburn; bloating; nausea; diarrhea,11 weeks,Sudden,5,No,Yes,Gastrointestinal,Winter,Saturday,Morning,Yes
+V00022447,P0005325,ER,2024-04-16 06:41,Ambulance,Knee pain,knee pain; swelling; stiffness,11 weeks,Gradual,8,No,No,Musculoskeletal,Spring,Tuesday,Night,Yes
+V00025743,P0006092,ER,2024-07-10 19:00,Ambulance,Fracture,fracture; bleeding; bruising,4 days,Intermittent,8,No,No,Trauma,Summer,Wednesday,Evening,No
+V00038538,P0009127,UrgentCare,2024-04-07 12:50,Ambulance,Lab results review,lab results review; follow-up; check-up,40 weeks,Constant,1,No,Yes,General,Spring,Sunday,Morning,Yes
+V00000232,P0000060,UrgentCare,2024-04-28 13:24,Ambulance,Weight gain,weight gain; thirst; fatigue,35 weeks,Constant,1,No,No,Endocrine,Spring,Sunday,Morning,Yes
+V00012514,P0002962,OPD,2024-04-06 08:32,Public Transport,Cough,cough; dyspnea; fever,1 days,Intermittent,1,Yes,No,Respiratory,Spring,Saturday,Morning,Yes
+V00024927,P0005897,OPD,2024-07-02 12:43,Ambulance,Memory problems,memory problems; tremor; headache,5 days,Gradual,7,No,No,Neurological,Summer,Tuesday,Morning,Yes
+V00012485,P0002955,ER,2024-10-02 15:49,Ambulance,Fever and cough,fever and cough; cough; wheezing,3 weeks,Intermittent,4,No,No,Respiratory,Fall,Wednesday,Evening,Yes
+V00012312,P0002915,ER,2024-10-19 14:45,Walk-in,Seizure,seizure; tremor; numbness; weakness; confusion,7 weeks,Intermittent,3,No,No,Neurological,Fall,Saturday,Morning,Yes
+V00018216,P0004320,OPD,2024-10-12 09:39,Ambulance,Panic attack,panic attack; insomnia; sadness; fatigue; panic,16 weeks,Progressive,1,No,No,Mental Health,Fall,Saturday,Morning,Yes
+V00027169,P0006440,ER,2024-04-03 12:24,Ambulance,Leg swelling,leg swelling; SOB; dizziness; chest pressure,7 days,Sudden,5,No,No,Cardiovascular,Spring,Wednesday,Morning,Yes
+V00016402,P0003901,ER,2024-10-21 16:47,Private Car,Anxiety,anxiety; panic; insomnia; anxiety,21 weeks,Intermittent,2,No,No,Mental Health,Fall,Monday,Evening,Yes
+V00020484,P0004853,UrgentCare,2024-04-19 21:24,Public Transport,Fracture,fracture; bruising; pain; swelling,2 days,Gradual,10,No,No,Trauma,Spring,Friday,Evening,Yes
+V00000626,P0000157,ER,2024-04-27 13:21,Private Car,Flu-like symptoms,flu-like symptoms; malaise; fever,4 days,Sudden,5,No,No,Infectious,Spring,Saturday,Morning,Yes
+V00003170,P0000757,ER,2024-07-16 18:27,Walk-in,Vomiting,vomiting; pain; bloating; vomiting,2 days,Sudden,7,No,No,Gastrointestinal,Summer,Tuesday,Evening,No
+V00003002,P0000722,UrgentCare,2024-01-18 12:03,Private Car,Abdominal pain,abdominal pain; vomiting; nausea; bloating,1 days,Sudden,7,Yes,No,Gastrointestinal,Winter,Thursday,Morning,Yes
+V00012691,P0003003,UrgentCare,2024-04-21 09:51,Walk-in,Fainting,fainting; chest pressure; palpitations; dizziness; SOB,3 days,Sudden,7,No,No,Cardiovascular,Spring,Sunday,Morning,Yes
+V00009239,P0002177,OPD,2024-07-26 21:45,Private Car,Chest discomfort,chest discomfort; SOB; dizziness,1 days,Intermittent,5,No,No,Cardiovascular,Summer,Friday,Evening,No
+V00016805,P0003992,ER,2024-04-24 11:09,Walk-in,Laceration,laceration; swelling; bleeding; deformity; bruising,6 days,Sudden,7,No,No,Trauma,Spring,Wednesday,Morning,Yes
+V00004950,P0001180,OPD,2024-04-29 07:16,Walk-in,Chest pain,chest pain; palpitations; SOB,2 days,Intermittent,4,No,No,Cardiovascular,Spring,Monday,Morning,Yes
+V00041630,P0009860,OPD,2024-10-01 19:15,Public Transport,Constipation,constipation; vomiting; nausea,5 days,Intermittent,5,No,No,Gastrointestinal,Fall,Tuesday,Evening,Yes
+V00029004,P0006876,ER,2024-01-27 02:02,Private Car,Fall,fall; swelling; limited ROM; tenderness,6 days,Gradual,7,No,No,Musculoskeletal,Winter,Saturday,Night,Yes
+V00022639,P0005364,UrgentCare,2024-01-01 15:00,Public Transport,Seizure,seizure; tremor; confusion; weakness; headache,3 days,Sudden,1,No,No,Neurological,Winter,Monday,Evening,Yes
+V00012737,P0003014,UrgentCare,2024-10-12 21:00,Public Transport,Rash,rash; malaise; chills; fever; body aches,6 days,Gradual,2,No,No,Infectious,Fall,Saturday,Evening,No
+V00015436,P0003673,OPD,2024-07-31 07:29,Private Car,High blood pressure,high blood pressure; chest pressure; palpitations; SOB,7 days,Progressive,4,No,No,Cardiovascular,Summer,Wednesday,Morning,No
+V00021335,P0005059,ER,2024-04-27 12:00,Ambulance,Weakness,weakness; tremor; headache,4 days,Gradual,6,No,No,Neurological,Spring,Saturday,Morning,No
+V00006367,P0001507,OPD,2024-10-10 16:07,Walk-in,Night sweats,night sweats; sweats; malaise; fever; chills,1 days,Constant,5,No,No,Infectious,Fall,Thursday,Evening,No
+V00029780,P0007063,OPD,2024-10-04 08:02,Private Car,Chills,chills; malaise; sweats,3 days,Gradual,2,No,No,Infectious,Fall,Friday,Morning,Yes
+V00019822,P0004690,ER,2024-07-09 01:44,Walk-in,Motor vehicle accident,motor vehicle accident; bleeding; swelling; deformity,3 hours,Sudden,7,No,No,Trauma,Summer,Tuesday,Night,Yes
+V00021026,P0004983,ER,2024-07-30 12:33,Private Car,Chest pain,chest pain; edema; palpitations; SOB; dizziness,1 days,Sudden,4,No,No,Cardiovascular,Summer,Tuesday,Morning,No
+V00032005,P0007587,OPD,2024-04-19 07:23,Private Car,Numbness,numbness; tremor; confusion; numbness,6 days,Gradual,5,No,No,Neurological,Spring,Friday,Morning,No
+V00018866,P0004467,ER,2024-04-04 08:57,Walk-in,Nausea,nausea; vomiting; nausea; bloating,1 days,Gradual,4,No,No,Gastrointestinal,Spring,Thursday,Morning,Yes
+V00027153,P0006437,OPD,2024-07-27 06:55,Private Car,High blood pressure,high blood pressure; chest pressure; SOB; edema; dizziness,5 days,Intermittent,5,No,No,Cardiovascular,Summer,Saturday,Night,Yes
+V00015040,P0003577,OPD,2024-01-25 22:27,Public Transport,COVID symptoms,covid symptoms; sweats; chills; body aches,6 days,Progressive,3,No,No,Infectious,Winter,Thursday,Evening,Yes
+V00000324,P0000084,ER,2024-04-21 18:37,Ambulance,Head injury,head injury; pain; bruising; bleeding,2 days,Sudden,8,No,No,Trauma,Spring,Sunday,Evening,Yes
+V00040284,P0009540,UrgentCare,2024-01-27 20:10,Walk-in,Excessive thirst,excessive thirst; thirst; heat intolerance; polyuria,18 weeks,Gradual,3,No,No,Endocrine,Winter,Saturday,Evening,Yes
+V00014945,P0003554,ER,2024-01-16 11:38,Walk-in,Dizziness,dizziness; headache; numbness; weakness; confusion,6 weeks,Gradual,0,Yes,No,Neurological,Winter,Tuesday,Morning,Yes
+V00004157,P0000991,UrgentCare,2024-01-25 13:46,Private Car,Leg swelling,leg swelling; edema; chest pressure,2 days,Sudden,4,No,No,Cardiovascular,Winter,Thursday,Morning,No
+V00004680,P0001117,UrgentCare,2024-04-16 13:25,Ambulance,Lab results review,lab results review; screening; routine; check-up; asymptomatic,46 weeks,Sudden,0,No,No,General,Spring,Tuesday,Morning,No
+V00035051,P0008300,UrgentCare,2024-01-18 16:19,Public Transport,Sore throat,sore throat; wheezing; sputum; fever,4 days,Progressive,0,No,No,Respiratory,Winter,Thursday,Evening,Yes
+V00023243,P0005492,UrgentCare,2024-10-03 08:49,Private Car,Leg swelling,leg swelling; SOB; chest pressure,1 days,Progressive,5,No,No,Cardiovascular,Fall,Thursday,Morning,Yes
+V00024482,P0005793,OPD,2024-10-04 08:21,Walk-in,Sleep problems,sleep problems; anxiety; panic; insomnia,35 weeks,Progressive,2,No,No,Mental Health,Fall,Friday,Morning,Yes
+V00023033,P0005448,UrgentCare,2024-04-26 10:07,Public Transport,Seizure,seizure; confusion; weakness,10 weeks,Gradual,4,No,Yes,Neurological,Spring,Friday,Morning,Yes
+V00005937,P0001404,OPD,2024-04-20 18:37,Walk-in,Fatigue,fatigue; weight change; polyuria; fatigue; heat intolerance,26 weeks,Sudden,2,No,No,Endocrine,Spring,Saturday,Evening,Yes
+V00000726,P0000179,UrgentCare,2024-01-03 03:36,Private Car,Panic attack,panic attack; fatigue; sadness,28 weeks,Gradual,1,No,No,Mental Health,Winter,Wednesday,Night,Yes
+V00035603,P0008433,ER,2024-07-02 04:24,Ambulance,Burn,burn; deformity; pain,4 days,Sudden,6,Yes,No,Trauma,Summer,Tuesday,Night,Yes
+V00018479,P0004383,ER,2024-01-13 17:56,Ambulance,Fainting,fainting; chest pressure; palpitations; edema; SOB,1 days,Sudden,7,No,No,Cardiovascular,Winter,Saturday,Evening,Yes
+V00021073,P0004995,ER,2024-01-28 10:57,Ambulance,Vomiting,vomiting; pain; nausea,5 days,Gradual,4,No,No,Gastrointestinal,Winter,Sunday,Morning,Yes
+V00014721,P0003499,ER,2024-07-29 19:17,Ambulance,Vaccination,vaccination; check-up; follow-up,7 weeks,Progressive,0,No,No,General,Summer,Monday,Evening,Yes
+V00005626,P0001334,ER,2024-01-24 17:44,Public Transport,Motor vehicle accident,motor vehicle accident; pain; swelling,1 hours,Sudden,7,No,No,Trauma,Winter,Wednesday,Evening,Yes
+V00024775,P0005858,UrgentCare,2024-07-26 02:32,Private Car,Chest congestion,chest congestion; fever; dyspnea,4 days,Gradual,6,No,No,Respiratory,Summer,Friday,Night,Yes
+V00009888,P0002333,OPD,2024-07-29 14:19,Walk-in,Sleep problems,sleep problems; fatigue; anxiety; insomnia,9 weeks,Intermittent,1,No,No,Mental Health,Summer,Monday,Morning,No
+V00011642,P0002763,ER,2024-01-07 18:16,Private Car,High blood pressure,high blood pressure; palpitations; chest pressure; edema,6 days,Sudden,5,No,No,Cardiovascular,Winter,Sunday,Evening,No
+V00003674,P0000873,OPD,2024-01-11 23:04,Private Car,Weight gain,weight gain; fatigue; weight change; polyuria; heat intolerance,11 weeks,Gradual,1,No,No,Endocrine,Winter,Thursday,Night,Yes
+V00011421,P0002706,ER,2024-01-05 08:55,Public Transport,Difficulty breathing,difficulty breathing; cough; fever,8 weeks,Intermittent,7,No,No,Respiratory,Winter,Friday,Morning,Yes
+V00002814,P0000679,OPD,2024-10-25 17:15,Walk-in,Excessive thirst,excessive thirst; weight change; heat intolerance; fatigue; polyuria,2 weeks,Progressive,1,No,No,Endocrine,Fall,Friday,Evening,Yes
+V00033520,P0007935,OPD,2024-10-24 09:36,Private Car,Infection,infection; fever; chills; malaise,6 days,Sudden,0,No,No,Infectious,Fall,Thursday,Morning,No
+V00025438,P0006015,OPD,2024-10-15 20:20,Private Car,Heat intolerance,heat intolerance; heat intolerance; weight change; thirst; polyuria,51 weeks,Sudden,3,No,No,Endocrine,Fall,Tuesday,Evening,Yes
+V00001682,P0000407,ER,2024-01-28 09:47,Ambulance,Vaccination,vaccination; check-up; asymptomatic; routine,2 weeks,Sudden,2,No,No,General,Winter,Sunday,Morning,Yes
+V00001671,P0000404,UrgentCare,2024-01-19 14:14,Private Car,Head injury,head injury; bruising; deformity,3 days,Sudden,8,No,No,Trauma,Winter,Friday,Morning,Yes
+V00037810,P0008950,OPD,2024-01-15 06:30,Walk-in,Night sweats,night sweats; sweats; body aches; malaise,5 days,Gradual,0,No,No,Infectious,Winter,Monday,Night,No
+V00025825,P0006112,ER,2024-04-18 08:31,Public Transport,Numbness,numbness; tremor; numbness; weakness,1 days,Sudden,7,No,No,Neurological,Spring,Thursday,Morning,Yes
+V00033902,P0008030,ER,2024-10-14 17:57,Public Transport,Neck pain,neck pain; swelling; limited ROM; stiffness; pain,2 days,Progressive,9,No,No,Musculoskeletal,Fall,Monday,Evening,No
+V00034030,P0008061,UrgentCare,2024-01-07 07:13,Walk-in,Muscle pain,muscle pain; limited ROM; swelling,10 weeks,Sudden,6,No,No,Musculoskeletal,Winter,Sunday,Morning,Yes
+V00012441,P0002946,OPD,2024-01-06 21:37,Walk-in,Check-up,check-up; screening; follow-up,13 weeks,Sudden,2,No,No,General,Winter,Saturday,Evening,Yes
+V00007340,P0001732,UrgentCare,2024-10-02 09:17,Private Car,Sore throat,sore throat; dyspnea; sputum,4 days,Gradual,6,No,No,Respiratory,Fall,Wednesday,Morning,Yes
+V00003837,P0000909,OPD,2024-04-30 08:42,Private Car,Hallucinations,hallucinations; insomnia; panic; sadness; anxiety,39 weeks,Gradual,1,No,No,Mental Health,Spring,Tuesday,Morning,Yes
+V00032301,P0007653,UrgentCare,2024-04-26 08:50,Public Transport,Fall,fall; limited ROM; tenderness; stiffness,7 days,Sudden,7,No,No,Musculoskeletal,Spring,Friday,Morning,Yes
+V00040278,P0009539,UrgentCare,2024-04-28 10:09,Private Car,Heat intolerance,heat intolerance; heat intolerance; thirst,24 weeks,Sudden,3,No,No,Endocrine,Spring,Sunday,Morning,Yes
+V00033138,P0007846,OPD,2024-04-30 13:26,Public Transport,Heartburn,heartburn; bloating; pain; vomiting; diarrhea,4 weeks,Constant,5,No,No,Gastrointestinal,Spring,Tuesday,Morning,No
+V00000730,P0000180,ER,2024-01-18 04:40,Private Car,Sports injury,sports injury; pain; deformity; bruising,1 days,Constant,6,No,No,Trauma,Winter,Thursday,Night,Yes
+V00013126,P0003104,ER,2024-10-23 07:30,Ambulance,Vomiting,vomiting; vomiting; nausea; pain; bloating,4 days,Progressive,5,No,No,Gastrointestinal,Fall,Wednesday,Morning,Yes
+V00037197,P0008797,ER,2024-10-19 02:47,Ambulance,Weight loss,weight loss; weight change; thirst; polyuria,17 weeks,Gradual,0,No,No,Endocrine,Fall,Saturday,Night,Yes
+V00025846,P0006117,ER,2024-04-11 11:03,Public Transport,Chest discomfort,chest discomfort; palpitations; chest pressure; SOB; edema,1 days,Sudden,6,No,No,Cardiovascular,Spring,Thursday,Morning,Yes
+V00020500,P0004858,ER,2024-07-11 22:59,Public Transport,Seizure,seizure; numbness; confusion; headache,4 days,Gradual,7,No,No,Neurological,Summer,Thursday,Evening,No
+V00018088,P0004289,ER,2024-07-03 17:58,Public Transport,Routine examination,routine examination; follow-up; asymptomatic,20 weeks,Constant,0,No,No,General,Summer,Wednesday,Evening,Yes
+V00004730,P0001130,ER,2024-04-03 19:53,Private Car,Seizure,seizure; weakness; headache; numbness,7 weeks,Gradual,6,No,No,Neurological,Spring,Wednesday,Evening,Yes
+V00015102,P0003592,ER,2024-07-12 17:03,Public Transport,Motor vehicle accident,motor vehicle accident; bleeding; pain; deformity; swelling,5 hours,Intermittent,7,No,No,Trauma,Summer,Friday,Evening,Yes
+V00040451,P0009582,ER,2024-10-15 16:37,Ambulance,Motor vehicle accident,motor vehicle accident; swelling; pain; bruising; bleeding,4 hours,Sudden,8,No,No,Trauma,Fall,Tuesday,Evening,No
+V00004326,P0001032,ER,2024-01-13 09:30,Ambulance,High blood pressure,high blood pressure; edema; chest pressure; dizziness; palpitations,3 days,Sudden,6,No,Yes,Cardiovascular,Winter,Saturday,Morning,No
+V00039947,P0009461,OPD,2024-04-27 19:51,Public Transport,Vomiting,vomiting; nausea; bloating,4 weeks,Sudden,3,No,No,Gastrointestinal,Spring,Saturday,Evening,No
+V00029217,P0006928,UrgentCare,2024-04-16 09:00,Walk-in,Shortness of breath,shortness of breath; cough; dyspnea,6 weeks,Gradual,6,No,No,Respiratory,Spring,Tuesday,Morning,Yes
+V00019487,P0004607,ER,2024-10-26 13:13,Public Transport,Anxiety,anxiety; fatigue; anxiety; panic; sadness,9 weeks,Gradual,2,No,No,Mental Health,Fall,Saturday,Morning,Yes
+V00002768,P0000669,ER,2024-07-31 15:40,Ambulance,Neck pain,neck pain; tenderness; swelling; limited ROM,4 days,Sudden,10,No,No,Musculoskeletal,Summer,Wednesday,Evening,No
+V00011627,P0002760,OPD,2024-04-09 10:52,Walk-in,Heat intolerance,heat intolerance; weight change; thirst; polyuria,34 weeks,Progressive,0,No,No,Endocrine,Spring,Tuesday,Morning,No
+V00038240,P0009052,ER,2024-07-06 22:49,Ambulance,Fall,fall; bleeding; bruising,3 days,Sudden,10,No,No,Trauma,Summer,Saturday,Evening,No
+V00000937,P0000233,UrgentCare,2024-01-05 15:18,Private Car,Blood in stool,blood in stool; diarrhea; vomiting,9 weeks,Constant,4,No,No,Gastrointestinal,Winter,Friday,Evening,Yes
+V00003215,P0000771,ER,2024-07-04 00:23,Ambulance,Head injury,head injury; pain; bleeding,5 days,Sudden,10,No,No,Trauma,Summer,Thursday,Night,Yes
+V00000262,P0000067,ER,2024-04-04 06:25,Private Car,Dizziness,dizziness; weakness; confusion; tremor; numbness,7 weeks,Gradual,2,No,No,Neurological,Spring,Thursday,Night,No
+V00001681,P0000407,OPD,2024-04-14 21:08,Public Transport,Panic attack,panic attack; insomnia; fatigue; anxiety,2 weeks,Gradual,2,No,No,Mental Health,Spring,Sunday,Evening,No
+V00012460,P0002951,ER,2024-01-18 08:59,Private Car,Knee pain,knee pain; tenderness; stiffness,1 days,Progressive,6,Yes,No,Musculoskeletal,Winter,Thursday,Morning,Yes
+V00035837,P0008486,UrgentCare,2024-01-24 18:14,Private Car,Back pain,back pain; tenderness; stiffness; swelling; pain,2 days,Gradual,6,No,No,Musculoskeletal,Winter,Wednesday,Evening,Yes
+V00012855,P0003038,ER,2024-04-06 12:14,Walk-in,Shortness of breath,shortness of breath; chest pressure; dizziness; palpitations; edema,2 days,Progressive,7,No,No,Cardiovascular,Spring,Saturday,Morning,Yes
+V00040097,P0009496,ER,2024-04-27 09:49,Walk-in,Agitation,agitation; fatigue; panic; anxiety; insomnia,40 weeks,Progressive,0,No,No,Mental Health,Spring,Saturday,Morning,Yes
+V00040827,P0009671,ER,2024-04-27 03:02,Ambulance,Joint pain,joint pain; tenderness; swelling,6 weeks,Intermittent,9,No,No,Musculoskeletal,Spring,Saturday,Night,Yes
+V00034953,P0008278,UrgentCare,2024-10-29 07:24,Private Car,Flu-like symptoms,flu-like symptoms; body aches; fever; malaise; chills,4 days,Sudden,6,No,No,Infectious,Fall,Tuesday,Morning,Yes
+V00014447,P0003427,ER,2024-04-22 17:58,Public Transport,Fall,fall; limited ROM; stiffness,6 weeks,Gradual,7,Yes,No,Musculoskeletal,Spring,Monday,Evening,Yes
+V00025809,P0006108,ER,2024-10-09 07:05,Private Car,Chest pain,chest pain; SOB; chest pressure; palpitations,2 days,Sudden,7,No,No,Cardiovascular,Fall,Wednesday,Morning,Yes
+V00028721,P0006808,ER,2024-01-14 08:38,Private Car,Memory problems,memory problems; tremor; headache; weakness,3 weeks,Constant,3,No,No,Neurological,Winter,Sunday,Morning,Yes
+V00013132,P0003105,OPD,2024-07-16 09:21,Ambulance,Fainting,fainting; palpitations; dizziness; chest pressure,6 days,Sudden,6,No,No,Cardiovascular,Summer,Tuesday,Morning,No
+V00024935,P0005899,ER,2024-01-16 05:20,Ambulance,Tremor,tremor; weakness; tremor,11 weeks,Gradual,7,Yes,No,Neurological,Winter,Tuesday,Night,Yes
+V00015952,P0003794,UrgentCare,2024-10-19 07:58,Public Transport,Head injury,head injury; bruising; swelling; pain,2 days,Sudden,6,No,No,Trauma,Fall,Saturday,Morning,Yes
+V00042103,P0009972,ER,2024-07-27 11:37,Ambulance,Shortness of breath,shortness of breath; SOB; palpitations; edema; chest pressure,3 days,Sudden,6,Yes,No,Cardiovascular,Summer,Saturday,Morning,Yes
+V00033224,P0007865,ER,2024-04-15 07:02,Private Car,Laceration,laceration; deformity; bleeding; bruising; pain,7 days,Sudden,9,No,No,Trauma,Spring,Monday,Morning,Yes
+V00018115,P0004295,ER,2024-01-09 12:01,Ambulance,Chest pain,chest pain; edema; palpitations; SOB; dizziness,3 days,Sudden,7,No,No,Cardiovascular,Winter,Tuesday,Morning,Yes
+V00034432,P0008155,UrgentCare,2024-04-05 19:05,Private Car,Cough,cough; wheezing; dyspnea,4 days,Constant,4,No,No,Respiratory,Spring,Friday,Evening,Yes
+V00023559,P0005575,ER,2024-07-25 21:52,Ambulance,Fever,fever; fever; body aches; chills,2 days,Progressive,7,No,No,Infectious,Summer,Thursday,Evening,Yes
+V00012859,P0003039,UrgentCare,2024-01-25 10:08,Public Transport,Fever and cough,fever and cough; dyspnea; wheezing; cough,7 days,Intermittent,3,No,No,Respiratory,Winter,Thursday,Morning,Yes
+V00023690,P0005609,ER,2024-10-05 19:01,Public Transport,Blood in stool,blood in stool; nausea; bloating; vomiting; diarrhea,9 weeks,Intermittent,4,No,No,Gastrointestinal,Fall,Saturday,Evening,Yes
+V00001906,P0000460,UrgentCare,2024-04-09 09:59,Private Car,Hallucinations,hallucinations; fatigue; insomnia; anxiety; sadness,20 weeks,Progressive,1,No,No,Mental Health,Spring,Tuesday,Morning,Yes
+V00016270,P0003871,UrgentCare,2024-07-11 07:20,Ambulance,Burn,burn; pain; deformity; bruising; swelling,5 days,Sudden,6,No,No,Trauma,Summer,Thursday,Morning,No
+V00040071,P0009491,ER,2024-04-05 18:27,Ambulance,Wheezing,wheezing; sputum; dyspnea,5 days,Progressive,0,No,No,Respiratory,Spring,Friday,Evening,Yes
+V00036361,P0008606,UrgentCare,2024-04-18 11:05,Private Car,Night sweats,night sweats; fever; malaise; sweats; body aches,4 days,Constant,5,No,No,Infectious,Spring,Thursday,Morning,Yes
+V00012102,P0002865,ER,2024-10-05 15:28,Walk-in,Sore throat,sore throat; fever; sputum; dyspnea,2 days,Intermittent,2,No,No,Respiratory,Fall,Saturday,Evening,No
+V00035847,P0008489,ER,2024-07-07 12:05,Ambulance,Abdominal pain,abdominal pain; vomiting; nausea,11 weeks,Constant,4,No,No,Gastrointestinal,Summer,Sunday,Morning,Yes
+V00002659,P0000643,ER,2024-07-10 19:04,Ambulance,Chest pain,chest pain; edema; palpitations,7 days,Sudden,4,No,No,Cardiovascular,Summer,Wednesday,Evening,No
+V00010875,P0002577,UrgentCare,2024-01-06 04:52,Public Transport,Excessive thirst,excessive thirst; heat intolerance; polyuria,46 weeks,Intermittent,0,No,No,Endocrine,Winter,Saturday,Night,No
+V00035664,P0008447,ER,2024-07-07 11:22,Ambulance,Anxiety,anxiety; insomnia; anxiety; panic,4 weeks,Intermittent,1,No,No,Mental Health,Summer,Sunday,Morning,Yes
+V00013237,P0003131,UrgentCare,2024-10-28 06:55,Walk-in,Head injury,head injury; deformity; bruising; bleeding,2 days,Intermittent,6,No,No,Trauma,Fall,Monday,Night,Yes
+V00029112,P0006903,ER,2024-10-07 13:21,Ambulance,Cough,cough; dyspnea; cough; wheezing,4 days,Sudden,4,No,No,Respiratory,Fall,Monday,Morning,Yes
+V00022465,P0005328,UrgentCare,2024-04-16 07:54,Public Transport,Diarrhea,diarrhea; bloating; pain,7 weeks,Progressive,5,No,No,Gastrointestinal,Spring,Tuesday,Morning,Yes
+V00021971,P0005214,UrgentCare,2024-07-31 10:21,Private Car,Weakness,weakness; confusion; weakness,3 days,Sudden,2,No,No,Neurological,Summer,Wednesday,Morning,No
+V00031792,P0007538,ER,2024-07-19 00:25,Ambulance,Sports injury,sports injury; bruising; deformity,4 days,Sudden,8,No,No,Trauma,Summer,Friday,Night,Yes
+V00023141,P0005471,UrgentCare,2024-04-19 13:36,Private Car,Weight gain,weight gain; heat intolerance; thirst; polyuria; fatigue,14 weeks,Sudden,1,No,No,Endocrine,Spring,Friday,Morning,Yes
+V00022511,P0005339,ER,2024-10-14 17:12,Walk-in,Sports injury,sports injury; bleeding; pain; deformity; swelling,4 days,Intermittent,6,No,No,Trauma,Fall,Monday,Evening,Yes
+V00010477,P0002478,ER,2024-01-15 09:29,Public Transport,Fainting,fainting; edema; palpitations; dizziness,7 days,Sudden,3,No,No,Cardiovascular,Winter,Monday,Morning,Yes
+V00027490,P0006514,ER,2024-07-31 10:07,Ambulance,Sore throat,sore throat; wheezing; dyspnea; fever; cough,4 weeks,Gradual,3,No,No,Respiratory,Summer,Wednesday,Morning,Yes
+V00026877,P0006378,ER,2024-10-02 10:21,Private Car,Night sweats,night sweats; chills; fever,2 days,Progressive,2,No,No,Infectious,Fall,Wednesday,Morning,No
+V00003243,P0000778,ER,2024-07-24 22:21,Public Transport,Nausea,nausea; pain; diarrhea,5 days,Constant,4,No,No,Gastrointestinal,Summer,Wednesday,Evening,Yes
+V00022599,P0005357,ER,2024-07-01 13:18,Walk-in,Depression,depression; insomnia; fatigue; sadness,39 weeks,Progressive,1,No,No,Mental Health,Summer,Monday,Morning,Yes
+V00030224,P0007162,UrgentCare,2024-10-09 16:02,Walk-in,Fracture,fracture; deformity; swelling,6 days,Constant,6,No,No,Trauma,Fall,Wednesday,Evening,No
+V00024914,P0005893,UrgentCare,2024-01-16 09:33,Public Transport,Vaccination,vaccination; asymptomatic; check-up; follow-up; screening,39 weeks,Gradual,0,No,No,General,Winter,Tuesday,Morning,Yes
+V00028684,P0006799,ER,2024-01-27 20:20,Walk-in,Knee pain,knee pain; limited ROM; swelling; tenderness; pain,3 weeks,Sudden,10,No,No,Musculoskeletal,Winter,Saturday,Evening,Yes
+V00016267,P0003870,UrgentCare,2024-10-04 13:42,Public Transport,Burn,burn; bleeding; pain; swelling; deformity,7 days,Sudden,7,No,No,Trauma,Fall,Friday,Morning,Yes
+V00002762,P0000667,UrgentCare,2024-07-11 04:18,Public Transport,Leg swelling,leg swelling; dizziness; chest pressure,2 days,Sudden,6,No,No,Cardiovascular,Summer,Thursday,Night,Yes
+V00017203,P0004086,ER,2024-10-27 12:34,Ambulance,Frequent urination,frequent urination; fatigue; weight change; polyuria; thirst,31 weeks,Intermittent,2,No,No,Endocrine,Fall,Sunday,Morning,Yes
+V00009391,P0002214,ER,2024-01-05 13:59,Public Transport,Frequent urination,frequent urination; polyuria; thirst; weight change,14 weeks,Intermittent,2,No,No,Endocrine,Winter,Friday,Morning,Yes
+V00005568,P0001322,ER,2024-07-20 08:40,Private Car,Burn,burn; pain; deformity; bruising,7 days,Constant,10,No,No,Trauma,Summer,Saturday,Morning,Yes
+V00002625,P0000635,UrgentCare,2024-10-09 07:36,Private Car,Chest pain,chest pain; edema; chest pressure; palpitations; dizziness,1 days,Sudden,6,No,No,Cardiovascular,Fall,Wednesday,Morning,Yes
+V00008323,P0001961,UrgentCare,2024-10-14 08:16,Private Car,Palpitations,palpitations; edema; chest pressure; palpitations; SOB,1 days,Sudden,4,No,No,Cardiovascular,Fall,Monday,Morning,Yes
+V00012230,P0002895,OPD,2024-07-17 18:10,Private Car,Nausea,nausea; nausea; pain,10 weeks,Sudden,5,No,No,Gastrointestinal,Summer,Wednesday,Evening,Yes
+V00024608,P0005823,UrgentCare,2024-04-28 00:15,Private Car,Chills,chills; chills; sweats; body aches; fever,5 days,Sudden,2,No,No,Infectious,Spring,Sunday,Night,No
+V00024093,P0005705,OPD,2024-10-24 16:07,Walk-in,Flu-like symptoms,flu-like symptoms; body aches; fever; sweats; malaise,4 days,Gradual,3,Yes,No,Infectious,Fall,Thursday,Evening,Yes
+V00012475,P0002953,OPD,2024-07-23 09:44,Private Car,Excessive thirst,excessive thirst; polyuria; weight change,25 weeks,Gradual,1,No,No,Endocrine,Summer,Tuesday,Morning,Yes
+V00032025,P0007590,ER,2024-07-01 09:50,Private Car,Excessive thirst,excessive thirst; polyuria; heat intolerance,31 weeks,Intermittent,2,No,No,Endocrine,Summer,Monday,Morning,Yes
+V00012189,P0002883,OPD,2024-01-11 23:08,Private Car,Rash,rash; malaise; body aches; chills,5 days,Gradual,0,No,No,Infectious,Winter,Thursday,Night,Yes
+V00015135,P0003599,UrgentCare,2024-10-05 20:11,Private Car,Hallucinations,hallucinations; insomnia; fatigue,25 weeks,Constant,1,No,Yes,Mental Health,Fall,Saturday,Evening,Yes
+V00006166,P0001462,UrgentCare,2024-07-20 17:12,Private Car,Palpitations,palpitations; chest pressure; SOB,4 days,Sudden,4,No,No,Cardiovascular,Summer,Saturday,Evening,Yes
+V00003432,P0000821,ER,2024-07-05 13:03,Ambulance,Fall,fall; deformity; swelling; bleeding; pain,4 days,Sudden,9,No,No,Trauma,Summer,Friday,Morning,Yes
+V00034797,P0008238,ER,2024-01-06 10:57,Walk-in,Diarrhea,diarrhea; bloating; vomiting; diarrhea,2 weeks,Sudden,4,Yes,No,Gastrointestinal,Winter,Saturday,Morning,Yes
+V00024872,P0005882,UrgentCare,2024-04-13 19:16,Walk-in,Abdominal pain,abdominal pain; bloating; pain; vomiting; diarrhea,6 weeks,Gradual,7,Yes,No,Gastrointestinal,Spring,Saturday,Evening,Yes
+V00035225,P0008343,UrgentCare,2024-04-18 09:44,Private Car,Difficulty speaking,difficulty speaking; weakness; tremor; numbness; confusion,3 weeks,Gradual,1,Yes,No,Neurological,Spring,Thursday,Morning,Yes
+V00015182,P0003609,ER,2024-07-26 08:48,Private Car,Head injury,head injury; deformity; swelling; bleeding,7 days,Sudden,8,Yes,Yes,Trauma,Summer,Friday,Morning,No
+V00032187,P0007627,ER,2024-10-23 06:09,Private Car,Cough,cough; wheezing; fever; cough,3 days,Sudden,6,No,No,Respiratory,Fall,Wednesday,Night,No
+V00022042,P0005232,OPD,2024-10-07 16:18,Private Car,Wheezing,wheezing; wheezing; fever; cough,8 weeks,Sudden,0,No,No,Respiratory,Fall,Monday,Evening,Yes
+V00034483,P0008166,ER,2024-07-04 10:57,Private Car,Panic attack,panic attack; fatigue; panic,20 weeks,Intermittent,2,Yes,No,Mental Health,Summer,Thursday,Morning,Yes
+V00020377,P0004829,ER,2024-01-21 12:15,Private Car,Chest pain,chest pain; edema; dizziness; chest pressure; SOB,7 days,Progressive,7,No,No,Cardiovascular,Winter,Sunday,Morning,Yes
+V00030942,P0007339,UrgentCare,2024-04-18 09:28,Ambulance,Tremor,tremor; headache; confusion; weakness; tremor,4 weeks,Sudden,1,No,No,Neurological,Spring,Thursday,Morning,Yes
+V00014846,P0003531,UrgentCare,2024-04-19 08:11,Private Car,Joint pain,joint pain; stiffness; tenderness; swelling; pain,11 weeks,Sudden,7,No,No,Musculoskeletal,Spring,Friday,Morning,Yes
+V00040644,P0009628,UrgentCare,2024-07-29 13:41,Public Transport,Seizure,seizure; weakness; numbness; confusion; tremor,4 days,Sudden,6,No,No,Neurological,Summer,Monday,Morning,Yes
+V00037338,P0008833,UrgentCare,2024-10-07 23:37,Walk-in,Flu-like symptoms,flu-like symptoms; chills; body aches,1 days,Sudden,6,No,No,Infectious,Fall,Monday,Night,Yes
+V00016498,P0003922,ER,2024-10-06 13:42,Ambulance,Heat intolerance,heat intolerance; fatigue; polyuria; weight change; thirst,26 weeks,Progressive,1,No,No,Endocrine,Fall,Sunday,Morning,Yes
+V00006216,P0001477,ER,2024-01-20 08:40,Ambulance,Back pain,back pain; swelling; tenderness; limited ROM; stiffness,4 weeks,Sudden,9,No,No,Musculoskeletal,Winter,Saturday,Morning,Yes
+V00012241,P0002899,ER,2024-10-03 08:54,Private Car,Leg swelling,leg swelling; chest pressure; SOB,2 days,Intermittent,6,No,No,Cardiovascular,Fall,Thursday,Morning,No
+V00006550,P0001554,UrgentCare,2024-07-04 15:32,Private Car,Memory problems,memory problems; weakness; numbness; tremor; confusion,5 days,Intermittent,6,Yes,No,Neurological,Summer,Thursday,Evening,Yes
+V00021769,P0005165,OPD,2024-10-09 16:52,Public Transport,Suicidal thoughts,suicidal thoughts; panic; fatigue; insomnia; sadness,11 weeks,Progressive,0,No,No,Mental Health,Fall,Wednesday,Evening,Yes
+V00002290,P0000553,UrgentCare,2024-01-05 22:50,Private Car,Shortness of breath,shortness of breath; sputum; wheezing; fever; cough,3 days,Progressive,0,No,Yes,Respiratory,Winter,Friday,Evening,Yes
+V00028161,P0006677,UrgentCare,2024-07-01 16:03,Public Transport,Laceration,laceration; swelling; bruising; pain; deformity,3 days,Sudden,10,No,No,Trauma,Summer,Monday,Evening,Yes
+V00029555,P0007009,OPD,2024-04-27 08:35,Walk-in,Fatigue,fatigue; weight change; heat intolerance; polyuria; thirst,26 weeks,Progressive,0,No,No,Endocrine,Spring,Saturday,Morning,Yes
+V00013264,P0003139,UrgentCare,2024-01-15 10:30,Public Transport,Chest pain,chest pain; chest pressure; palpitations,6 days,Sudden,3,No,No,Cardiovascular,Winter,Monday,Morning,No
+V00020960,P0004966,OPD,2024-10-28 14:34,Ambulance,Fracture,fracture; bruising; swelling; pain; bleeding,3 days,Constant,9,No,No,Trauma,Fall,Monday,Morning,Yes
+V00022911,P0005424,UrgentCare,2024-07-12 06:55,Private Car,Excessive thirst,excessive thirst; fatigue; polyuria,7 weeks,Gradual,3,No,No,Endocrine,Summer,Friday,Night,Yes
+V00010950,P0002597,OPD,2024-07-26 13:28,Public Transport,Wheezing,wheezing; dyspnea; fever; wheezing; cough,4 weeks,Sudden,0,No,No,Respiratory,Summer,Friday,Morning,Yes
+V00019514,P0004613,ER,2024-07-24 07:00,Public Transport,Tremor,tremor; headache; tremor; weakness; confusion,9 weeks,Constant,3,Yes,Yes,Neurological,Summer,Wednesday,Morning,No
+V00035996,P0008523,UrgentCare,2024-04-10 06:47,Ambulance,Leg swelling,leg swelling; palpitations; edema,3 days,Sudden,5,No,No,Cardiovascular,Spring,Wednesday,Night,Yes
+V00012565,P0002975,ER,2024-04-18 06:12,Ambulance,Headache,headache; confusion; numbness,6 days,Gradual,7,No,No,Neurological,Spring,Thursday,Night,Yes
+V00037201,P0008798,OPD,2024-10-26 18:36,Public Transport,Suicidal thoughts,suicidal thoughts; panic; fatigue; sadness,29 weeks,Gradual,1,No,No,Mental Health,Fall,Saturday,Evening,No
+V00020392,P0004832,OPD,2024-07-22 15:20,Private Car,Infection,infection; sweats; fever; malaise,3 days,Constant,0,No,No,Infectious,Summer,Monday,Evening,Yes
+V00011922,P0002827,OPD,2024-10-04 13:12,Private Car,Panic attack,panic attack; anxiety; sadness; insomnia,38 weeks,Gradual,2,No,No,Mental Health,Fall,Friday,Morning,Yes
+V00035438,P0008397,ER,2024-07-28 05:59,Private Car,Fatigue,fatigue; polyuria; weight change; thirst; fatigue,42 weeks,Intermittent,3,No,No,Endocrine,Summer,Sunday,Night,Yes
+V00000757,P0000186,ER,2024-04-23 07:33,Ambulance,Diarrhea,diarrhea; bloating; vomiting; nausea,10 weeks,Sudden,4,No,Yes,Gastrointestinal,Spring,Tuesday,Morning,Yes
+V00012981,P0003069,OPD,2024-07-02 06:02,Public Transport,Rash,rash; malaise; fever; sweats,7 days,Sudden,2,No,No,Infectious,Summer,Tuesday,Night,Yes
+V00030712,P0007279,UrgentCare,2024-04-24 12:11,Ambulance,Flu-like symptoms,flu-like symptoms; malaise; body aches,6 days,Intermittent,7,No,No,Infectious,Spring,Wednesday,Morning,No
+V00012760,P0003017,OPD,2024-10-07 12:28,Private Car,Follow-up visit,follow-up visit; screening; asymptomatic; check-up; follow-up,6 weeks,Gradual,3,Yes,Yes,General,Fall,Monday,Morning,Yes
+V00024272,P0005745,OPD,2024-01-05 21:39,Private Car,Weakness,weakness; headache; numbness; weakness,2 days,Sudden,4,No,No,Neurological,Winter,Friday,Evening,No
+V00026078,P0006178,ER,2024-04-17 09:54,Ambulance,Burn,burn; bruising; pain,5 days,Sudden,9,No,No,Trauma,Spring,Wednesday,Morning,Yes
+V00028972,P0006868,ER,2024-07-03 07:53,Ambulance,Shortness of breath,shortness of breath; dyspnea; fever; sputum; cough,1 days,Sudden,5,Yes,No,Respiratory,Summer,Wednesday,Morning,Yes
+V00020261,P0004797,OPD,2024-07-20 21:51,Private Car,Flu-like symptoms,flu-like symptoms; body aches; sweats; chills; malaise,1 days,Intermittent,0,Yes,No,Infectious,Summer,Saturday,Evening,Yes
+V00021460,P0005086,UrgentCare,2024-01-22 11:31,Public Transport,Cough,cough; sputum; cough; wheezing; dyspnea,9 weeks,Gradual,0,No,No,Respiratory,Winter,Monday,Morning,Yes
+V00029031,P0006882,OPD,2024-10-17 10:12,Private Car,Heartburn,heartburn; pain; bloating; nausea; vomiting,2 days,Progressive,4,No,No,Gastrointestinal,Fall,Thursday,Morning,Yes
+V00008614,P0002030,OPD,2024-10-27 08:29,Private Car,Night sweats,night sweats; body aches; chills; sweats,4 days,Sudden,6,No,No,Infectious,Fall,Sunday,Morning,Yes
+V00021672,P0005137,UrgentCare,2024-10-05 18:03,Private Car,Chills,chills; malaise; chills; sweats,2 days,Intermittent,2,No,No,Infectious,Fall,Saturday,Evening,Yes
+V00039028,P0009248,UrgentCare,2024-07-04 18:15,Walk-in,Vomiting,vomiting; vomiting; pain; diarrhea; nausea,8 weeks,Gradual,5,Yes,No,Gastrointestinal,Summer,Thursday,Evening,No
+V00009648,P0002279,UrgentCare,2024-04-09 07:01,Ambulance,Rash,rash; sweats; malaise; body aches; fever,5 days,Constant,4,No,No,Infectious,Spring,Tuesday,Morning,Yes
+V00033008,P0007812,UrgentCare,2024-04-04 18:13,Public Transport,Heat intolerance,heat intolerance; thirst; heat intolerance; weight change,42 weeks,Progressive,1,No,No,Endocrine,Spring,Thursday,Evening,Yes
+V00028574,P0006771,ER,2024-10-13 21:03,Ambulance,Chest discomfort,chest discomfort; dizziness; palpitations; SOB; edema,1 days,Sudden,3,No,No,Cardiovascular,Fall,Sunday,Evening,Yes
+V00041827,P0009909,UrgentCare,2024-01-08 01:18,Public Transport,Blood in stool,blood in stool; bloating; vomiting; diarrhea; nausea,8 weeks,Intermittent,7,Yes,No,Gastrointestinal,Winter,Monday,Night,No
+V00008666,P0002043,ER,2024-07-08 10:49,Private Car,Weight loss,weight loss; polyuria; heat intolerance; thirst,42 weeks,Gradual,2,No,No,Endocrine,Summer,Monday,Morning,No
+V00000885,P0000220,UrgentCare,2024-07-05 08:57,Public Transport,Hallucinations,hallucinations; insomnia; anxiety,7 weeks,Progressive,3,No,No,Mental Health,Summer,Friday,Morning,Yes
+V00006066,P0001436,UrgentCare,2024-07-05 09:36,Public Transport,Joint pain,joint pain; stiffness; swelling,6 weeks,Sudden,7,No,No,Musculoskeletal,Summer,Friday,Morning,Yes
+V00024514,P0005801,ER,2024-04-15 20:31,Public Transport,Laceration,laceration; pain; deformity; bruising; swelling,1 days,Constant,8,Yes,No,Trauma,Spring,Monday,Evening,Yes
+V00037029,P0008756,UrgentCare,2024-07-11 07:10,Ambulance,Leg swelling,leg swelling; dizziness; SOB,3 days,Intermittent,4,No,No,Cardiovascular,Summer,Thursday,Morning,Yes
+V00035991,P0008522,ER,2024-04-27 17:39,Public Transport,Numbness,numbness; tremor; confusion; numbness,1 days,Intermittent,6,Yes,No,Neurological,Spring,Saturday,Evening,Yes
+V00031511,P0007472,ER,2024-04-01 07:25,Ambulance,Joint pain,joint pain; limited ROM; tenderness; stiffness,4 weeks,Gradual,8,Yes,No,Musculoskeletal,Spring,Monday,Morning,Yes
+V00004058,P0000963,UrgentCare,2024-07-12 08:17,Private Car,COVID symptoms,covid symptoms; malaise; chills; sweats; fever,1 days,Sudden,4,No,Yes,Infectious,Summer,Friday,Morning,Yes
+V00009312,P0002193,ER,2024-04-25 14:10,Walk-in,Fall,fall; deformity; bruising; pain,5 days,Intermittent,7,No,No,Trauma,Spring,Thursday,Morning,No
+V00022813,P0005402,UrgentCare,2024-07-19 06:21,Public Transport,Fever and cough,fever and cough; sputum; wheezing; dyspnea; fever,5 days,Gradual,5,No,No,Respiratory,Summer,Friday,Night,No
+V00009680,P0002287,UrgentCare,2024-10-08 09:11,Public Transport,Depression,depression; sadness; fatigue,18 weeks,Gradual,3,No,No,Mental Health,Fall,Tuesday,Morning,Yes
+V00031859,P0007553,UrgentCare,2024-01-23 07:06,Ambulance,Check-up,check-up; check-up; screening,20 weeks,Sudden,3,Yes,No,General,Winter,Tuesday,Morning,Yes
+V00032596,P0007713,UrgentCare,2024-10-24 19:13,Private Car,Depression,depression; panic; fatigue; sadness; insomnia,2 weeks,Intermittent,3,No,No,Mental Health,Fall,Thursday,Evening,Yes
+V00027368,P0006486,UrgentCare,2024-07-01 11:56,Private Car,Sore throat,sore throat; cough; wheezing,8 weeks,Intermittent,4,No,No,Respiratory,Summer,Monday,Morning,Yes
+V00009206,P0002169,UrgentCare,2024-01-27 23:14,Walk-in,Lab results review,lab results review; check-up; asymptomatic; follow-up; routine,28 weeks,Constant,1,No,No,General,Winter,Saturday,Night,Yes
+V00013371,P0003164,UrgentCare,2024-10-31 15:10,Public Transport,Vomiting,vomiting; pain; bloating; vomiting,4 weeks,Gradual,5,No,No,Gastrointestinal,Fall,Thursday,Evening,Yes
+V00009977,P0002356,UrgentCare,2024-07-31 19:23,Ambulance,Headache,headache; headache; confusion; weakness; numbness,9 weeks,Sudden,4,No,No,Neurological,Summer,Wednesday,Evening,Yes
+V00025003,P0005913,ER,2024-07-21 12:21,Ambulance,Neck pain,neck pain; pain; swelling,4 weeks,Intermittent,10,No,No,Musculoskeletal,Summer,Sunday,Morning,Yes
+V00006195,P0001470,UrgentCare,2024-07-12 18:59,Walk-in,Vaccination,vaccination; follow-up; screening; asymptomatic,10 weeks,Progressive,2,No,No,General,Summer,Friday,Evening,Yes
+V00027381,P0006489,OPD,2024-01-20 11:04,Public Transport,Rash,rash; chills; sweats; body aches; fever,5 days,Gradual,5,No,No,Infectious,Winter,Saturday,Morning,Yes
+V00019626,P0004637,ER,2024-01-24 09:09,Private Car,Fever and cough,fever and cough; dyspnea; fever; cough; wheezing,7 weeks,Progressive,5,No,No,Respiratory,Winter,Wednesday,Morning,No
+V00000773,P0000189,ER,2024-10-11 04:34,Ambulance,Laceration,laceration; bruising; pain,5 days,Sudden,9,No,No,Trauma,Fall,Friday,Night,Yes
+V00031016,P0007360,ER,2024-07-19 13:07,Public Transport,Flu-like symptoms,flu-like symptoms; malaise; body aches; chills; fever,1 days,Progressive,7,No,No,Infectious,Summer,Friday,Morning,Yes
+V00028554,P0006767,UrgentCare,2024-10-28 08:36,Public Transport,Fever and cough,fever and cough; sputum; cough; wheezing; dyspnea,6 days,Sudden,1,No,No,Respiratory,Fall,Monday,Morning,Yes
+V00001431,P0000343,UrgentCare,2024-01-10 04:26,Walk-in,Weight loss,weight loss; weight change; fatigue,2 weeks,Progressive,1,No,No,Endocrine,Winter,Wednesday,Night,Yes
+V00041585,P0009848,ER,2024-01-15 05:10,Ambulance,Neck pain,neck pain; pain; stiffness; swelling,7 days,Sudden,10,No,No,Musculoskeletal,Winter,Monday,Night,Yes
+V00015012,P0003570,ER,2024-04-14 06:12,Ambulance,Chest discomfort,chest discomfort; edema; dizziness; SOB; chest pressure,4 days,Sudden,3,No,No,Cardiovascular,Spring,Sunday,Night,Yes
+V00021569,P0005114,ER,2024-01-28 16:29,Ambulance,Dizziness,dizziness; tremor; weakness,1 days,Sudden,3,No,No,Neurological,Winter,Sunday,Evening,No
+V00036108,P0008546,ER,2024-07-02 14:22,Ambulance,Fracture,fracture; pain; bruising,2 days,Sudden,6,No,No,Trauma,Summer,Tuesday,Morning,Yes
+V00007206,P0001700,OPD,2024-10-07 09:23,Private Car,Fever and cough,fever and cough; fever; wheezing,7 weeks,Progressive,2,No,No,Respiratory,Fall,Monday,Morning,Yes
+V00032637,P0007721,OPD,2024-10-09 14:53,Walk-in,Weight gain,weight gain; polyuria; thirst; heat intolerance,6 weeks,Constant,2,No,No,Endocrine,Fall,Wednesday,Morning,Yes
+V00040306,P0009546,ER,2024-01-16 07:25,Private Car,Wheezing,wheezing; fever; sputum; dyspnea,6 days,Sudden,0,No,No,Respiratory,Winter,Tuesday,Morning,Yes
+V00030650,P0007264,ER,2024-10-01 06:13,Walk-in,Dizziness,dizziness; confusion; weakness,5 days,Sudden,7,No,No,Neurological,Fall,Tuesday,Night,Yes
+V00024789,P0005861,UrgentCare,2024-04-26 21:06,Walk-in,Numbness,numbness; confusion; headache,4 weeks,Sudden,0,No,No,Neurological,Spring,Friday,Evening,Yes
+V00031753,P0007530,ER,2024-10-18 23:53,Ambulance,Chills,chills; fever; body aches; malaise,5 days,Intermittent,6,No,No,Infectious,Fall,Friday,Night,Yes
+V00039524,P0009359,UrgentCare,2024-01-07 15:25,Private Car,Fever and cough,fever and cough; sputum; wheezing; cough,11 weeks,Sudden,0,No,No,Respiratory,Winter,Sunday,Evening,Yes
+V00003511,P0000837,UrgentCare,2024-01-05 05:55,Private Car,Infection,infection; body aches; fever; chills; sweats,4 days,Sudden,7,No,No,Infectious,Winter,Friday,Night,No
+V00028345,P0006718,UrgentCare,2024-07-20 06:15,Public Transport,Shortness of breath,shortness of breath; chest pressure; palpitations,7 days,Sudden,6,No,No,Cardiovascular,Summer,Saturday,Night,Yes
+V00025788,P0006102,ER,2024-04-06 10:23,Private Car,Fall,fall; bruising; pain; swelling,1 days,Gradual,9,No,No,Trauma,Spring,Saturday,Morning,Yes
+V00029608,P0007023,UrgentCare,2024-10-10 06:40,Private Car,Chest discomfort,chest discomfort; dizziness; SOB; palpitations,2 days,Sudden,5,Yes,No,Cardiovascular,Fall,Thursday,Night,Yes
+V00031903,P0007564,OPD,2024-04-02 12:09,Private Car,Fracture,fracture; bruising; swelling,3 days,Sudden,10,No,No,Trauma,Spring,Tuesday,Morning,Yes
+V00027579,P0006534,OPD,2024-04-02 04:51,Public Transport,Panic attack,panic attack; insomnia; sadness; anxiety,22 weeks,Progressive,0,No,Yes,Mental Health,Spring,Tuesday,Night,No
+V00020593,P0004879,OPD,2024-10-10 00:41,Public Transport,Suicidal thoughts,suicidal thoughts; panic; fatigue,26 weeks,Intermittent,3,No,No,Mental Health,Fall,Thursday,Night,Yes
+V00022922,P0005426,ER,2024-04-25 00:17,Public Transport,Agitation,agitation; sadness; panic; anxiety; fatigue,17 weeks,Gradual,1,No,No,Mental Health,Spring,Thursday,Night,Yes
+V00029174,P0006918,ER,2024-07-13 01:45,Ambulance,Rash,rash; malaise; fever; sweats,6 days,Intermittent,7,Yes,No,Infectious,Summer,Saturday,Night,No
+V00031563,P0007483,UrgentCare,2024-07-18 20:06,Walk-in,Muscle pain,muscle pain; limited ROM; tenderness,10 weeks,Sudden,10,No,No,Musculoskeletal,Summer,Thursday,Evening,Yes
+V00008414,P0001981,ER,2024-04-12 07:35,Ambulance,Difficulty speaking,difficulty speaking; numbness; confusion; headache,3 days,Gradual,0,No,No,Neurological,Spring,Friday,Morning,Yes
+V00031237,P0007409,OPD,2024-01-27 12:56,Private Car,Frequent urination,frequent urination; weight change; fatigue,7 weeks,Sudden,0,Yes,No,Endocrine,Winter,Saturday,Morning,No
+V00001140,P0000278,ER,2024-10-21 21:43,Ambulance,Leg swelling,leg swelling; edema; palpitations; chest pressure; SOB,6 days,Intermittent,6,Yes,No,Cardiovascular,Fall,Monday,Evening,Yes
+V00007566,P0001790,ER,2024-04-17 04:15,Ambulance,Weakness,weakness; numbness; confusion,4 days,Gradual,4,No,No,Neurological,Spring,Wednesday,Night,No
+V00017803,P0004224,ER,2024-04-03 11:52,Walk-in,Heartburn,heartburn; vomiting; bloating,10 weeks,Progressive,6,No,No,Gastrointestinal,Spring,Wednesday,Morning,Yes
+V00036206,P0008570,OPD,2024-10-12 16:10,Public Transport,Panic attack,panic attack; sadness; panic; insomnia; fatigue,28 weeks,Gradual,3,No,No,Mental Health,Fall,Saturday,Evening,Yes
+V00033157,P0007850,UrgentCare,2024-10-08 16:09,Public Transport,Sports injury,sports injury; bleeding; deformity; swelling,1 days,Sudden,6,No,No,Trauma,Fall,Tuesday,Evening,Yes
+V00027138,P0006434,OPD,2024-04-03 05:58,Public Transport,Seizure,seizure; weakness; headache; numbness,7 days,Gradual,2,No,No,Neurological,Spring,Wednesday,Night,Yes
+V00040971,P0009704,UrgentCare,2024-04-11 16:06,Ambulance,Vaccination,vaccination; screening; routine; asymptomatic,35 weeks,Gradual,3,No,No,General,Spring,Thursday,Evening,Yes
+V00016167,P0003847,ER,2024-01-27 10:26,Walk-in,Burn,burn; swelling; deformity; pain; bruising,4 days,Sudden,7,No,No,Trauma,Winter,Saturday,Morning,Yes
+V00031603,P0007493,UrgentCare,2024-01-25 20:56,Ambulance,Shortness of breath,shortness of breath; chest pressure; edema; palpitations,7 days,Constant,3,No,No,Cardiovascular,Winter,Thursday,Evening,Yes
+V00030727,P0007282,ER,2024-10-27 10:56,Ambulance,Infection,infection; malaise; fever; sweats; chills,7 days,Gradual,7,No,No,Infectious,Fall,Sunday,Morning,Yes
+V00008107,P0001914,ER,2024-04-23 09:14,Private Car,Fainting,fainting; chest pressure; palpitations; dizziness; SOB,1 days,Sudden,3,No,No,Cardiovascular,Spring,Tuesday,Morning,Yes
+V00005101,P0001214,OPD,2024-04-08 07:03,Private Car,Infection,infection; sweats; chills; body aches; malaise,4 days,Sudden,5,No,No,Infectious,Spring,Monday,Morning,Yes
+V00002586,P0000628,UrgentCare,2024-01-14 10:21,Public Transport,Dizziness,dizziness; headache; weakness,5 weeks,Constant,5,No,No,Neurological,Winter,Sunday,Morning,No
+V00016265,P0003870,ER,2024-07-04 12:40,Private Car,Chest congestion,chest congestion; dyspnea; sputum; fever; wheezing,4 days,Progressive,5,No,No,Respiratory,Summer,Thursday,Morning,Yes
+V00015389,P0003661,ER,2024-07-19 07:02,Public Transport,Fatigue,fatigue; thirst; polyuria; heat intolerance,48 weeks,Gradual,0,No,No,Endocrine,Summer,Friday,Morning,Yes
+V00022850,P0005412,UrgentCare,2024-07-24 18:42,Public Transport,Follow-up visit,follow-up visit; check-up; follow-up; screening; routine,21 weeks,Gradual,2,Yes,No,General,Summer,Wednesday,Evening,No
+V00019918,P0004714,ER,2024-07-03 08:01,Walk-in,Night sweats,night sweats; fever; chills,1 days,Intermittent,6,No,No,Infectious,Summer,Wednesday,Morning,Yes
+V00017945,P0004254,UrgentCare,2024-01-17 19:09,Private Car,Seizure,seizure; weakness; numbness; headache; confusion,4 days,Sudden,6,No,No,Neurological,Winter,Wednesday,Evening,Yes
+V00022249,P0005282,ER,2024-04-04 15:16,Private Car,Frequent urination,frequent urination; weight change; heat intolerance; polyuria,26 weeks,Progressive,1,No,Yes,Endocrine,Spring,Thursday,Evening,Yes
+V00041488,P0009827,OPD,2024-07-06 08:36,Private Car,Dizziness,dizziness; weakness; numbness,1 days,Intermittent,6,No,No,Neurological,Summer,Saturday,Morning,No
+V00035877,P0008496,ER,2024-07-12 19:11,Private Car,Tremor,tremor; weakness; numbness; confusion,10 weeks,Constant,6,No,No,Neurological,Summer,Friday,Evening,Yes
+V00019001,P0004497,ER,2024-10-17 15:31,Public Transport,Fall,fall; tenderness; stiffness,2 days,Sudden,9,No,No,Musculoskeletal,Fall,Thursday,Evening,Yes
+V00031026,P0007362,ER,2024-10-04 16:46,Ambulance,COVID symptoms,covid symptoms; fever; chills; malaise; body aches,2 days,Sudden,2,No,No,Infectious,Fall,Friday,Evening,Yes
+V00015968,P0003798,OPD,2024-04-21 09:26,Private Car,Infection,infection; fever; malaise,6 days,Intermittent,4,No,No,Infectious,Spring,Sunday,Morning,Yes
+V00018192,P0004315,UrgentCare,2024-04-30 17:17,Private Car,Shoulder pain,shoulder pain; stiffness; swelling; pain,6 weeks,Progressive,7,No,No,Musculoskeletal,Spring,Tuesday,Evening,Yes
+V00038580,P0009137,OPD,2024-07-19 14:55,Walk-in,Constipation,constipation; nausea; pain; bloating,1 days,Intermittent,3,No,No,Gastrointestinal,Summer,Friday,Morning,Yes
+V00001283,P0000308,ER,2024-10-15 11:28,Private Car,Heartburn,heartburn; pain; bloating; diarrhea; nausea,4 weeks,Sudden,5,No,No,Gastrointestinal,Fall,Tuesday,Morning,No
+V00010133,P0002399,UrgentCare,2024-01-02 19:20,Public Transport,Depression,depression; panic; insomnia,32 weeks,Gradual,0,No,No,Mental Health,Winter,Tuesday,Evening,Yes
+V00017080,P0004057,OPD,2024-10-05 14:18,Public Transport,Fall,fall; limited ROM; pain; stiffness; tenderness,9 weeks,Sudden,9,No,No,Musculoskeletal,Fall,Saturday,Morning,Yes
+V00008249,P0001947,UrgentCare,2024-07-19 16:01,Private Car,Weight gain,weight gain; heat intolerance; weight change; fatigue; thirst,8 weeks,Gradual,2,No,No,Endocrine,Summer,Friday,Evening,Yes
+V00019893,P0004708,ER,2024-10-07 05:27,Ambulance,Abdominal pain,abdominal pain; vomiting; bloating; nausea,3 days,Gradual,4,No,No,Gastrointestinal,Fall,Monday,Night,Yes
+V00003426,P0000820,ER,2024-04-03 08:27,Private Car,Agitation,agitation; fatigue; anxiety; sadness; panic,29 weeks,Gradual,2,No,No,Mental Health,Spring,Wednesday,Morning,Yes
+V00012539,P0002969,ER,2024-10-09 10:17,Ambulance,Muscle pain,muscle pain; stiffness; pain; limited ROM; tenderness,6 days,Gradual,10,No,No,Musculoskeletal,Fall,Wednesday,Morning,Yes
+V00025336,P0005989,ER,2024-01-15 02:07,Ambulance,Muscle pain,muscle pain; pain; stiffness,7 days,Intermittent,10,No,No,Musculoskeletal,Winter,Monday,Night,Yes
+V00032340,P0007662,UrgentCare,2024-10-06 13:51,Walk-in,Burn,burn; deformity; bruising,3 days,Sudden,6,No,Yes,Trauma,Fall,Sunday,Morning,Yes
+V00020639,P0004890,ER,2024-07-21 16:24,Private Car,Palpitations,palpitations; dizziness; chest pressure; edema; SOB,6 days,Sudden,3,No,No,Cardiovascular,Summer,Sunday,Evening,No
+V00001001,P0000247,ER,2024-07-09 09:51,Private Car,Blood in stool,blood in stool; vomiting; nausea,6 days,Gradual,7,No,No,Gastrointestinal,Summer,Tuesday,Morning,Yes
+V00002266,P0000548,ER,2024-10-17 14:20,Private Car,Weight loss,weight loss; thirst; fatigue; weight change,10 weeks,Constant,3,No,No,Endocrine,Fall,Thursday,Morning,Yes
+V00037422,P0008854,OPD,2024-04-08 21:31,Private Car,Excessive thirst,excessive thirst; heat intolerance; polyuria,39 weeks,Progressive,0,Yes,No,Endocrine,Spring,Monday,Evening,Yes
+V00023934,P0005669,UrgentCare,2024-01-18 09:05,Private Car,Fever,fever; sweats; malaise,4 days,Sudden,7,No,No,Infectious,Winter,Thursday,Morning,Yes
+V00027378,P0006489,UrgentCare,2024-07-15 19:29,Private Car,Vaccination,vaccination; routine; asymptomatic,43 weeks,Gradual,3,No,No,General,Summer,Monday,Evening,No
+V00019319,P0004569,ER,2024-04-03 06:59,Ambulance,Shoulder pain,shoulder pain; limited ROM; stiffness,3 weeks,Progressive,8,No,No,Musculoskeletal,Spring,Wednesday,Night,No
+V00000658,P0000163,OPD,2024-07-31 15:14,Private Car,Heartburn,heartburn; pain; vomiting; bloating,9 weeks,Gradual,3,No,No,Gastrointestinal,Summer,Wednesday,Evening,No
+V00021363,P0005064,OPD,2024-01-01 08:48,Private Car,Depression,depression; panic; insomnia,15 weeks,Gradual,1,No,No,Mental Health,Winter,Monday,Morning,Yes
+V00020167,P0004775,ER,2024-04-25 09:43,Ambulance,Difficulty speaking,difficulty speaking; weakness; numbness; tremor,7 weeks,Intermittent,5,No,No,Neurological,Spring,Thursday,Morning,Yes
+V00019238,P0004550,OPD,2024-07-23 10:53,Private Car,Vaccination,vaccination; asymptomatic; screening; routine,16 weeks,Intermittent,2,No,No,General,Summer,Tuesday,Morning,No
+V00037401,P0008849,OPD,2024-07-10 06:52,Private Car,Follow-up visit,follow-up visit; follow-up; asymptomatic; routine,48 weeks,Sudden,3,No,No,General,Summer,Wednesday,Night,Yes
+V00040648,P0009629,ER,2024-07-18 18:57,Walk-in,Fatigue,fatigue; weight change; polyuria,37 weeks,Progressive,3,No,No,Endocrine,Summer,Thursday,Evening,Yes
+V00021589,P0005119,ER,2024-10-24 17:11,Public Transport,Knee pain,knee pain; pain; stiffness,2 weeks,Sudden,6,No,No,Musculoskeletal,Fall,Thursday,Evening,Yes
+V00007337,P0001731,OPD,2024-04-15 16:17,Private Car,Shortness of breath,shortness of breath; cough; sputum; wheezing,7 days,Sudden,5,No,No,Respiratory,Spring,Monday,Evening,Yes
+V00009622,P0002270,ER,2024-10-16 12:51,Ambulance,Abdominal pain,abdominal pain; diarrhea; pain; vomiting; bloating,10 weeks,Constant,6,No,No,Gastrointestinal,Fall,Wednesday,Morning,Yes

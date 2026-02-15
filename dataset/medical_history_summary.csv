@@ -1,0 +1,11 @@
+diagnosis_name,count,severity_level,chronic_flag,prevalence_percent
+Hypertension,3724,Moderate,1.0,37.24
+Osteoarthritis,2440,Mild,1.0,24.4
+Diabetes Type 2,2087,Controlled,1.0,20.87
+Coronary Artery Disease,1541,Stable,1.0,15.409999999999998
+Depression,1250,Mild,1.0,12.5
+COPD,1022,Mild,1.0,10.22
+Asthma,972,Intermittent,1.0,9.719999999999999
+Hypothyroidism,944,Subclinical,1.0,9.44
+Chronic Kidney Disease,658,Stage 1-2,1.0,6.58
+Heart Failure,469,Mild (NYHA I-II),1.0,4.6899999999999995

@@ -1,0 +1,1001 @@
+patient_id,age,sex,socioeconomic_status,urban_rural_indicator,education_level,occupation_category,insurance_type,smoking_status,alcohol_use,BMI,chronic_disease_burden_score,frailty_index,pregnancy_status,primary_language,access_to_primary_care,distance_to_hospital,age_group
+P0006253,10,M,High,Urban,Less than High School,Student,Private,Never,None,20.1,0.8,0.06,NA,Spanish,Yes,2.3,0-30
+P0004685,100,M,Middle,Urban,College+,Retired,Medicare,Never,None,22.3,4.4,0.63,NA,English,Yes,3.0,71+
+P0001732,27,M,Low,Urban,High School,Skilled Labor,Medicaid,Never,Heavy,29.1,3.0,0.18,NA,English,No,5.1,0-30
+P0004743,56,F,Middle,Urban,College+,Technical,Marketplace,Never,Moderate,21.0,2.7,0.19,NA,English,No,4.6,51-70
+P0004522,10,M,Middle,Urban,High School,Student,Employer,Never,None,18.7,0.0,0.0,NA,English,No,12.7,0-30
+P0006341,3,F,Middle,Rural,College+,Student,Marketplace,Never,None,25.1,1.2,0.07,NA,English,Yes,34.4,0-30
+P0000577,29,M,Low,Rural,Less than High School,Skilled Labor,Medicaid,Current,Moderate,28.6,3.2,0.17,NA,English,Yes,23.4,0-30
+P0005203,22,M,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,28.9,2.8,0.13,NA,Spanish,No,6.2,0-30
+P0006364,80,F,High,Urban,High School,Part-time,Medicare Advantage,Never,Moderate,31.7,5.8,0.51,NA,English,Yes,1.0,71+
+P0000440,99,M,Low,Urban,Less than High School,Retired,Medicare,Never,Moderate,28.6,4.0,0.55,NA,English,No,5.6,71+
+P0002751,34,F,Middle,Rural,High School,Unemployed,Marketplace,Never,Moderate,20.6,1.4,0.1,Not Pregnant,Spanish,No,1.2,31-50
+P0007488,62,M,Low,Rural,High School,Skilled Labor,Medicaid,Current,Heavy,33.4,9.1,0.67,NA,Spanish,No,17.3,51-70
+P0005273,37,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Former,Moderate,29.5,3.5,0.22,NA,Spanish,No,12.5,31-50
+P0005654,59,M,Middle,Rural,Less than High School,Service,Marketplace,Never,Moderate,27.9,4.2,0.33,NA,Spanish,Yes,26.6,51-70
+P0004000,9,F,Low,Urban,High School,Student,Medicaid,Never,None,30.1,2.8,0.07,NA,English,No,4.1,0-30
+P0006034,35,M,Low,Urban,High School,Unemployed,Medicaid,Never,Heavy,33.8,4.9,0.24,NA,English,Yes,0.2,31-50
+P0000583,35,M,Middle,Urban,High School,Service,Employer,Former,Moderate,26.0,3.2,0.19,NA,English,Yes,14.7,31-50
+P0009931,8,F,Middle,Rural,Less than High School,Student,Marketplace,Never,None,23.9,0.4,0.07,NA,English,No,32.9,0-30
+P0007052,24,F,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,24.1,0.6,0.0,Not Pregnant,English,Yes,3.4,0-30
+P0008159,65,M,Low,Rural,High School,Service,Medicare,Former,None,32.4,6.7,0.57,NA,English,No,28.9,51-70
+P0009897,60,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,None,29.3,3.2,0.27,NA,Other,Yes,11.8,51-70
+P0002250,16,F,Low,Urban,College+,Student,Medicaid,Never,None,25.6,1.5,0.03,Not Pregnant,Spanish,No,2.4,0-30
+P0004641,75,M,Middle,Urban,High School,Retired,Private,Never,None,34.1,5.5,0.56,NA,English,Yes,2.9,71+
+P0009486,40,F,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,25.3,2.7,0.09,Not Pregnant,English,Yes,9.3,31-50
+P0004948,33,F,Middle,Urban,Less than High School,Skilled Labor,Marketplace,Never,Heavy,31.0,4.0,0.22,Not Pregnant,English,Yes,6.7,31-50
+P0009921,75,M,Middle,Urban,College+,Part-time,Medicare Advantage,Never,Moderate,28.2,4.3,0.48,NA,English,No,4.5,71+
+P0001964,24,M,Middle,Urban,Less than High School,Skilled Labor,Employer,Current,None,26.1,3.1,0.19,NA,English,Yes,3.3,0-30
+P0008244,66,M,Low,Urban,College+,Part-time,Medicare,Current,Moderate,33.8,7.7,0.57,NA,Spanish,Yes,2.3,51-70
+P0006591,65,F,Middle,Rural,High School,Skilled Labor,Medicare,Former,Heavy,26.0,7.7,0.62,NA,English,Yes,3.2,51-70
+P0008848,17,M,Low,Urban,High School,Student,Marketplace,Never,None,25.6,1.4,0.0,NA,English,No,16.7,0-30
+P0000322,76,F,Middle,Rural,High School,Retired,Medicare,Former,None,19.6,3.9,0.55,NA,English,Yes,4.1,71+
+P0002679,59,F,High,Urban,College+,Technical,Private,Current,None,25.1,5.2,0.42,NA,English,Yes,0.5,51-70
+P0004626,31,F,Middle,Urban,Less than High School,Skilled Labor,Employer,Never,Moderate,19.8,2.2,0.1,Not Pregnant,English,Yes,12.2,31-50
+P0004950,11,F,Low,Rural,High School,Student,Medicaid,Never,None,20.2,0.6,0.04,NA,English,No,3.0,0-30
+P0008329,55,M,Middle,Rural,College+,Professional,Marketplace,Never,None,20.4,1.6,0.18,NA,Other,No,2.6,51-70
+P0003338,25,M,Low,Urban,High School,Skilled Labor,Medicaid,Former,Moderate,25.4,1.8,0.1,NA,English,Yes,3.1,0-30
+P0005590,61,F,Middle,Urban,Less than High School,Service,Employer,Never,Moderate,24.2,3.1,0.36,NA,Spanish,Yes,1.9,51-70
+P0000252,9,M,High,Urban,College+,Student,Employer,Never,None,21.6,0.5,0.0,NA,English,Yes,10.3,0-30
+P0003974,35,F,Middle,Rural,High School,Skilled Labor,Employer,Never,Moderate,33.0,3.7,0.31,Pregnant,English,No,37.3,31-50
+P0006631,65,M,Middle,Urban,College+,Management,Medicare Advantage,Never,Heavy,26.9,7.1,0.42,NA,English,Yes,4.7,51-70
+P0005548,13,F,High,Urban,High School,Student,Employer,Never,None,23.6,0.5,0.0,NA,English,Yes,12.3,0-30
+P0000036,39,F,Low,Urban,Less than High School,Unskilled,Medicaid,Never,Heavy,30.8,4.8,0.2,Not Pregnant,English,Yes,8.4,31-50
+P0008363,82,M,Middle,Urban,High School,Retired,Medicare Advantage,Former,Moderate,31.9,6.8,0.73,NA,Spanish,Yes,7.1,71+
+P0001514,48,F,Middle,Rural,Less than High School,Unskilled,Employer,Never,Moderate,21.2,2.0,0.04,NA,Other,Yes,12.8,31-50
+P0009318,38,M,Middle,Urban,High School,Service,Employer,Former,Moderate,26.9,4.3,0.21,NA,English,Yes,0.4,31-50
+P0000040,19,M,Low,Rural,Less than High School,Unskilled,Medicaid,Never,None,31.3,2.2,0.08,NA,English,No,14.2,0-30
+P0004820,2,M,Low,Urban,High School,Student,Medicaid,Never,None,23.8,0.0,0.04,NA,English,No,17.7,0-30
+P0003466,8,M,Low,Rural,Less than High School,Student,Medicaid,Never,None,26.5,0.3,0.0,NA,Spanish,No,4.4,0-30
+P0001761,26,M,Middle,Urban,High School,Service,Employer,Never,Moderate,27.0,1.7,0.04,NA,Other,Yes,0.9,0-30
+P0002305,90,F,Middle,Urban,High School,Retired,Medicare,Never,Moderate,25.6,4.7,0.56,NA,English,No,3.3,71+
+P0003724,2,M,Middle,Rural,High School,Student,Employer,Never,None,25.0,0.3,0.0,NA,English,No,12.8,0-30
+P0008285,31,F,High,Urban,High School,Skilled Labor,Employer,Never,Heavy,32.2,4.1,0.25,Not Pregnant,English,Yes,6.4,31-50
+P0004994,71,F,Middle,Urban,High School,Retired,Medicare,Never,None,34.5,3.9,0.52,NA,English,Yes,1.4,71+
+P0008128,59,M,High,Urban,College+,Technical,Private,Never,Heavy,24.4,3.9,0.2,NA,English,Yes,5.0,51-70
+P0003033,99,M,Middle,Urban,College+,Part-time,Medicare,Former,Moderate,30.2,6.6,0.74,NA,English,Yes,1.6,71+
+P0007939,56,F,High,Urban,College+,Professional,Employer,Never,Moderate,23.1,2.0,0.22,NA,English,Yes,4.5,51-70
+P0003040,92,M,Middle,Urban,High School,Part-time,Medicare Advantage,Former,Moderate,29.7,6.3,0.77,NA,English,Yes,0.1,71+
+P0009656,2,M,Middle,Urban,College+,Student,Employer,Never,None,25.3,0.7,0.0,NA,English,No,4.4,0-30
+P0002546,33,F,Low,Urban,High School,Service,Medicaid,Current,Moderate,27.8,3.7,0.25,Not Pregnant,English,No,11.8,31-50
+P0002593,75,M,Middle,Urban,College+,Retired,Medicare,Never,None,22.8,3.4,0.43,NA,English,No,11.5,71+
+P0001189,59,M,Middle,Urban,College+,Professional,Employer,Current,None,25.0,4.2,0.23,NA,English,Yes,11.8,51-70
+P0007967,30,F,Middle,Rural,High School,Skilled Labor,Marketplace,Never,Moderate,25.5,2.0,0.06,Not Pregnant,English,Yes,4.6,0-30
+P0006078,56,M,Low,Urban,High School,Skilled Labor,Medicaid,Never,None,31.2,3.8,0.21,NA,English,No,0.2,51-70
+P0000108,34,M,Middle,Urban,Less than High School,Skilled Labor,Employer,Never,Moderate,20.8,1.8,0.07,NA,English,No,1.0,31-50
+P0001316,39,F,Middle,Urban,College+,Professional,Employer,Former,Heavy,17.6,5.4,0.29,Not Pregnant,English,Yes,12.4,31-50
+P0008188,41,F,Middle,Urban,High School,Unemployed,Private,Never,Moderate,29.8,2.8,0.21,Not Pregnant,English,Yes,0.1,31-50
+P0002754,66,M,High,Urban,College+,Retired,Medicare,Never,Heavy,31.8,6.6,0.47,NA,Spanish,Yes,6.5,51-70
+P0009754,68,F,Middle,Rural,Less than High School,Part-time,Medicare,Never,Moderate,26.0,4.2,0.41,NA,English,No,40.1,51-70
+P0006232,89,F,Middle,Rural,High School,Retired,Medicare,Former,None,30.5,6.4,0.61,NA,English,Yes,44.0,71+
+P0002877,67,F,Low,Urban,High School,Retired,Medicare,Never,Heavy,26.2,6.1,0.48,NA,Other,Yes,0.6,51-70
+P0005324,36,M,High,Urban,College+,Technical,Employer,Former,Moderate,22.8,2.7,0.26,NA,English,Yes,1.8,31-50
+P0000800,47,F,Middle,Urban,High School,Clerical,Private,Never,Moderate,15.3,2.9,0.14,NA,English,Yes,2.3,31-50
+P0003571,80,M,Middle,Urban,High School,Retired,Medicare Advantage,Former,Moderate,24.2,4.4,0.47,NA,English,No,9.9,71+
+P0002895,31,F,Middle,Rural,High School,Service,Employer,Never,Moderate,37.1,3.6,0.17,Not Pregnant,English,Yes,3.7,31-50
+P0002928,29,M,Middle,Rural,High School,Service,Employer,Former,Moderate,29.3,2.2,0.03,NA,English,No,5.5,0-30
+P0008179,38,M,High,Urban,College+,Professional,Private,Current,Heavy,26.7,6.4,0.28,NA,English,Yes,0.2,31-50
+P0000972,45,F,Middle,Rural,High School,Clerical,Employer,Former,Moderate,21.4,1.9,0.08,Not Pregnant,English,No,21.6,31-50
+P0006688,6,M,Low,Urban,College+,Student,Uninsured,Never,None,20.4,0.7,0.08,NA,English,Yes,6.3,0-30
+P0008576,30,M,Middle,Urban,College+,Professional,Employer,Former,Moderate,28.6,3.4,0.14,NA,Other,Yes,4.3,0-30
+P0002021,47,M,Middle,Urban,High School,Clerical,Marketplace,Former,None,23.8,3.1,0.18,NA,Spanish,Yes,6.1,31-50
+P0009055,49,M,Middle,Rural,College+,Management,Employer,Current,Moderate,19.6,4.7,0.24,NA,English,No,13.3,31-50
+P0000953,15,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,26.1,1.4,0.16,Not Pregnant,English,No,1.6,0-30
+P0005360,32,F,Middle,Urban,College+,Professional,Employer,Never,None,36.1,3.3,0.19,Not Pregnant,Spanish,Yes,2.0,31-50
+P0003858,42,F,Low,Rural,High School,Service,Uninsured,Current,Moderate,32.5,5.3,0.22,Not Pregnant,English,No,38.4,31-50
+P0005862,15,F,Low,Urban,High School,Student,Uninsured,Never,None,28.6,0.0,0.01,Not Pregnant,English,Yes,0.6,0-30
+P0003146,58,M,Middle,Urban,High School,Skilled Labor,Private,Never,Moderate,33.8,4.1,0.25,NA,English,Yes,0.4,51-70
+P0003306,65,F,Middle,Rural,Less than High School,Service,Medicare,Former,Moderate,24.5,4.5,0.44,NA,English,Yes,8.5,51-70
+P0003007,28,F,High,Urban,College+,Management,Employer,Never,Heavy,24.5,1.1,0.02,Not Pregnant,Other,Yes,6.2,0-30
+P0009002,6,F,Low,Urban,High School,Student,Uninsured,Never,None,21.8,0.0,0.0,NA,English,No,4.2,0-30
+P0007771,13,F,Middle,Urban,High School,Student,Marketplace,Never,None,32.7,2.5,0.12,NA,English,Yes,4.0,0-30
+P0007439,37,F,High,Urban,College+,Professional,Employer,Never,Moderate,22.4,2.0,0.07,Not Pregnant,English,Yes,0.8,31-50
+P0007943,41,F,Middle,Urban,College+,Professional,Employer,Never,None,19.7,2.1,0.12,Not Pregnant,Other,No,1.3,31-50
+P0009239,55,F,Low,Urban,High School,Service,Uninsured,Former,Moderate,31.8,5.9,0.43,NA,English,No,0.6,51-70
+P0001057,32,F,Middle,Rural,Less than High School,Unskilled,Employer,Current,Moderate,26.7,3.8,0.19,Not Pregnant,English,No,4.4,31-50
+P0003155,18,F,High,Urban,High School,Service,Employer,Never,None,21.8,0.0,0.06,Not Pregnant,English,Yes,2.9,0-30
+P0003788,31,F,High,Urban,College+,Technical,Employer,Never,Moderate,25.3,2.0,0.11,Not Pregnant,Spanish,Yes,0.5,31-50
+P0009190,40,F,Low,Urban,College+,Management,Uninsured,Current,None,20.9,3.0,0.12,Not Pregnant,English,No,6.8,31-50
+P0007826,39,M,Middle,Urban,College+,Technical,Employer,Never,Moderate,22.5,0.9,0.04,NA,English,Yes,0.2,31-50
+P0007540,29,F,High,Rural,College+,Professional,Employer,Never,Heavy,22.9,1.8,0.05,Not Pregnant,English,Yes,18.9,0-30
+P0007232,4,F,Middle,Urban,Less than High School,Student,Marketplace,Never,None,28.7,2.0,0.07,NA,English,No,6.6,0-30
+P0000765,36,F,Low,Urban,High School,Service,Uninsured,Former,None,23.1,1.5,0.17,Not Pregnant,English,Yes,3.7,31-50
+P0005020,59,F,Middle,Rural,College+,Technical,Employer,Former,None,21.4,3.1,0.3,NA,English,No,46.1,51-70
+P0004904,59,M,Low,Urban,Less than High School,Skilled Labor,Medicaid,Former,None,26.7,3.9,0.28,NA,Spanish,Yes,2.2,51-70
+P0008094,45,F,Low,Rural,High School,Skilled Labor,Medicaid,Never,None,23.1,1.1,0.07,Not Pregnant,Spanish,No,3.2,31-50
+P0006844,60,F,Low,Rural,High School,Service,Medicaid,Former,Moderate,28.2,4.1,0.28,NA,English,No,98.1,51-70
+P0002166,63,M,Low,Rural,High School,Service,Medicaid,Never,Moderate,29.7,4.6,0.45,NA,English,No,6.9,51-70
+P0001863,77,M,Middle,Urban,Less than High School,Retired,Private,Never,Moderate,26.1,4.5,0.53,NA,English,Yes,6.6,71+
+P0007851,92,M,Low,Urban,Less than High School,Retired,Medicare Advantage,Former,None,32.4,5.7,0.88,NA,English,Yes,0.2,71+
+P0009124,19,M,Low,Rural,Less than High School,Skilled Labor,Marketplace,Former,None,27.6,1.8,0.04,NA,English,Yes,9.8,0-30
+P0002341,40,M,Middle,Rural,Less than High School,Service,Employer,Never,Moderate,24.7,1.9,0.11,NA,Spanish,Yes,2.1,31-50
+P0005528,28,M,Middle,Urban,Less than High School,Skilled Labor,Marketplace,Former,None,24.1,1.4,0.1,NA,English,No,2.1,0-30
+P0006744,99,M,Low,Rural,Less than High School,Retired,Medicare,Never,Moderate,29.3,5.0,0.68,NA,English,No,22.4,71+
+P0004004,14,F,Low,Urban,High School,Student,Medicaid,Never,None,19.2,0.0,0.0,NA,English,Yes,2.2,0-30
+P0001124,61,M,Low,Urban,College+,Professional,Marketplace,Never,Moderate,31.5,5.2,0.44,NA,English,Yes,0.1,51-70
+P0008710,15,M,Low,Urban,High School,Student,Marketplace,Never,None,22.4,0.3,0.05,NA,Other,Yes,10.3,0-30
+P0004050,46,F,Low,Urban,High School,Clerical,Medicaid,Never,Moderate,28.3,2.8,0.16,NA,English,Yes,0.2,31-50
+P0007641,19,F,High,Urban,High School,Skilled Labor,Private,Former,None,25.4,1.4,0.06,Not Pregnant,English,Yes,3.2,0-30
+P0000766,11,F,High,Urban,College+,Student,Private,Never,None,16.6,0.7,0.03,NA,English,Yes,5.6,0-30
+P0002345,33,F,Middle,Rural,High School,Skilled Labor,Employer,Never,Moderate,28.5,2.6,0.08,Not Pregnant,English,Yes,35.6,31-50
+P0004072,65,M,High,Urban,High School,Clerical,Medicare Advantage,Former,Heavy,30.7,8.3,0.68,NA,Spanish,No,8.6,51-70
+P0007217,23,M,Low,Rural,High School,Service,Uninsured,Former,Moderate,36.5,3.2,0.16,NA,English,No,7.0,0-30
+P0004217,96,F,Low,Rural,Less than High School,Retired,Medicare,Never,Moderate,30.3,5.5,0.71,NA,Spanish,No,36.9,71+
+P0007953,92,M,Low,Urban,Less than High School,Retired,Private,Never,None,27.5,4.0,0.52,NA,Spanish,Yes,2.9,71+
+P0005971,48,F,Low,Urban,High School,Service,Uninsured,Current,Moderate,25.0,4.4,0.23,NA,English,Yes,6.5,31-50
+P0003351,27,M,Middle,Urban,High School,Service,Employer,Never,Moderate,19.8,0.6,0.06,NA,Spanish,Yes,6.4,0-30
+P0004696,38,F,Middle,Urban,High School,Clerical,Marketplace,Former,None,22.9,1.6,0.09,Not Pregnant,Spanish,Yes,1.3,31-50
+P0003400,52,M,Middle,Urban,High School,Service,Employer,Current,Moderate,21.3,4.8,0.39,NA,English,Yes,10.6,51-70
+P0004082,71,M,High,Urban,High School,Retired,Medicare,Former,Moderate,23.3,5.2,0.5,NA,English,No,34.6,71+
+P0009150,42,M,Low,Urban,Less than High School,Service,Medicaid,Current,Heavy,32.5,5.9,0.25,NA,English,No,12.0,31-50
+P0001225,27,F,High,Urban,College+,Management,Private,Never,Heavy,26.7,2.6,0.1,Not Pregnant,English,Yes,0.1,0-30
+P0006293,0,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,24.1,0.0,0.02,NA,English,Yes,3.4,
+P0003123,100,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,34.6,6.1,0.75,NA,English,No,2.8,71+
+P0000511,32,F,Middle,Urban,High School,Clerical,Employer,Former,Moderate,25.8,3.5,0.07,Pregnant,Other,Yes,2.7,31-50
+P0005795,16,M,Middle,Urban,College+,Student,Employer,Never,None,16.8,1.7,0.07,NA,English,No,2.8,0-30
+P0008182,77,M,Middle,Rural,High School,Retired,Medicare Advantage,Never,None,26.3,3.7,0.44,NA,English,No,28.6,71+
+P0009418,86,F,Low,Rural,High School,Retired,Medicare Advantage,Never,None,33.1,4.1,0.61,NA,English,Yes,17.1,71+
+P0000097,2,F,Middle,Urban,College+,Student,Employer,Never,None,23.1,0.0,0.0,NA,Other,No,1.3,0-30
+P0006682,47,F,High,Urban,High School,Clerical,Private,Never,Moderate,29.2,3.3,0.18,NA,Spanish,No,9.9,31-50
+P0001513,9,F,Middle,Rural,High School,Student,Marketplace,Never,None,24.0,0.0,0.0,NA,English,Yes,45.8,0-30
+P0008792,29,M,Low,Rural,High School,Clerical,Uninsured,Never,Heavy,25.7,2.9,0.11,NA,English,No,10.7,0-30
+P0000120,17,F,Low,Rural,High School,Student,Medicaid,Never,None,28.6,1.4,0.07,Not Pregnant,English,Yes,16.2,0-30
+P0007792,26,M,Middle,Urban,High School,Skilled Labor,Private,Never,Moderate,28.5,1.5,0.07,NA,English,Yes,6.7,0-30
+P0006518,39,F,Low,Rural,College+,Management,Uninsured,Current,Moderate,25.4,3.9,0.21,Not Pregnant,Other,No,53.1,31-50
+P0000034,7,M,Low,Urban,Less than High School,Student,Medicaid,Never,None,25.8,1.5,0.07,NA,Other,No,0.2,0-30
+P0007888,51,F,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,22.4,2.3,0.25,NA,English,Yes,2.7,51-70
+P0006831,30,M,Middle,Urban,College+,Management,Employer,Never,Heavy,29.1,2.9,0.11,NA,Spanish,Yes,5.6,0-30
+P0005422,23,M,Middle,Urban,College+,Management,Employer,Former,Heavy,25.1,3.1,0.11,NA,English,No,3.3,0-30
+P0001069,3,F,High,Urban,College+,Student,Private,Never,None,23.3,0.0,0.05,NA,English,Yes,16.0,0-30
+P0001348,28,M,High,Urban,College+,Management,Private,Never,Moderate,19.4,0.1,0.0,NA,English,Yes,2.5,0-30
+P0004748,15,M,Middle,Urban,Less than High School,Student,Employer,Never,None,19.3,0.0,0.02,NA,English,No,4.0,0-30
+P0006006,41,M,High,Rural,High School,Service,Employer,Never,Heavy,26.5,4.2,0.29,NA,English,Yes,4.5,31-50
+P0006040,39,F,Middle,Urban,High School,Skilled Labor,Marketplace,Former,Moderate,31.3,4.3,0.3,Not Pregnant,English,Yes,13.7,31-50
+P0003818,37,M,Middle,Rural,College+,Technical,Employer,Current,Moderate,28.0,3.9,0.22,NA,English,Yes,16.4,31-50
+P0008447,35,M,Middle,Urban,High School,Service,Employer,Current,Heavy,35.2,5.9,0.3,NA,English,Yes,2.7,31-50
+P0005270,5,M,Low,Rural,High School,Student,Uninsured,Never,None,26.6,0.3,0.0,NA,English,No,22.6,0-30
+P0006898,15,F,Low,Urban,High School,Student,Medicaid,Never,None,22.5,0.0,0.02,Not Pregnant,English,No,6.7,0-30
+P0005310,31,M,Middle,Rural,High School,Clerical,Marketplace,Never,Heavy,29.2,3.9,0.18,NA,English,No,3.4,31-50
+P0000032,56,M,Low,Rural,Less than High School,Service,Medicaid,Former,Heavy,36.6,6.8,0.46,NA,English,Yes,19.9,51-70
+P0005675,94,F,Low,Urban,College+,Retired,Medicare Advantage,Current,Moderate,33.4,7.8,0.87,NA,English,No,5.6,71+
+P0004387,45,F,Middle,Urban,High School,Skilled Labor,Employer,Former,Moderate,31.2,4.4,0.26,Not Pregnant,English,No,0.8,31-50
+P0000030,66,F,Low,Rural,High School,Retired,Medicare,Former,Moderate,25.2,6.0,0.59,NA,English,No,11.9,51-70
+P0004203,57,F,Low,Urban,Less than High School,Skilled Labor,Uninsured,Current,None,30.5,5.0,0.3,NA,English,No,2.5,51-70
+P0007508,5,M,Low,Rural,High School,Student,Uninsured,Never,None,27.2,1.1,0.02,NA,English,No,9.1,0-30
+P0000736,24,F,Middle,Urban,College+,Unemployed,Private,Never,Moderate,27.8,1.1,0.1,Not Pregnant,Spanish,Yes,6.3,0-30
+P0002068,31,M,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,28.2,2.3,0.12,NA,English,No,2.0,31-50
+P0000107,57,F,High,Urban,College+,Technical,Private,Never,Heavy,32.6,6.5,0.32,NA,Other,Yes,1.5,51-70
+P0009645,39,M,Low,Urban,Less than High School,Service,Medicaid,Never,None,26.1,1.3,0.08,NA,English,Yes,15.9,31-50
+P0008895,56,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Heavy,24.2,3.6,0.27,NA,English,No,4.6,51-70
+P0008021,42,M,Middle,Urban,Less than High School,Service,Marketplace,Never,None,30.0,1.2,0.11,NA,English,Yes,2.0,31-50
+P0002233,70,M,Middle,Rural,High School,Retired,Medicare,Never,None,27.7,3.5,0.36,NA,English,Yes,0.7,51-70
+P0000994,11,F,High,Urban,College+,Student,Employer,Never,None,17.2,1.2,0.05,NA,English,Yes,2.5,0-30
+P0009413,44,F,Middle,Urban,Less than High School,Service,Marketplace,Never,Moderate,31.3,3.0,0.1,Not Pregnant,English,No,4.7,31-50
+P0007059,3,F,Middle,Rural,College+,Student,Employer,Never,None,21.7,0.0,0.02,NA,English,Yes,2.7,0-30
+P0006790,48,M,Middle,Urban,High School,Clerical,Marketplace,Current,Moderate,34.1,6.9,0.38,NA,English,Yes,0.1,31-50
+P0000361,19,F,High,Urban,College+,Professional,Employer,Former,None,19.7,0.9,0.02,Not Pregnant,English,Yes,3.5,0-30
+P0000305,66,F,Middle,Urban,Less than High School,Retired,Medicare Advantage,Never,Moderate,22.4,3.5,0.36,NA,English,No,0.1,51-70
+P0002628,18,M,Low,Urban,College+,Professional,Uninsured,Current,None,22.5,2.1,0.06,NA,Spanish,No,2.2,0-30
+P0008966,41,M,Middle,Rural,High School,Clerical,Employer,Never,Heavy,18.3,3.5,0.19,NA,Spanish,No,4.7,31-50
+P0004514,32,M,Middle,Urban,College+,Technical,Marketplace,Current,None,31.1,5.5,0.3,NA,English,Yes,14.0,31-50
+P0005911,27,M,Low,Urban,High School,Service,Medicaid,Never,Moderate,26.4,1.1,0.06,NA,English,No,5.6,0-30
+P0008314,34,M,Low,Rural,Less than High School,Service,Medicaid,Former,Moderate,30.5,3.9,0.27,NA,English,No,1.1,31-50
+P0003101,24,M,High,Urban,High School,Service,Employer,Never,None,28.4,1.3,0.06,NA,English,Yes,5.9,0-30
+P0005704,46,F,Low,Urban,High School,Service,Marketplace,Former,Moderate,32.4,5.4,0.26,NA,Spanish,No,1.1,31-50
+P0003899,44,F,Middle,Urban,High School,Clerical,Employer,Never,Moderate,24.9,1.4,0.12,Not Pregnant,English,No,9.2,31-50
+P0005441,72,M,High,Urban,High School,Part-time,Medicare,Never,Moderate,27.4,3.9,0.51,NA,English,Yes,7.5,71+
+P0007931,12,M,High,Rural,College+,Student,Employer,Never,None,22.9,0.1,0.0,NA,Spanish,No,1.1,0-30
+P0000622,21,F,Low,Urban,Less than High School,Service,Uninsured,Never,Moderate,27.2,1.0,0.0,Not Pregnant,Spanish,Yes,10.0,0-30
+P0007236,4,M,Low,Urban,High School,Student,Medicaid,Never,None,28.6,1.8,0.1,NA,English,No,9.0,0-30
+P0002499,67,M,High,Urban,High School,Retired,Medicare,Never,Moderate,22.8,3.4,0.29,NA,English,No,1.9,51-70
+P0000714,81,F,Middle,Urban,High School,Retired,Medicare Advantage,Former,Moderate,16.7,4.9,0.6,NA,English,No,4.1,71+
+P0008404,0,F,High,Urban,College+,Student,Employer,Never,None,19.2,0.0,0.0,NA,English,Yes,4.1,
+P0002856,4,F,Low,Urban,High School,Student,Medicaid,Never,None,29.8,1.1,0.0,NA,English,Yes,1.8,0-30
+P0004270,54,F,Low,Rural,Less than High School,Service,Medicaid,Never,None,30.5,3.6,0.21,NA,English,No,3.2,51-70
+P0002909,43,F,Middle,Urban,Less than High School,Unskilled,Employer,Never,Heavy,28.7,3.4,0.12,Not Pregnant,English,Yes,8.8,31-50
+P0008081,66,F,Middle,Rural,Less than High School,Retired,Medicare Advantage,Never,Moderate,25.0,4.3,0.39,NA,English,No,14.8,51-70
+P0004517,93,F,Middle,Rural,Less than High School,Part-time,Medicare,Never,Moderate,28.8,3.4,0.63,NA,English,No,18.4,71+
+P0001262,29,F,High,Urban,High School,Clerical,Private,Never,Heavy,28.7,2.5,0.12,Not Pregnant,English,Yes,3.2,0-30
+P0003161,63,F,Middle,Rural,Less than High School,Skilled Labor,Employer,Former,Moderate,25.6,5.4,0.46,NA,English,No,12.0,51-70
+P0000971,91,M,Middle,Urban,High School,Retired,Private,Never,Moderate,31.4,4.9,0.59,NA,English,No,6.4,71+
+P0003913,37,M,Middle,Urban,College+,Management,Marketplace,Never,Heavy,20.0,3.4,0.22,NA,Spanish,Yes,2.8,31-50
+P0005199,48,F,Middle,Urban,High School,Skilled Labor,Marketplace,Former,Moderate,24.5,3.6,0.13,NA,English,No,5.5,31-50
+P0008847,44,M,Middle,Rural,College+,Professional,Employer,Never,None,27.2,2.2,0.17,NA,English,No,16.6,31-50
+P0000260,19,F,Middle,Urban,High School,Clerical,Employer,Former,None,25.5,1.6,0.09,Not Pregnant,English,Yes,3.2,0-30
+P0003791,85,M,Middle,Urban,College+,Part-time,Medicare,Never,Moderate,30.2,5.6,0.69,NA,Spanish,Yes,2.9,71+
+P0009203,80,M,Middle,Urban,High School,Retired,Private,Never,Moderate,30.2,5.9,0.64,NA,Spanish,No,8.8,71+
+P0000488,20,M,Low,Rural,High School,Clerical,Medicaid,Never,None,26.6,2.0,0.12,NA,English,Yes,2.3,0-30
+P0007908,8,M,Low,Rural,College+,Student,Uninsured,Never,None,26.9,1.1,0.03,NA,Spanish,No,9.1,0-30
+P0000519,55,F,High,Urban,High School,Skilled Labor,Private,Former,Moderate,25.5,3.6,0.31,NA,English,Yes,4.6,51-70
+P0008343,94,M,Low,Rural,Less than High School,Retired,Medicare Advantage,Never,Moderate,29.1,4.2,0.61,NA,Spanish,No,28.5,71+
+P0000312,65,F,Middle,Urban,High School,Clerical,Medicare,Current,Moderate,26.5,6.5,0.52,NA,English,Yes,3.0,51-70
+P0003232,67,F,Low,Urban,Less than High School,Part-time,Private,Current,None,32.2,7.9,0.58,NA,Other,Yes,6.7,51-70
+P0007933,85,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,None,23.6,2.4,0.49,NA,English,Yes,3.4,71+
+P0007458,49,F,Middle,Urban,High School,Skilled Labor,Employer,Never,None,21.3,0.9,0.05,NA,English,No,2.5,31-50
+P0009784,60,F,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,21.4,2.3,0.25,NA,English,Yes,14.0,51-70
+P0005184,53,F,Middle,Urban,High School,Service,Marketplace,Current,Moderate,26.5,5.1,0.34,NA,English,Yes,1.3,51-70
+P0008077,67,F,Middle,Urban,High School,Retired,Medicare,Never,Moderate,27.5,4.3,0.43,NA,English,No,2.9,51-70
+P0006502,37,M,Low,Urban,High School,Clerical,Medicaid,Current,None,31.4,5.5,0.27,NA,English,Yes,5.2,31-50
+P0006791,31,F,Middle,Urban,High School,Clerical,Employer,Never,Heavy,25.5,4.3,0.26,Not Pregnant,English,Yes,9.2,31-50
+P0007773,3,F,Middle,Rural,Less than High School,Student,Employer,Never,None,28.4,1.2,0.06,NA,English,Yes,20.0,0-30
+P0002738,5,M,Low,Urban,Less than High School,Student,Medicaid,Never,None,28.8,1.4,0.17,NA,English,Yes,0.2,0-30
+P0007842,75,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,None,18.9,3.4,0.55,NA,English,No,1.9,71+
+P0006262,17,F,Low,Rural,High School,Student,Medicaid,Never,None,31.1,2.1,0.06,Not Pregnant,English,No,4.1,0-30
+P0008206,2,M,Middle,Rural,Less than High School,Student,Marketplace,Never,None,23.9,0.0,0.02,NA,Spanish,No,7.7,0-30
+P0001248,1,F,Middle,Urban,Less than High School,Student,Employer,Never,None,20.3,0.5,0.03,NA,English,Yes,0.6,0-30
+P0009336,47,M,Low,Rural,High School,Skilled Labor,Medicaid,Never,Moderate,25.7,3.3,0.2,NA,English,No,32.0,31-50
+P0004195,67,F,Middle,Rural,Less than High School,Retired,Medicare Advantage,Never,Heavy,22.5,5.3,0.49,NA,English,No,67.8,51-70
+P0008001,54,M,Middle,Urban,High School,Service,Private,Former,None,33.9,5.6,0.37,NA,English,Yes,5.6,51-70
+P0007378,91,M,Low,Rural,Less than High School,Part-time,Medicare,Former,Moderate,18.6,5.2,0.7,NA,English,No,11.8,71+
+P0003435,29,M,Middle,Urban,High School,Skilled Labor,Employer,Never,Moderate,29.7,1.3,0.08,NA,English,Yes,4.8,0-30
+P0005382,17,F,Low,Urban,High School,Student,Medicaid,Never,None,24.1,0.2,0.06,Not Pregnant,English,No,5.3,0-30
+P0000959,61,F,Middle,Urban,High School,Service,Employer,Former,None,30.4,6.3,0.5,NA,English,No,3.4,51-70
+P0000417,24,M,Middle,Urban,Less than High School,Skilled Labor,Employer,Never,Moderate,25.2,1.1,0.05,NA,Spanish,Yes,6.8,0-30
+P0005742,50,F,High,Urban,High School,Clerical,Employer,Never,Heavy,28.7,5.4,0.35,NA,English,Yes,4.0,31-50
+P0006728,44,F,Middle,Rural,High School,Service,Employer,Never,Moderate,31.1,2.9,0.16,Not Pregnant,English,No,21.8,31-50
+P0004382,36,M,Middle,Urban,High School,Clerical,Marketplace,Never,None,21.2,1.1,0.11,NA,Spanish,Yes,14.5,31-50
+P0005197,30,M,Low,Rural,Less than High School,Skilled Labor,Uninsured,Never,Moderate,31.9,3.3,0.14,NA,English,No,22.0,0-30
+P0001113,11,M,Middle,Rural,Less than High School,Student,Private,Never,None,26.2,0.9,0.11,NA,English,Yes,20.2,0-30
+P0002689,37,M,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,18.3,2.5,0.21,NA,English,Yes,0.7,31-50
+P0006473,33,M,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,28.3,2.9,0.1,NA,English,Yes,5.5,31-50
+P0008820,3,M,High,Urban,College+,Student,Employer,Never,None,23.8,0.0,0.0,NA,Other,Yes,2.6,0-30
+P0007808,44,F,Low,Rural,Less than High School,Unskilled,Uninsured,Current,Moderate,27.2,3.9,0.24,Not Pregnant,English,Yes,7.2,31-50
+P0003411,20,M,Middle,Urban,College+,Technical,Marketplace,Never,None,25.7,1.3,0.06,NA,English,Yes,4.4,0-30
+P0000081,45,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,None,27.6,0.7,0.0,NA,English,No,8.0,31-50
+P0004614,2,F,Low,Urban,College+,Student,Medicaid,Never,None,27.5,0.6,0.05,NA,English,No,0.8,0-30
+P0001374,25,F,High,Urban,High School,Service,Employer,Never,Moderate,32.8,2.6,0.1,Not Pregnant,Other,Yes,1.4,0-30
+P0001510,61,M,Low,Urban,High School,Clerical,Medicaid,Current,Moderate,29.8,6.8,0.58,NA,English,No,4.0,51-70
+P0006443,72,F,Middle,Urban,Less than High School,Retired,Medicare,Never,Moderate,25.3,4.8,0.51,NA,Other,Yes,10.0,71+
+P0003071,3,F,Middle,Rural,High School,Student,Marketplace,Never,None,31.9,1.9,0.1,NA,Spanish,Yes,74.4,0-30
+P0003016,88,M,Low,Rural,College+,Retired,Medicare Advantage,Current,Moderate,33.0,8.1,0.88,NA,English,No,3.1,71+
+P0004823,3,M,Low,Urban,High School,Student,Uninsured,Never,None,31.0,1.6,0.0,NA,Spanish,No,4.9,0-30
+P0007822,37,F,Middle,Urban,High School,Skilled Labor,Employer,Current,Moderate,23.6,2.6,0.13,Not Pregnant,English,No,1.7,31-50
+P0000093,80,F,Low,Urban,Less than High School,Retired,Medicare Advantage,Never,None,30.9,4.2,0.54,NA,Spanish,No,2.3,71+
+P0009421,61,M,Middle,Rural,High School,Skilled Labor,Employer,Never,Moderate,25.0,3.8,0.4,NA,English,Yes,2.3,51-70
+P0006600,75,F,Middle,Rural,College+,Part-time,Medicare Advantage,Never,None,22.7,2.8,0.47,NA,English,No,4.9,71+
+P0004443,81,F,Low,Urban,Less than High School,Retired,Medicare,Former,None,19.1,3.4,0.62,NA,English,Yes,8.0,71+
+P0007602,87,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,None,25.1,3.5,0.58,NA,English,No,8.1,71+
+P0003835,53,M,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,Heavy,32.6,5.8,0.4,NA,English,No,4.3,51-70
+P0009702,70,F,Low,Rural,Less than High School,Retired,Private,Former,None,32.5,6.2,0.51,NA,Spanish,Yes,4.3,51-70
+P0004322,56,M,Middle,Urban,College+,Professional,Employer,Never,Moderate,31.7,4.7,0.37,NA,English,No,3.5,51-70
+P0003394,27,M,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,31.2,3.1,0.21,NA,English,Yes,4.5,0-30
+P0004752,22,F,Low,Urban,High School,Service,Medicaid,Never,Moderate,35.8,1.8,0.0,Not Pregnant,English,Yes,14.8,0-30
+P0007229,19,F,Low,Urban,College+,Professional,Uninsured,Former,None,24.5,0.9,0.05,Not Pregnant,Spanish,No,3.2,0-30
+P0009191,36,F,Low,Rural,High School,Service,Medicaid,Former,Moderate,32.4,4.8,0.29,Not Pregnant,English,No,14.0,31-50
+P0002361,56,F,Low,Rural,High School,Clerical,Uninsured,Never,Moderate,25.9,4.3,0.29,NA,Spanish,Yes,56.5,51-70
+P0001148,32,M,Middle,Rural,College+,Professional,Marketplace,Never,Heavy,18.7,2.9,0.08,NA,English,Yes,4.1,31-50
+P0005666,36,F,Middle,Urban,College+,Technical,Employer,Never,Moderate,21.8,1.4,0.15,Not Pregnant,English,Yes,8.8,31-50
+P0008075,53,F,High,Urban,College+,Professional,Employer,Never,Heavy,30.9,6.1,0.43,NA,English,Yes,0.3,51-70
+P0004943,80,F,Middle,Rural,Less than High School,Part-time,Medicare,Never,Moderate,36.9,5.2,0.6,NA,English,Yes,42.0,71+
+P0003663,67,M,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,27.3,5.2,0.47,NA,English,Yes,3.2,51-70
+P0001563,58,F,Middle,Urban,High School,Service,Employer,Never,Moderate,25.7,3.0,0.28,NA,English,Yes,14.2,51-70
+P0004113,53,M,High,Urban,High School,Skilled Labor,Employer,Never,None,35.0,3.9,0.28,NA,English,No,0.8,51-70
+P0009050,52,M,Low,Urban,High School,Clerical,Medicaid,Never,Moderate,31.7,4.4,0.34,NA,Spanish,No,2.4,51-70
+P0009276,75,M,Middle,Urban,College+,Retired,Private,Current,Heavy,30.6,8.9,0.87,NA,English,Yes,9.5,71+
+P0008538,90,M,Middle,Urban,High School,Part-time,Medicare,Never,Moderate,28.6,4.0,0.56,NA,English,Yes,1.9,71+
+P0000795,32,F,Middle,Urban,Less than High School,Service,Employer,Current,Moderate,32.3,5.8,0.33,Not Pregnant,Spanish,Yes,3.5,31-50
+P0005854,70,F,Middle,Rural,High School,Retired,Medicare,Never,Heavy,25.7,5.3,0.45,NA,English,No,29.6,51-70
+P0007619,27,F,High,Urban,College+,Professional,Private,Never,Moderate,28.7,1.4,0.06,Not Pregnant,English,Yes,3.4,0-30
+P0001594,51,M,Middle,Urban,High School,Service,Employer,Never,Moderate,29.5,3.1,0.3,NA,English,Yes,18.6,51-70
+P0007418,37,F,Middle,Rural,High School,Clerical,Marketplace,Former,None,24.6,2.2,0.14,Not Pregnant,English,No,3.1,31-50
+P0005267,97,F,Middle,Urban,Less than High School,Retired,Medicare Advantage,Never,None,31.7,4.6,0.65,NA,English,Yes,7.8,71+
+P0007147,5,F,Low,Rural,High School,Student,Uninsured,Never,None,27.6,0.6,0.0,NA,English,No,50.7,0-30
+P0000089,16,F,Low,Rural,High School,Student,Uninsured,Never,None,18.8,0.0,0.0,Not Pregnant,English,Yes,5.3,0-30
+P0008695,42,M,Low,Rural,High School,Clerical,Marketplace,Current,Moderate,30.9,5.3,0.28,NA,English,No,32.1,31-50
+P0009732,61,M,Middle,Urban,High School,Clerical,Private,Never,Moderate,26.8,5.3,0.46,NA,English,Yes,6.1,51-70
+P0009446,47,M,Middle,Urban,Less than High School,Service,Marketplace,Former,Heavy,24.8,5.2,0.24,NA,English,No,0.4,31-50
+P0006754,97,F,Low,Urban,Less than High School,Retired,Medicare,Former,None,27.1,4.6,0.69,NA,English,No,2.6,71+
+P0003502,24,F,Low,Urban,College+,Technical,Medicaid,Never,None,33.4,2.1,0.07,Not Pregnant,English,No,2.9,0-30
+P0002234,77,F,High,Rural,College+,Retired,Private,Never,Moderate,24.8,2.8,0.41,NA,English,No,26.2,71+
+P0002803,40,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Moderate,23.2,1.2,0.08,Not Pregnant,Other,Yes,7.2,31-50
+P0004424,0,F,Middle,Urban,Less than High School,Student,Employer,Never,None,25.2,1.6,0.2,NA,English,Yes,2.6,
+P0005663,33,F,Low,Urban,High School,Skilled Labor,Uninsured,Former,Heavy,23.3,3.9,0.23,Pregnant,English,Yes,3.0,31-50
+P0007170,10,F,Middle,Urban,High School,Student,Employer,Never,None,18.6,0.5,0.03,NA,English,No,6.6,0-30
+P0008337,67,M,Low,Rural,High School,Retired,Medicare Advantage,Former,None,38.2,6.6,0.54,NA,Spanish,Yes,8.5,51-70
+P0002148,41,F,Middle,Urban,College+,Professional,Employer,Never,Heavy,21.0,2.8,0.21,Not Pregnant,English,No,10.9,31-50
+P0007969,40,F,Middle,Urban,High School,Service,Employer,Never,None,36.2,2.5,0.11,Not Pregnant,English,Yes,6.9,31-50
+P0006551,89,F,High,Urban,College+,Retired,Medicare Advantage,Former,Moderate,22.1,5.1,0.68,NA,English,Yes,7.2,71+
+P0007643,48,F,High,Urban,High School,Service,Employer,Never,Moderate,27.8,3.2,0.14,NA,English,Yes,1.4,31-50
+P0006164,17,F,Low,Rural,High School,Student,Medicaid,Never,None,30.2,2.3,0.06,Not Pregnant,English,No,14.9,0-30
+P0001495,26,M,Low,Urban,Less than High School,Service,Medicaid,Never,Moderate,26.3,1.3,0.11,NA,English,Yes,11.9,0-30
+P0007696,86,F,Middle,Rural,High School,Retired,Private,Former,None,29.8,5.7,0.77,NA,English,No,12.6,71+
+P0007094,17,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,28.9,0.6,0.04,Not Pregnant,Spanish,No,10.4,0-30
+P0001409,24,F,Low,Urban,High School,Service,Marketplace,Never,None,25.6,1.1,0.02,Not Pregnant,English,No,6.1,0-30
+P0006691,39,F,Middle,Urban,College+,Management,Employer,Former,None,27.0,2.3,0.15,Not Pregnant,English,Yes,0.3,31-50
+P0003401,80,F,Middle,Rural,Less than High School,Retired,Medicare Advantage,Never,Moderate,22.5,3.6,0.47,NA,English,No,37.0,71+
+P0000109,85,M,Low,Rural,High School,Retired,Medicare,Never,Moderate,29.6,4.6,0.64,NA,English,Yes,4.4,71+
+P0005636,48,F,Middle,Rural,High School,Unemployed,Employer,Former,Moderate,28.9,4.1,0.14,NA,English,Yes,37.9,31-50
+P0008482,66,M,Low,Urban,High School,Retired,Medicare Advantage,Never,None,28.8,4.2,0.44,NA,English,No,2.0,51-70
+P0006604,56,F,Middle,Urban,High School,Skilled Labor,Employer,Never,Heavy,30.7,6.8,0.43,NA,English,No,0.6,51-70
+P0001091,10,F,Low,Urban,College+,Student,Medicaid,Never,None,23.0,0.0,0.0,NA,English,Yes,3.2,0-30
+P0005560,95,F,Low,Urban,High School,Retired,Medicare Advantage,Former,None,29.5,4.8,0.68,NA,Spanish,Yes,9.6,71+
+P0009412,8,F,Low,Rural,Less than High School,Student,Uninsured,Never,None,30.8,1.1,0.0,NA,English,No,0.2,0-30
+P0008143,16,M,Low,Urban,High School,Student,Uninsured,Never,None,22.8,1.0,0.06,NA,English,Yes,4.0,0-30
+P0008664,14,M,Middle,Urban,College+,Student,Employer,Never,None,30.7,2.1,0.15,NA,English,Yes,13.0,0-30
+P0006596,37,F,Middle,Rural,High School,Service,Employer,Never,Moderate,27.4,2.2,0.12,Not Pregnant,English,No,0.6,31-50
+P0000624,23,F,Middle,Urban,Less than High School,Unskilled,Employer,Never,Moderate,23.9,0.2,0.11,Not Pregnant,English,Yes,2.2,0-30
+P0006871,39,M,High,Urban,High School,Skilled Labor,Employer,Never,None,33.7,2.8,0.07,NA,Spanish,Yes,1.4,31-50
+P0004814,17,M,Low,Rural,Less than High School,Student,Medicaid,Never,None,23.4,0.0,0.04,NA,Spanish,No,4.6,0-30
+P0006553,3,M,Low,Urban,High School,Student,Medicaid,Never,None,26.9,0.0,0.02,NA,Spanish,Yes,20.3,0-30
+P0007530,17,F,Middle,Rural,High School,Student,Private,Never,None,15.0,1.0,0.02,Not Pregnant,Spanish,No,19.0,0-30
+P0005796,7,M,Low,Rural,College+,Student,Medicaid,Never,None,30.9,1.3,0.14,NA,English,Yes,6.3,0-30
+P0007437,62,F,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,34.7,5.3,0.43,NA,English,Yes,3.6,51-70
+P0004218,5,F,Low,Rural,Less than High School,Student,Uninsured,Never,None,30.0,1.0,0.06,NA,Spanish,Yes,64.0,0-30
+P0005941,56,F,Middle,Urban,High School,Clerical,Employer,Never,Heavy,23.8,5.1,0.36,NA,Other,Yes,5.2,51-70
+P0008501,45,M,Middle,Urban,High School,Clerical,Marketplace,Never,Moderate,31.9,4.0,0.23,NA,English,No,1.5,31-50
+P0006429,62,F,Low,Urban,High School,Clerical,Medicaid,Current,None,22.8,5.1,0.36,NA,English,Yes,1.9,51-70
+P0006827,1,M,Middle,Urban,College+,Student,Private,Never,None,20.8,0.0,0.0,NA,English,Yes,0.9,0-30
+P0004131,55,F,Middle,Urban,College+,Technical,Employer,Never,Moderate,25.3,4.1,0.27,NA,English,Yes,0.4,51-70
+P0007802,0,F,Low,Urban,High School,Student,Medicaid,Never,None,27.7,0.5,0.0,NA,English,Yes,3.0,
+P0007754,73,M,Low,Urban,Less than High School,Retired,Medicare,Never,Moderate,31.4,5.1,0.52,NA,Other,Yes,9.8,71+
+P0004722,68,F,Middle,Urban,High School,Retired,Private,Never,Heavy,24.7,5.1,0.41,NA,English,No,7.4,51-70
+P0001651,45,F,Low,Rural,High School,Skilled Labor,Uninsured,Never,Heavy,31.3,5.4,0.31,Not Pregnant,English,No,42.3,31-50
+P0004141,14,F,Low,Rural,High School,Student,Medicaid,Never,None,31.2,2.9,0.15,NA,English,No,8.8,0-30
+P0001618,100,F,Low,Urban,High School,Part-time,Medicare,Never,Heavy,26.3,5.9,0.68,NA,Spanish,Yes,5.7,71+
+P0002030,46,F,Middle,Urban,High School,Skilled Labor,Private,Never,Heavy,26.1,4.2,0.16,NA,English,Yes,0.8,31-50
+P0008518,30,F,Middle,Urban,College+,Technical,Marketplace,Never,None,23.9,0.0,0.0,Not Pregnant,English,No,7.0,0-30
+P0004576,58,F,Low,Rural,High School,Clerical,Uninsured,Never,Moderate,26.5,2.7,0.3,NA,English,Yes,9.7,51-70
+P0003993,61,F,Middle,Rural,High School,Skilled Labor,Marketplace,Never,Moderate,18.5,3.6,0.38,NA,Other,No,20.1,51-70
+P0007377,43,F,Middle,Urban,College+,Management,Private,Current,Moderate,21.0,2.8,0.14,Not Pregnant,English,Yes,15.2,31-50
+P0006150,57,F,Middle,Rural,High School,Clerical,Employer,Former,Moderate,26.5,5.2,0.36,NA,English,No,8.6,51-70
+P0004909,48,F,Low,Rural,High School,Skilled Labor,Uninsured,Never,Moderate,23.1,1.9,0.09,NA,English,No,15.2,31-50
+P0005027,63,F,Middle,Urban,High School,Service,Private,Never,Heavy,28.9,6.0,0.45,NA,English,No,4.7,51-70
+P0008261,0,F,Low,Rural,Less than High School,Student,Marketplace,Never,None,21.2,0.0,0.02,NA,Spanish,No,2.0,
+P0004732,86,M,High,Urban,College+,Part-time,Medicare,Never,Moderate,26.0,4.8,0.62,NA,English,No,4.2,71+
+P0007549,54,F,Middle,Urban,High School,Skilled Labor,Employer,Never,Heavy,26.9,4.7,0.35,NA,English,Yes,7.5,51-70
+P0008135,62,F,High,Urban,College+,Professional,Employer,Never,Moderate,22.8,3.5,0.33,NA,English,Yes,2.8,51-70
+P0001607,30,M,Low,Rural,Less than High School,Unskilled,Medicaid,Former,Moderate,27.0,2.2,0.21,NA,Spanish,Yes,3.9,0-30
+P0004774,33,F,Middle,Urban,High School,Clerical,Employer,Never,None,26.3,2.0,0.05,Not Pregnant,English,Yes,3.5,31-50
+P0008110,3,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,20.0,0.0,0.0,NA,English,Yes,1.1,0-30
+P0006952,3,M,High,Urban,College+,Student,Employer,Never,None,21.8,0.3,0.0,NA,English,Yes,10.9,0-30
+P0006005,31,M,Low,Rural,Less than High School,Unskilled,Medicaid,Never,Moderate,31.1,3.6,0.2,NA,English,No,20.2,31-50
+P0007729,11,F,Middle,Rural,Less than High School,Student,Employer,Never,None,28.3,1.7,0.08,NA,English,No,0.3,0-30
+P0003542,69,F,Middle,Urban,High School,Retired,Private,Never,Moderate,35.2,6.4,0.49,NA,English,Yes,7.7,51-70
+P0000389,5,F,Low,Urban,College+,Student,Marketplace,Never,None,25.4,1.1,0.12,NA,Spanish,No,3.2,0-30
+P0001795,34,M,Middle,Rural,High School,Service,Employer,Current,Moderate,19.8,2.9,0.16,NA,English,Yes,15.8,31-50
+P0008732,92,F,Middle,Urban,College+,Retired,Private,Never,Moderate,22.8,3.4,0.53,NA,English,No,3.2,71+
+P0004920,7,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,17.5,1.1,0.08,NA,English,Yes,0.3,0-30
+P0005538,23,M,Low,Urban,College+,Professional,Medicaid,Never,None,27.5,1.5,0.07,NA,English,No,15.6,0-30
+P0003873,47,M,Middle,Urban,High School,Clerical,Marketplace,Former,Moderate,30.4,6.4,0.31,NA,English,Yes,0.8,31-50
+P0008869,69,M,High,Urban,High School,Retired,Private,Never,Moderate,25.3,4.6,0.41,NA,English,Yes,7.4,51-70
+P0002255,22,M,Low,Urban,College+,Technical,Medicaid,Never,None,26.4,0.5,0.04,NA,English,No,0.1,0-30
+P0003413,39,F,Middle,Urban,College+,Technical,Marketplace,Former,Heavy,18.7,4.4,0.12,Not Pregnant,English,Yes,15.8,31-50
+P0005460,45,M,Low,Rural,High School,Clerical,Medicaid,Never,None,30.4,3.0,0.2,NA,English,Yes,23.7,31-50
+P0004956,27,F,Middle,Urban,College+,Management,Employer,Former,Moderate,24.1,3.0,0.14,Pregnant,Spanish,Yes,3.4,0-30
+P0007397,49,F,Middle,Urban,High School,Clerical,Marketplace,Never,Moderate,30.2,3.9,0.17,NA,English,Yes,10.1,31-50
+P0005415,28,M,Middle,Urban,Less than High School,Service,Employer,Current,Moderate,28.5,3.6,0.19,NA,English,Yes,4.2,0-30
+P0007400,27,F,Low,Rural,College+,Professional,Medicaid,Current,Moderate,26.6,3.3,0.2,Not Pregnant,English,No,28.0,0-30
+P0007415,52,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,Moderate,33.2,4.5,0.28,NA,Spanish,No,2.5,51-70
+P0009101,51,M,Middle,Urban,Less than High School,Service,Employer,Never,Moderate,38.6,4.9,0.31,NA,English,No,1.3,51-70
+P0004852,73,M,Middle,Rural,Less than High School,Retired,Private,Never,Moderate,18.5,4.0,0.54,NA,Spanish,No,5.5,71+
+P0002026,17,M,High,Urban,High School,Student,Employer,Never,None,19.4,0.2,0.0,NA,English,Yes,1.4,0-30
+P0002616,61,F,Middle,Urban,College+,Professional,Employer,Never,Moderate,28.0,5.1,0.51,NA,English,Yes,5.2,51-70
+P0007389,60,F,High,Urban,College+,Professional,Employer,Never,Moderate,24.0,2.0,0.16,NA,English,Yes,5.3,51-70
+P0002927,48,M,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,24.7,2.2,0.16,NA,English,Yes,2.7,31-50
+P0001122,23,F,Low,Urban,High School,Clerical,Medicaid,Never,Moderate,25.2,1.7,0.1,Not Pregnant,English,No,0.7,0-30
+P0002911,68,F,Middle,Urban,High School,Retired,Medicare Advantage,Former,Moderate,24.8,3.8,0.39,NA,English,Yes,2.7,51-70
+P0008147,56,F,Middle,Urban,College+,Technical,Employer,Never,Moderate,28.6,3.1,0.26,NA,Other,Yes,8.4,51-70
+P0007384,64,M,Middle,Urban,High School,Skilled Labor,Employer,Former,Moderate,27.6,6.8,0.54,NA,English,No,0.4,51-70
+P0003483,69,M,High,Urban,College+,Retired,Medicare,Former,Moderate,24.9,4.9,0.4,NA,English,Yes,1.1,51-70
+P0000796,45,F,Middle,Rural,College+,Professional,Private,Current,Moderate,31.1,5.9,0.27,Not Pregnant,Spanish,No,44.3,31-50
+P0001576,21,M,High,Urban,High School,Clerical,Employer,Never,Moderate,23.1,0.5,0.01,NA,Spanish,Yes,5.4,0-30
+P0006177,61,M,Low,Rural,High School,Skilled Labor,Uninsured,Former,Moderate,29.8,5.0,0.46,NA,English,No,7.2,51-70
+P0006267,76,F,Low,Rural,Less than High School,Part-time,Medicare,Never,None,32.6,4.2,0.42,NA,English,No,7.3,71+
+P0002459,70,F,Low,Urban,Less than High School,Retired,Medicare Advantage,Former,Moderate,30.5,7.0,0.52,NA,Spanish,No,2.3,51-70
+P0003313,47,M,Middle,Rural,High School,Service,Employer,Never,None,24.8,2.8,0.1,NA,English,Yes,52.8,31-50
+P0001254,76,F,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,28.0,5.6,0.63,NA,Spanish,Yes,5.0,71+
+P0006835,83,M,High,Urban,High School,Retired,Medicare,Never,Moderate,25.8,3.6,0.62,NA,Spanish,Yes,13.0,71+
+P0008795,29,F,Middle,Urban,High School,Service,Employer,Never,Moderate,26.5,1.9,0.09,Not Pregnant,English,Yes,7.9,0-30
+P0003838,13,M,Low,Rural,College+,Student,Uninsured,Never,None,27.6,0.0,0.0,NA,English,No,18.6,0-30
+P0004399,56,M,Middle,Urban,High School,Skilled Labor,Employer,Current,None,25.5,5.9,0.41,NA,English,No,0.7,51-70
+P0003596,21,M,Middle,Urban,Less than High School,Service,Marketplace,Current,None,28.6,3.1,0.07,NA,English,Yes,3.2,0-30
+P0006622,59,M,Middle,Urban,Less than High School,Unskilled,Private,Current,Heavy,21.3,5.9,0.4,NA,Spanish,Yes,4.3,51-70
+P0008383,19,F,High,Urban,College+,Management,Private,Never,None,29.0,1.2,0.08,Not Pregnant,English,Yes,0.5,0-30
+P0002125,15,F,High,Urban,College+,Student,Employer,Never,None,21.3,0.6,0.0,Not Pregnant,English,No,2.4,0-30
+P0003239,23,F,Middle,Urban,High School,Service,Private,Never,Moderate,20.6,0.3,0.0,Not Pregnant,Other,Yes,15.2,0-30
+P0005404,43,M,High,Urban,College+,Technical,Employer,Former,Moderate,33.1,4.2,0.14,NA,Spanish,Yes,0.2,31-50
+P0005999,17,F,Middle,Rural,High School,Student,Private,Never,None,20.9,0.1,0.0,Not Pregnant,English,No,42.9,0-30
+P0005939,24,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,None,29.9,0.9,0.0,NA,English,Yes,24.0,0-30
+P0002046,67,M,Middle,Rural,High School,Part-time,Medicare,Never,Heavy,30.8,6.8,0.54,NA,English,No,51.8,51-70
+P0001579,10,F,Low,Rural,Less than High School,Student,Medicaid,Never,None,21.2,0.2,0.0,NA,English,Yes,5.8,0-30
+P0000015,52,M,Middle,Urban,Less than High School,Skilled Labor,Marketplace,Former,Moderate,27.5,3.9,0.32,NA,Spanish,Yes,10.1,51-70
+P0002674,53,F,High,Rural,High School,Clerical,Employer,Former,Moderate,25.0,3.4,0.3,NA,English,Yes,2.1,51-70
+P0007017,23,M,Low,Urban,Less than High School,Service,Uninsured,Never,None,25.6,0.6,0.0,NA,English,No,9.8,0-30
+P0008721,25,F,Middle,Urban,High School,Skilled Labor,Employer,Former,Moderate,29.6,2.8,0.26,Not Pregnant,Spanish,Yes,1.2,0-30
+P0008850,73,F,Middle,Urban,College+,Part-time,Medicare,Never,Heavy,28.4,6.0,0.69,NA,English,No,4.4,71+
+P0004813,4,M,Middle,Urban,High School,Student,Employer,Never,None,16.2,0.8,0.06,NA,English,Yes,1.5,0-30
+P0001085,87,F,High,Urban,High School,Retired,Medicare Advantage,Never,Moderate,28.1,4.0,0.63,NA,English,Yes,1.6,71+
+P0004984,2,M,High,Urban,High School,Student,Employer,Never,None,20.3,0.2,0.04,NA,English,Yes,0.4,0-30
+P0007156,66,F,Low,Urban,College+,Part-time,Medicare,Never,Moderate,25.4,4.3,0.37,NA,English,No,18.4,51-70
+P0002885,22,F,Middle,Urban,High School,Skilled Labor,Employer,Former,Heavy,27.1,4.5,0.17,Not Pregnant,Other,No,6.6,0-30
+P0000334,28,M,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,Moderate,22.7,0.6,0.02,NA,English,No,9.2,0-30
+P0007205,39,F,Middle,Urban,High School,Skilled Labor,Employer,Former,None,21.8,1.9,0.16,Not Pregnant,English,Yes,0.6,31-50
+P0004368,23,F,Low,Urban,College+,Unemployed,Uninsured,Never,Moderate,23.3,0.0,0.0,Not Pregnant,English,Yes,2.3,0-30
+P0003080,3,F,Middle,Rural,High School,Student,Marketplace,Never,None,18.0,0.5,0.09,NA,English,Yes,11.3,0-30
+P0007204,74,M,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,31.2,6.5,0.64,NA,Spanish,Yes,15.4,71+
+P0009910,42,F,Low,Urban,High School,Skilled Labor,Uninsured,Never,Moderate,26.2,2.7,0.11,Not Pregnant,English,Yes,1.1,31-50
+P0008865,51,M,Middle,Urban,Less than High School,Unskilled,Private,Former,Moderate,28.8,4.1,0.41,NA,English,No,3.3,51-70
+P0000264,59,F,High,Urban,College+,Management,Private,Never,Moderate,23.9,2.4,0.15,NA,English,No,3.3,51-70
+P0004338,11,F,Middle,Urban,College+,Student,Employer,Never,None,24.0,0.5,0.08,NA,English,Yes,2.7,0-30
+P0008896,36,M,Low,Urban,High School,Skilled Labor,Uninsured,Never,None,24.0,1.0,0.03,NA,English,Yes,4.1,31-50
+P0008448,52,M,Middle,Urban,Less than High School,Skilled Labor,Employer,Never,Moderate,26.9,3.7,0.28,NA,English,No,4.0,51-70
+P0005904,90,F,High,Rural,College+,Retired,Private,Never,Moderate,26.7,3.5,0.63,NA,English,Yes,51.7,71+
+P0001499,56,F,Middle,Urban,High School,Clerical,Marketplace,Former,Moderate,29.9,5.2,0.34,NA,English,Yes,8.3,51-70
+P0004191,39,M,Low,Rural,High School,Clerical,Medicaid,Never,Heavy,29.8,4.2,0.21,NA,English,No,19.0,31-50
+P0007486,20,F,Low,Urban,College+,Unemployed,Marketplace,Current,None,26.0,3.1,0.2,Not Pregnant,English,No,9.3,0-30
+P0009644,38,M,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,26.1,2.6,0.23,NA,English,No,7.2,31-50
+P0008311,11,F,Middle,Urban,High School,Student,Employer,Never,None,26.5,0.8,0.05,NA,Spanish,No,3.4,0-30
+P0007591,46,M,High,Urban,College+,Technical,Employer,Never,None,22.8,2.4,0.08,NA,English,Yes,4.3,31-50
+P0000501,35,M,Middle,Urban,High School,Clerical,Employer,Never,None,25.0,0.7,0.15,NA,English,No,0.6,31-50
+P0009156,15,F,Low,Rural,High School,Student,Uninsured,Never,None,31.1,1.2,0.09,Not Pregnant,English,No,11.8,0-30
+P0009415,14,F,Middle,Urban,College+,Student,Marketplace,Never,None,26.8,0.7,0.03,NA,Spanish,Yes,10.3,0-30
+P0003096,37,F,Middle,Rural,High School,Service,Marketplace,Former,None,32.7,4.6,0.15,Not Pregnant,English,Yes,55.8,31-50
+P0004632,55,F,High,Rural,College+,Management,Employer,Never,Moderate,29.9,4.1,0.33,NA,Spanish,Yes,10.4,51-70
+P0000368,55,M,Middle,Rural,High School,Service,Employer,Never,Moderate,27.1,3.2,0.29,NA,English,Yes,11.3,51-70
+P0004059,57,M,Middle,Urban,College+,Management,Private,Former,Moderate,22.2,4.2,0.27,NA,English,Yes,3.8,51-70
+P0008175,29,F,Middle,Urban,High School,Service,Employer,Current,Moderate,19.0,2.2,0.07,Not Pregnant,English,Yes,15.5,0-30
+P0004631,70,M,High,Urban,College+,Part-time,Medicare Advantage,Former,Moderate,24.8,4.4,0.43,NA,Spanish,No,9.8,51-70
+P0006071,41,M,Middle,Urban,Less than High School,Skilled Labor,Private,Never,Moderate,23.7,1.1,0.0,NA,English,Yes,0.3,31-50
+P0002665,27,M,High,Urban,High School,Clerical,Private,Current,Moderate,26.2,4.0,0.24,NA,English,Yes,3.2,0-30
+P0001027,61,F,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,24.2,3.3,0.38,NA,English,Yes,4.3,51-70
+P0005909,40,M,Middle,Rural,High School,Skilled Labor,Employer,Former,Moderate,27.0,3.3,0.18,NA,English,No,6.2,31-50
+P0005051,23,F,Low,Rural,High School,Service,Uninsured,Former,None,26.9,1.9,0.15,Not Pregnant,English,No,13.6,0-30
+P0006329,51,F,Low,Rural,Less than High School,Skilled Labor,Medicaid,Never,None,29.1,3.4,0.21,NA,English,No,4.6,51-70
+P0009734,49,M,High,Rural,College+,Technical,Employer,Never,Moderate,27.5,3.1,0.12,NA,English,No,46.7,31-50
+P0001692,43,F,Middle,Urban,Less than High School,Unskilled,Employer,Never,Moderate,25.5,2.5,0.2,Not Pregnant,English,Yes,3.1,31-50
+P0000674,74,M,Middle,Urban,High School,Retired,Medicare,Never,Moderate,24.1,4.4,0.54,NA,English,Yes,4.5,71+
+P0005573,1,F,Low,Urban,High School,Student,Medicaid,Never,None,29.2,1.0,0.0,NA,English,No,12.6,0-30
+P0005767,4,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,32.4,2.3,0.1,NA,English,No,5.0,0-30
+P0005157,46,F,Low,Urban,Less than High School,Unskilled,Medicaid,Never,Heavy,29.2,5.9,0.23,NA,English,No,5.1,31-50
+P0000734,17,F,Middle,Urban,College+,Student,Employer,Never,None,30.0,0.7,0.0,Not Pregnant,English,Yes,0.2,0-30
+P0003527,22,F,High,Urban,Less than High School,Skilled Labor,Employer,Former,Moderate,20.5,1.3,0.11,Not Pregnant,English,Yes,2.1,0-30
+P0000569,22,F,Low,Urban,Less than High School,Unskilled,Medicaid,Never,Heavy,23.9,2.0,0.16,Not Pregnant,English,No,8.4,0-30
+P0009188,65,F,Middle,Rural,College+,Professional,Medicare Advantage,Never,Moderate,22.8,3.3,0.44,NA,Spanish,No,10.7,51-70
+P0002923,21,M,Middle,Rural,High School,Clerical,Marketplace,Former,None,26.3,1.8,0.11,NA,English,Yes,2.4,0-30
+P0007912,79,F,High,Urban,High School,Retired,Medicare,Never,Moderate,35.2,6.3,0.7,NA,Spanish,Yes,5.2,71+
+P0001559,62,M,Low,Rural,High School,Skilled Labor,Medicaid,Current,Moderate,26.8,6.5,0.51,NA,English,No,2.1,51-70
+P0000102,75,M,Low,Urban,High School,Retired,Private,Former,None,27.2,5.0,0.53,NA,English,No,6.2,71+
+P0003008,25,F,Middle,Urban,High School,Service,Employer,Current,Moderate,20.2,2.5,0.11,Not Pregnant,English,No,3.9,0-30
+P0007202,78,M,Middle,Urban,High School,Part-time,Medicare,Never,Moderate,34.4,5.0,0.52,NA,English,Yes,8.5,71+
+P0000304,65,M,Middle,Rural,High School,Service,Medicare,Former,Moderate,25.0,4.0,0.42,NA,English,Yes,16.0,51-70
+P0000077,8,M,Middle,Urban,High School,Student,Marketplace,Never,None,22.0,0.4,0.02,NA,English,Yes,0.8,0-30
+P0006755,100,M,Middle,Urban,Less than High School,Retired,Medicare,Former,None,23.0,4.5,0.58,NA,Other,Yes,0.5,71+
+P0008630,23,M,Middle,Urban,High School,Service,Marketplace,Current,Moderate,27.3,4.0,0.2,NA,English,Yes,5.5,0-30
+P0001209,80,F,High,Urban,High School,Retired,Medicare,Never,Moderate,28.2,4.2,0.47,NA,English,Yes,0.1,71+
+P0007743,38,F,Low,Rural,High School,Service,Medicaid,Current,Moderate,24.5,3.4,0.22,Not Pregnant,English,Yes,37.6,31-50
+P0008215,93,M,Low,Urban,High School,Retired,Private,Never,None,27.1,4.4,0.52,NA,English,No,8.9,71+
+P0008945,2,M,Low,Rural,Less than High School,Student,Medicaid,Never,None,23.9,0.1,0.0,NA,Spanish,No,27.5,0-30
+P0008414,80,F,Middle,Urban,College+,Part-time,Private,Never,None,20.5,3.0,0.45,NA,Other,No,0.0,71+
+P0001776,77,F,High,Urban,High School,Retired,Medicare Advantage,Former,Moderate,22.8,3.3,0.45,NA,English,Yes,14.9,71+
+P0003474,80,M,Low,Rural,High School,Retired,Private,Never,Moderate,35.0,5.1,0.5,NA,English,No,14.4,71+
+P0000484,69,F,Low,Urban,Less than High School,Retired,Private,Former,Moderate,30.9,6.9,0.64,NA,English,No,6.6,51-70
+P0002190,20,M,Low,Rural,Less than High School,Skilled Labor,Medicaid,Former,None,27.8,1.6,0.0,NA,English,No,27.9,0-30
+P0000347,75,M,Middle,Rural,High School,Retired,Private,Former,Moderate,32.0,6.1,0.57,NA,English,No,31.6,71+
+P0005482,50,F,High,Urban,College+,Professional,Employer,Never,Moderate,33.9,4.6,0.22,NA,English,Yes,6.1,31-50
+P0008362,24,M,Low,Urban,High School,Service,Medicaid,Current,None,25.5,3.6,0.17,NA,Spanish,No,1.1,0-30
+P0001473,23,F,Low,Rural,High School,Skilled Labor,Medicaid,Never,Moderate,34.6,3.0,0.18,Pregnant,English,Yes,58.4,0-30
+P0005101,30,F,Low,Rural,Less than High School,Service,Medicaid,Never,Moderate,33.7,2.5,0.09,Not Pregnant,Other,No,5.0,0-30
+P0006766,57,M,Middle,Rural,High School,Skilled Labor,Marketplace,Never,None,26.2,4.0,0.29,NA,English,Yes,18.4,51-70
+P0008707,38,M,Low,Urban,Less than High School,Unskilled,Marketplace,Current,None,26.9,3.5,0.23,NA,English,Yes,1.5,31-50
+P0004930,3,M,High,Urban,Less than High School,Student,Private,Never,None,17.7,0.7,0.04,NA,English,Yes,5.4,0-30
+P0006330,87,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,38.9,5.7,0.7,NA,English,Yes,4.7,71+
+P0002610,31,M,Low,Urban,High School,Clerical,Medicaid,Never,Moderate,24.3,1.6,0.14,NA,English,Yes,6.3,31-50
+P0000004,10,M,Low,Rural,High School,Student,Medicaid,Never,None,28.3,1.3,0.0,NA,English,Yes,19.3,0-30
+P0002214,52,F,Low,Urban,Less than High School,Unskilled,Uninsured,Never,Moderate,30.3,4.3,0.31,NA,Spanish,No,1.9,51-70
+P0004828,30,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Current,None,26.5,3.3,0.18,Not Pregnant,English,Yes,1.7,0-30
+P0000857,49,M,High,Urban,College+,Management,Private,Never,Heavy,27.4,5.1,0.25,NA,English,Yes,6.6,31-50
+P0006978,13,M,Low,Urban,Less than High School,Student,Medicaid,Never,None,22.9,0.0,0.05,NA,English,No,2.6,0-30
+P0005886,34,M,High,Urban,High School,Clerical,Private,Never,Moderate,20.0,2.2,0.19,NA,English,Yes,4.5,31-50
+P0000625,0,F,Low,Urban,High School,Student,Medicaid,Never,None,25.5,1.4,0.1,NA,English,No,0.8,
+P0000291,97,M,High,Urban,College+,Part-time,Medicare,Never,Moderate,22.2,3.1,0.6,NA,English,Yes,4.3,71+
+P0002019,8,F,Low,Rural,High School,Student,Medicaid,Never,None,27.3,1.0,0.0,NA,Spanish,No,77.5,0-30
+P0000669,34,M,High,Urban,College+,Professional,Employer,Never,Heavy,27.0,3.6,0.25,NA,English,Yes,0.9,31-50
+P0008922,100,F,High,Urban,College+,Retired,Medicare Advantage,Never,Moderate,27.5,3.9,0.7,NA,English,Yes,0.2,71+
+P0008265,52,F,Middle,Urban,High School,Service,Employer,Current,None,28.1,4.5,0.3,NA,English,Yes,5.1,51-70
+P0009697,64,F,Middle,Urban,College+,Management,Employer,Current,Moderate,32.4,8.0,0.57,NA,English,No,12.9,51-70
+P0001632,52,F,Low,Rural,Less than High School,Unemployed,Uninsured,Former,Heavy,32.0,6.8,0.38,NA,English,Yes,4.6,51-70
+P0005171,61,M,High,Rural,High School,Service,Employer,Never,Moderate,34.9,4.7,0.38,NA,English,No,19.1,51-70
+P0007206,74,M,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,24.0,3.8,0.47,NA,English,No,3.8,71+
+P0002523,61,F,High,Rural,Less than High School,Unskilled,Employer,Never,Moderate,26.7,4.5,0.44,NA,English,Yes,9.0,51-70
+P0002216,62,F,High,Rural,College+,Professional,Private,Former,Moderate,30.5,7.0,0.56,NA,English,Yes,17.8,51-70
+P0006969,31,M,Low,Urban,High School,Service,Medicaid,Never,None,21.5,0.8,0.09,NA,English,Yes,0.4,31-50
+P0006497,67,M,Middle,Urban,Less than High School,Part-time,Medicare Advantage,Never,Heavy,29.7,5.5,0.53,NA,English,Yes,8.8,51-70
+P0006214,13,M,Low,Urban,High School,Student,Marketplace,Never,None,28.3,0.7,0.04,NA,English,Yes,7.4,0-30
+P0007033,7,M,Middle,Urban,Less than High School,Student,Employer,Never,None,24.3,0.5,0.01,NA,English,Yes,5.2,0-30
+P0007421,32,M,High,Urban,College+,Management,Private,Never,Moderate,21.9,2.0,0.04,NA,English,Yes,1.5,31-50
+P0001108,50,F,Middle,Urban,High School,Unemployed,Marketplace,Never,None,27.1,2.3,0.01,NA,English,Yes,3.5,31-50
+P0000451,75,F,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,28.7,5.5,0.57,NA,English,No,1.6,71+
+P0006290,73,M,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,27.0,5.7,0.53,NA,English,Yes,5.0,71+
+P0009967,61,F,Middle,Urban,High School,Clerical,Marketplace,Never,Moderate,30.8,5.3,0.45,NA,Spanish,Yes,1.3,51-70
+P0000136,34,M,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,20.3,1.7,0.18,NA,Spanish,Yes,0.5,31-50
+P0001786,28,F,Low,Urban,College+,Professional,Uninsured,Never,Moderate,26.6,1.2,0.13,Not Pregnant,Other,Yes,13.3,0-30
+P0003405,1,M,Middle,Urban,High School,Student,Employer,Never,None,17.1,1.5,0.08,NA,English,Yes,0.6,0-30
+P0002907,76,F,Low,Urban,Less than High School,Retired,Private,Current,None,26.8,5.6,0.54,NA,Spanish,Yes,23.4,71+
+P0008305,60,M,Low,Rural,High School,Service,Uninsured,Former,Moderate,26.7,4.1,0.31,NA,English,Yes,27.8,51-70
+P0007493,40,M,Middle,Rural,High School,Clerical,Private,Never,Moderate,35.0,2.8,0.12,NA,English,No,102.0,31-50
+P0006101,33,M,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,None,28.6,2.2,0.04,NA,English,No,2.8,31-50
+P0004505,44,F,High,Urban,High School,Service,Employer,Former,Moderate,17.0,4.1,0.23,Not Pregnant,English,Yes,15.3,31-50
+P0005054,34,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Moderate,31.1,3.3,0.23,Not Pregnant,English,No,9.6,31-50
+P0005206,48,F,Low,Urban,College+,Professional,Medicaid,Current,None,27.9,5.5,0.24,NA,English,No,0.4,31-50
+P0004081,27,M,Middle,Urban,High School,Clerical,Employer,Never,Moderate,20.6,0.7,0.0,NA,English,No,0.5,0-30
+P0006919,76,F,Low,Urban,Less than High School,Part-time,Medicare Advantage,Never,Moderate,29.1,5.2,0.59,NA,English,No,4.9,71+
+P0006803,2,M,Middle,Rural,High School,Student,Marketplace,Never,None,15.0,1.1,0.0,NA,English,Yes,2.9,0-30
+P0005207,5,F,Middle,Urban,College+,Student,Employer,Never,None,26.1,0.8,0.04,NA,English,Yes,2.1,0-30
+P0000533,30,F,Low,Urban,Less than High School,Unskilled,Medicaid,Never,Moderate,23.8,0.0,0.02,Not Pregnant,English,Yes,9.7,0-30
+P0004831,60,M,High,Urban,College+,Management,Employer,Never,Heavy,21.2,3.5,0.21,NA,English,Yes,5.6,51-70
+P0004039,73,M,Middle,Urban,College+,Retired,Private,Former,Moderate,27.7,5.1,0.47,NA,English,Yes,13.8,71+
+P0004085,31,M,Low,Rural,College+,Technical,Marketplace,Never,None,38.6,3.1,0.13,NA,English,No,46.7,31-50
+P0003205,60,M,Low,Urban,High School,Skilled Labor,Medicaid,Former,None,30.2,4.4,0.33,NA,English,Yes,1.1,51-70
+P0007111,50,F,Low,Rural,High School,Clerical,Medicaid,Current,Moderate,33.7,7.1,0.29,NA,English,No,0.0,31-50
+P0000331,20,M,Low,Urban,High School,Clerical,Medicaid,Former,None,26.7,2.4,0.11,NA,English,No,0.1,0-30
+P0004958,52,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,Moderate,27.7,4.0,0.27,NA,English,Yes,9.0,51-70
+P0003034,33,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Current,Moderate,31.2,4.6,0.21,Not Pregnant,English,Yes,8.8,31-50
+P0007685,48,M,Middle,Rural,Less than High School,Service,Employer,Never,Moderate,29.5,4.0,0.29,NA,English,Yes,5.6,31-50
+P0001598,77,F,Middle,Urban,High School,Retired,Medicare,Former,None,25.5,4.9,0.49,NA,Spanish,Yes,0.1,71+
+P0009920,6,F,Middle,Rural,College+,Student,Marketplace,Never,None,18.8,0.1,0.0,NA,English,No,27.1,0-30
+P0003598,18,F,Middle,Urban,High School,Service,Employer,Never,None,22.5,0.7,0.01,Not Pregnant,English,Yes,2.4,0-30
+P0009039,24,M,Middle,Urban,High School,Service,Employer,Never,Moderate,34.0,1.3,0.03,NA,English,Yes,10.1,0-30
+P0008002,96,F,Low,Urban,Less than High School,Retired,Medicare,Never,Moderate,30.0,3.7,0.64,NA,English,Yes,0.4,71+
+P0000591,30,M,High,Urban,College+,Professional,Employer,Never,Moderate,18.9,0.5,0.08,NA,English,Yes,1.6,0-30
+P0000648,33,F,Low,Urban,College+,Professional,Medicaid,Former,Heavy,34.4,5.9,0.23,Not Pregnant,English,Yes,8.6,31-50
+P0009103,33,M,High,Urban,College+,Management,Employer,Never,Moderate,16.7,3.0,0.15,NA,English,Yes,0.7,31-50
+P0008016,98,F,Middle,Urban,High School,Retired,Medicare,Former,None,33.1,6.1,0.61,NA,Spanish,Yes,3.8,71+
+P0003772,66,F,High,Urban,High School,Retired,Private,Never,Moderate,33.6,5.6,0.46,NA,English,Yes,4.2,51-70
+P0009040,25,F,High,Urban,High School,Service,Employer,Never,Moderate,20.3,0.7,0.04,Not Pregnant,English,Yes,9.1,0-30
+P0005083,2,M,Low,Rural,High School,Student,Uninsured,Never,None,27.7,1.3,0.13,NA,English,Yes,24.3,0-30
+P0007883,69,F,Low,Rural,Less than High School,Retired,Private,Current,Heavy,25.7,8.3,0.59,NA,English,Yes,11.3,51-70
+P0009363,19,M,Middle,Rural,College+,Management,Marketplace,Never,None,17.6,1.0,0.04,NA,English,No,3.4,0-30
+P0004211,25,F,Low,Rural,High School,Service,Medicaid,Former,Moderate,28.7,2.0,0.04,Not Pregnant,Spanish,Yes,0.4,0-30
+P0008835,2,F,Low,Urban,Less than High School,Student,Uninsured,Never,None,28.7,1.1,0.08,NA,English,No,0.1,0-30
+P0008700,30,F,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,Heavy,27.7,2.4,0.18,Not Pregnant,Spanish,No,7.7,0-30
+P0001796,44,M,Low,Urban,High School,Skilled Labor,Medicaid,Never,Moderate,37.7,3.5,0.2,NA,English,Yes,0.5,31-50
+P0002587,32,M,Middle,Urban,College+,Technical,Employer,Former,None,32.8,4.5,0.28,NA,English,Yes,9.3,31-50
+P0008356,26,M,Middle,Urban,College+,Management,Employer,Current,Moderate,31.0,4.2,0.21,NA,English,Yes,0.2,0-30
+P0002317,13,M,Low,Urban,Less than High School,Student,Uninsured,Never,None,26.2,1.0,0.04,NA,English,Yes,7.6,0-30
+P0004186,55,F,Low,Urban,High School,Clerical,Medicaid,Current,None,28.2,4.7,0.38,NA,English,No,1.7,51-70
+P0008828,47,M,Middle,Urban,Less than High School,Unskilled,Employer,Never,Moderate,19.1,2.6,0.13,NA,English,Yes,6.4,31-50
+P0007073,86,M,Middle,Urban,Less than High School,Retired,Medicare Advantage,Never,None,29.2,3.5,0.6,NA,English,Yes,7.5,71+
+P0005235,28,M,Low,Rural,Less than High School,Service,Uninsured,Current,None,22.7,2.0,0.12,NA,Other,No,5.0,0-30
+P0008744,5,F,Middle,Urban,College+,Student,Employer,Never,None,19.8,0.2,0.0,NA,English,No,3.7,0-30
+P0008671,78,F,High,Urban,College+,Retired,Medicare Advantage,Former,Moderate,31.8,6.2,0.56,NA,English,Yes,5.0,71+
+P0004769,9,F,Low,Urban,High School,Student,Uninsured,Never,None,23.5,0.0,0.0,NA,Spanish,No,3.2,0-30
+P0009973,25,F,Low,Rural,High School,Clerical,Medicaid,Never,Heavy,25.3,2.7,0.12,Not Pregnant,English,Yes,27.0,0-30
+P0007145,73,M,Low,Urban,Less than High School,Retired,Medicare Advantage,Never,Moderate,21.5,2.6,0.48,NA,English,No,6.7,71+
+P0002914,3,F,Middle,Urban,High School,Student,Private,Never,None,24.5,0.0,0.0,NA,English,Yes,3.7,0-30
+P0009872,68,M,Low,Urban,Less than High School,Part-time,Medicare,Never,Moderate,19.8,3.8,0.54,NA,English,No,4.7,51-70
+P0009894,6,M,Low,Rural,High School,Student,Uninsured,Never,None,24.8,0.6,0.06,NA,English,No,18.9,0-30
+P0002076,28,F,Middle,Rural,College+,Technical,Employer,Never,Moderate,34.3,1.8,0.0,Not Pregnant,English,Yes,37.8,0-30
+P0004303,51,F,High,Rural,High School,Clerical,Private,Never,Moderate,25.7,4.2,0.33,NA,English,Yes,16.4,51-70
+P0005823,57,F,Low,Rural,High School,Service,Medicaid,Current,Moderate,24.5,4.1,0.27,NA,English,No,4.9,51-70
+P0002150,63,M,Low,Rural,High School,Clerical,Medicaid,Never,Heavy,24.6,5.3,0.46,NA,English,Yes,8.0,51-70
+P0000145,39,M,High,Rural,High School,Service,Employer,Never,Moderate,23.3,2.0,0.12,NA,English,Yes,2.9,31-50
+P0004964,81,M,Low,Rural,Less than High School,Retired,Medicare,Never,Moderate,27.9,4.7,0.6,NA,English,Yes,23.6,71+
+P0008160,61,F,High,Urban,College+,Technical,Employer,Never,Moderate,18.4,5.7,0.4,NA,Spanish,No,1.9,51-70
+P0009031,93,M,Middle,Urban,High School,Part-time,Medicare Advantage,Never,Moderate,26.2,4.5,0.72,NA,English,Yes,14.6,71+
+P0004776,0,F,Middle,Urban,College+,Student,Employer,Never,None,22.5,0.1,0.03,NA,English,Yes,1.5,
+P0008934,61,M,High,Urban,High School,Skilled Labor,Employer,Former,Heavy,25.1,6.9,0.49,NA,Spanish,Yes,5.1,51-70
+P0007750,21,M,High,Rural,College+,Professional,Employer,Former,Moderate,24.4,1.8,0.11,NA,Spanish,Yes,13.4,0-30
+P0009829,46,M,Middle,Rural,High School,Clerical,Marketplace,Former,Heavy,30.1,6.8,0.32,NA,English,No,47.1,31-50
+P0009215,21,M,High,Rural,College+,Professional,Private,Never,Moderate,23.6,1.1,0.15,NA,English,Yes,9.4,0-30
+P0006061,76,M,Low,Rural,High School,Retired,Medicare,Never,None,32.3,4.8,0.53,NA,English,Yes,14.3,71+
+P0009476,17,F,Middle,Urban,High School,Student,Private,Never,None,22.1,0.3,0.07,Pregnant,Other,Yes,4.4,0-30
+P0006410,5,F,Low,Urban,High School,Student,Uninsured,Never,None,24.6,0.0,0.0,NA,English,No,2.5,0-30
+P0003318,13,F,Low,Rural,Less than High School,Student,Medicaid,Never,None,18.4,0.8,0.0,NA,English,Yes,22.3,0-30
+P0007465,82,F,Low,Urban,High School,Retired,Medicare,Never,None,25.4,4.3,0.54,NA,English,No,10.8,71+
+P0003062,64,F,High,Urban,College+,Professional,Employer,Never,Moderate,21.2,3.2,0.35,NA,English,Yes,5.9,51-70
+P0001356,93,M,High,Urban,High School,Retired,Medicare,Never,Moderate,28.8,4.5,0.68,NA,English,No,2.8,71+
+P0004515,34,F,High,Urban,High School,Clerical,Private,Former,Moderate,18.0,2.9,0.16,Not Pregnant,English,Yes,14.7,31-50
+P0005506,31,F,High,Urban,High School,Service,Employer,Never,Moderate,29.7,1.8,0.02,Not Pregnant,Other,Yes,7.3,31-50
+P0005251,52,F,Middle,Urban,High School,Service,Employer,Current,Heavy,30.2,8.0,0.56,NA,English,No,10.7,51-70
+P0004512,8,F,Low,Urban,High School,Student,Marketplace,Never,None,29.6,2.0,0.09,NA,Spanish,Yes,0.5,0-30
+P0001731,73,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,23.3,3.7,0.56,NA,English,No,0.7,71+
+P0001759,71,F,Low,Rural,Less than High School,Retired,Private,Former,None,33.7,6.3,0.54,NA,Other,No,57.4,71+
+P0006651,14,F,Middle,Urban,College+,Student,Employer,Never,None,21.4,0.3,0.01,NA,English,No,8.5,0-30
+P0006647,4,F,Low,Urban,College+,Student,Marketplace,Never,None,24.6,0.3,0.0,NA,English,No,2.0,0-30
+P0009861,57,F,High,Urban,Less than High School,Service,Private,Former,None,27.0,3.4,0.29,NA,English,Yes,3.9,51-70
+P0004140,57,M,High,Urban,College+,Technical,Employer,Never,Moderate,22.9,2.4,0.17,NA,English,Yes,1.3,51-70
+P0009394,19,F,Low,Urban,High School,Clerical,Uninsured,Current,None,27.7,3.1,0.26,Not Pregnant,English,Yes,0.5,0-30
+P0005124,65,F,Middle,Rural,High School,Service,Medicare,Never,Moderate,24.4,3.6,0.44,NA,Spanish,No,13.6,51-70
+P0000001,33,M,Middle,Urban,Less than High School,Service,Employer,Never,None,26.0,1.6,0.07,NA,English,No,7.1,31-50
+P0001865,28,M,Low,Urban,Less than High School,Unskilled,Medicaid,Never,Moderate,32.5,2.4,0.13,NA,English,No,0.2,0-30
+P0000544,40,M,Middle,Rural,High School,Unemployed,Employer,Former,Heavy,27.9,5.1,0.3,NA,English,Yes,2.2,31-50
+P0000350,4,M,Middle,Urban,College+,Student,Employer,Never,None,20.9,0.0,0.03,NA,English,Yes,6.3,0-30
+P0006907,13,M,Middle,Urban,College+,Student,Marketplace,Never,None,19.1,0.0,0.04,NA,English,Yes,4.9,0-30
+P0009766,12,M,Low,Rural,High School,Student,Marketplace,Never,None,18.8,0.0,0.0,NA,English,No,4.5,0-30
+P0002524,38,M,Middle,Urban,Less than High School,Service,Employer,Former,None,24.4,1.4,0.07,NA,English,Yes,3.7,31-50
+P0003465,17,M,Low,Urban,Less than High School,Student,Uninsured,Never,None,29.4,1.1,0.03,NA,English,Yes,7.8,0-30
+P0000458,42,F,High,Urban,College+,Professional,Employer,Never,None,26.8,2.4,0.09,Not Pregnant,English,Yes,8.0,31-50
+P0003024,38,F,Middle,Rural,College+,Professional,Employer,Never,Moderate,26.9,3.6,0.11,Not Pregnant,English,Yes,2.0,31-50
+P0007262,51,F,Middle,Urban,Less than High School,Skilled Labor,Marketplace,Current,Heavy,27.4,6.9,0.42,NA,English,Yes,6.3,51-70
+P0009516,5,M,High,Urban,High School,Student,Private,Never,None,31.6,2.1,0.12,NA,Spanish,Yes,4.3,0-30
+P0007873,39,M,Low,Rural,High School,Clerical,Marketplace,Current,None,29.9,5.3,0.28,NA,English,No,69.8,31-50
+P0006626,56,F,Middle,Urban,High School,Unemployed,Employer,Never,Moderate,24.4,2.5,0.28,NA,English,No,1.1,51-70
+P0002535,39,M,High,Urban,College+,Management,Employer,Never,Moderate,29.0,2.2,0.06,NA,Spanish,Yes,13.9,31-50
+P0000132,75,M,Middle,Urban,Less than High School,Retired,Medicare Advantage,Never,Heavy,21.8,4.9,0.67,NA,English,Yes,4.7,71+
+P0003705,47,F,Low,Urban,High School,Unemployed,Medicaid,Never,Heavy,24.5,4.1,0.16,NA,English,No,0.2,31-50
+P0001373,37,F,High,Urban,College+,Professional,Employer,Former,Moderate,23.2,2.5,0.07,Not Pregnant,English,Yes,1.3,31-50
+P0006201,21,F,Low,Urban,High School,Service,Uninsured,Former,Moderate,24.1,1.8,0.08,Not Pregnant,Spanish,Yes,7.8,0-30
+P0004857,67,M,Low,Urban,High School,Retired,Medicare Advantage,Former,Moderate,25.9,5.6,0.37,NA,English,Yes,2.3,51-70
+P0004713,11,F,Middle,Urban,College+,Student,Employer,Never,None,22.8,0.0,0.0,NA,English,Yes,4.8,0-30
+P0005545,50,F,Middle,Urban,Less than High School,Unskilled,Employer,Never,None,19.9,0.8,0.01,NA,Spanish,Yes,0.5,31-50
+P0001414,17,F,Middle,Urban,College+,Student,Employer,Never,None,25.8,0.7,0.0,Not Pregnant,English,Yes,9.2,0-30
+P0004114,30,F,High,Urban,High School,Service,Employer,Never,Moderate,16.3,1.3,0.07,Not Pregnant,English,Yes,3.2,0-30
+P0000656,42,M,Middle,Rural,High School,Skilled Labor,Employer,Never,Moderate,26.9,2.6,0.17,NA,English,Yes,14.7,31-50
+P0008138,51,F,Middle,Urban,Less than High School,Skilled Labor,Employer,Current,Moderate,36.5,6.7,0.46,NA,English,Yes,1.2,51-70
+P0004099,71,M,Low,Rural,Less than High School,Retired,Medicare,Never,Moderate,32.5,5.0,0.59,NA,English,No,21.9,71+
+P0000593,95,M,Middle,Urban,College+,Retired,Private,Former,Moderate,29.2,5.2,0.75,NA,English,Yes,3.2,71+
+P0008709,83,M,Middle,Rural,Less than High School,Retired,Medicare,Former,Moderate,26.0,5.8,0.77,NA,Spanish,No,5.7,71+
+P0003124,75,F,Middle,Urban,Less than High School,Part-time,Private,Never,Moderate,25.2,4.0,0.46,NA,Other,Yes,8.4,71+
+P0003048,50,M,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,35.6,4.2,0.17,NA,Spanish,Yes,12.0,31-50
+P0003888,20,F,High,Urban,College+,Technical,Employer,Never,None,24.5,0.2,0.09,Not Pregnant,English,Yes,6.7,0-30
+P0005736,58,M,Middle,Urban,High School,Skilled Labor,Employer,Former,Moderate,26.5,3.7,0.22,NA,Spanish,Yes,3.6,51-70
+P0002185,33,F,Middle,Urban,College+,Management,Employer,Never,Moderate,16.8,2.3,0.15,Not Pregnant,English,Yes,1.4,31-50
+P0002146,18,F,High,Urban,College+,Management,Employer,Never,None,27.2,1.0,0.0,Not Pregnant,Spanish,Yes,0.7,0-30
+P0007048,51,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,Heavy,25.6,3.9,0.28,NA,English,No,4.5,51-70
+P0003106,40,F,High,Urban,High School,Service,Employer,Never,None,19.9,1.4,0.01,Not Pregnant,Spanish,Yes,5.7,31-50
+P0009234,55,M,Low,Urban,Less than High School,Unemployed,Medicaid,Never,Moderate,29.4,3.9,0.37,NA,English,No,0.3,51-70
+P0009097,65,F,Low,Urban,Less than High School,Unskilled,Medicare,Former,Heavy,24.8,5.8,0.5,NA,English,No,17.5,51-70
+P0002770,35,F,Middle,Urban,College+,Professional,Marketplace,Never,Moderate,20.7,0.7,0.09,Not Pregnant,English,No,0.9,31-50
+P0005222,48,F,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,Heavy,31.8,6.1,0.21,NA,Other,No,2.0,31-50
+P0005834,79,F,High,Urban,High School,Retired,Medicare Advantage,Former,Moderate,23.4,4.9,0.59,NA,English,Yes,1.7,71+
+P0001733,12,F,Low,Urban,High School,Student,Medicaid,Never,None,30.4,2.5,0.18,NA,Spanish,Yes,1.9,0-30
+P0000266,50,F,Middle,Urban,High School,Clerical,Private,Never,Moderate,29.4,4.0,0.21,NA,English,Yes,1.1,31-50
+P0005145,48,M,High,Urban,High School,Clerical,Employer,Never,Moderate,25.5,4.3,0.33,NA,Spanish,No,4.0,31-50
+P0008268,56,F,High,Urban,High School,Unemployed,Private,Never,Moderate,18.8,1.8,0.18,NA,English,Yes,0.0,51-70
+P0003938,98,M,Middle,Rural,College+,Part-time,Medicare,Former,Moderate,30.2,7.9,0.78,NA,Spanish,Yes,4.1,71+
+P0000762,62,F,Low,Rural,Less than High School,Service,Medicaid,Former,Moderate,25.4,5.3,0.5,NA,English,No,1.4,51-70
+P0007221,72,F,Middle,Rural,High School,Retired,Medicare Advantage,Never,Moderate,23.6,3.6,0.55,NA,English,No,103.6,71+
+P0008440,15,F,Middle,Rural,Less than High School,Student,Employer,Never,None,22.2,0.9,0.09,Not Pregnant,English,Yes,18.5,0-30
+P0003258,75,F,High,Urban,College+,Retired,Private,Never,None,27.3,4.1,0.54,NA,English,Yes,1.2,71+
+P0004339,7,M,Low,Urban,Less than High School,Student,Marketplace,Never,None,24.5,0.0,0.0,NA,Other,Yes,5.3,0-30
+P0004363,94,M,Low,Urban,Less than High School,Part-time,Private,Former,None,23.8,3.5,0.62,NA,Spanish,No,0.6,71+
+P0000317,66,M,Low,Urban,High School,Retired,Private,Former,Heavy,21.2,5.7,0.45,NA,English,No,11.3,51-70
+P0008070,65,M,High,Urban,College+,Management,Medicare Advantage,Never,Moderate,16.1,3.0,0.35,NA,English,Yes,0.5,51-70
+P0001852,0,F,High,Urban,College+,Student,Employer,Never,None,20.9,0.0,0.01,NA,English,Yes,3.5,
+P0002485,14,M,Middle,Rural,Less than High School,Student,Private,Never,None,25.0,0.0,0.03,NA,English,No,1.1,0-30
+P0009874,45,M,Middle,Urban,Less than High School,Skilled Labor,Employer,Former,Moderate,21.1,2.1,0.11,NA,Spanish,No,4.0,31-50
+P0009575,81,M,Middle,Rural,High School,Retired,Private,Never,None,19.3,2.1,0.56,NA,Spanish,No,15.6,71+
+P0001079,49,F,Low,Urban,High School,Service,Uninsured,Never,Moderate,18.6,2.3,0.09,NA,English,Yes,3.8,31-50
+P0008359,52,M,Low,Urban,High School,Unemployed,Uninsured,Never,Heavy,29.8,5.9,0.33,NA,English,No,7.0,51-70
+P0007334,84,M,Low,Rural,Less than High School,Retired,Private,Former,None,29.6,5.0,0.71,NA,English,No,19.5,71+
+P0001072,22,F,High,Urban,College+,Technical,Private,Never,Moderate,15.0,1.9,0.13,Not Pregnant,English,Yes,2.6,0-30
+P0000104,90,F,Low,Rural,College+,Retired,Medicare,Former,None,29.8,5.3,0.69,NA,Spanish,No,17.2,71+
+P0005749,64,F,Low,Urban,High School,Skilled Labor,Uninsured,Former,Moderate,34.4,6.2,0.48,NA,English,No,7.5,51-70
+P0001419,24,F,Low,Rural,Less than High School,Skilled Labor,Medicaid,Current,Moderate,24.1,2.7,0.12,Not Pregnant,Spanish,Yes,5.8,0-30
+P0001659,77,F,Middle,Rural,Less than High School,Part-time,Medicare,Never,Moderate,21.3,3.4,0.47,NA,English,No,2.6,71+
+P0005285,26,M,Low,Rural,High School,Service,Uninsured,Never,Moderate,27.2,1.4,0.02,NA,Spanish,No,15.3,0-30
+P0001150,56,M,Low,Urban,High School,Clerical,Medicaid,Never,Moderate,24.7,2.9,0.2,NA,English,Yes,3.8,51-70
+P0007151,12,F,Low,Urban,High School,Student,Uninsured,Never,None,28.5,1.4,0.04,NA,English,No,1.6,0-30
+P0001569,35,F,Low,Urban,High School,Clerical,Uninsured,Never,Moderate,31.9,2.9,0.09,Not Pregnant,Other,Yes,1.6,31-50
+P0001088,69,M,High,Urban,High School,Part-time,Medicare,Never,Moderate,29.8,4.1,0.45,NA,English,Yes,0.6,51-70
+P0006086,82,F,Middle,Urban,Less than High School,Retired,Medicare,Never,None,29.8,3.0,0.51,NA,Spanish,No,1.2,71+
+P0008675,3,M,Middle,Urban,Less than High School,Student,Employer,Never,None,30.5,1.6,0.09,NA,English,Yes,6.0,0-30
+P0008342,35,F,Middle,Urban,High School,Service,Private,Former,Moderate,28.9,4.2,0.2,Not Pregnant,English,Yes,5.7,31-50
+P0007812,95,M,Middle,Urban,College+,Retired,Medicare,Never,None,20.8,3.1,0.59,NA,Spanish,No,7.6,71+
+P0006085,48,F,High,Urban,High School,Clerical,Employer,Former,Heavy,27.5,6.9,0.31,NA,Other,Yes,4.7,31-50
+P0008774,24,M,Low,Rural,Less than High School,Service,Medicaid,Current,None,25.1,3.6,0.17,NA,English,Yes,19.4,0-30
+P0008758,13,M,Middle,Rural,High School,Student,Marketplace,Never,None,17.9,1.5,0.06,NA,Spanish,No,3.5,0-30
+P0001693,7,M,Middle,Rural,College+,Student,Employer,Never,None,28.4,0.8,0.0,NA,English,Yes,7.3,0-30
+P0004735,24,M,Middle,Rural,High School,Clerical,Marketplace,Current,Heavy,26.8,4.7,0.26,NA,English,Yes,1.7,0-30
+P0003388,92,F,High,Urban,College+,Part-time,Medicare Advantage,Former,Moderate,22.3,4.4,0.56,NA,Spanish,Yes,10.3,71+
+P0003647,3,F,Middle,Rural,High School,Student,Marketplace,Never,None,15.1,1.4,0.0,NA,Spanish,No,13.9,0-30
+P0001684,22,F,High,Urban,College+,Management,Employer,Never,Moderate,24.3,0.4,0.02,Not Pregnant,English,Yes,7.3,0-30
+P0000009,0,F,High,Urban,High School,Student,Employer,Never,None,23.6,0.0,0.0,NA,English,Yes,1.3,
+P0006063,74,F,High,Urban,High School,Retired,Medicare Advantage,Never,Moderate,21.5,3.4,0.54,NA,English,Yes,1.5,71+
+P0006517,14,F,Low,Urban,College+,Student,Uninsured,Never,None,26.3,0.8,0.0,NA,English,Yes,2.8,0-30
+P0004124,89,M,Low,Urban,Less than High School,Retired,Private,Never,None,29.6,4.5,0.54,NA,English,No,0.7,71+
+P0008730,67,F,Middle,Urban,High School,Retired,Medicare Advantage,Former,Heavy,25.2,6.7,0.46,NA,English,No,0.8,51-70
+P0006046,58,F,High,Rural,High School,Skilled Labor,Employer,Never,Moderate,24.1,2.4,0.21,NA,English,Yes,7.5,51-70
+P0000568,85,F,High,Rural,College+,Part-time,Medicare Advantage,Never,Moderate,27.7,5.0,0.7,NA,Other,Yes,25.7,71+
+P0009162,92,M,Middle,Urban,High School,Retired,Private,Never,Moderate,32.0,5.9,0.76,NA,English,No,1.7,71+
+P0001804,25,F,Middle,Urban,High School,Service,Marketplace,Never,None,26.9,0.8,0.09,Not Pregnant,English,No,5.1,0-30
+P0008502,37,F,High,Urban,College+,Professional,Private,Former,Moderate,22.9,3.0,0.11,Not Pregnant,English,Yes,0.4,31-50
+P0004901,78,M,Middle,Urban,High School,Retired,Private,Never,Moderate,24.3,3.6,0.42,NA,Spanish,Yes,8.6,71+
+P0001600,53,M,Middle,Urban,High School,Skilled Labor,Employer,Never,Moderate,29.1,4.2,0.3,NA,English,Yes,0.2,51-70
+P0007932,28,F,Low,Urban,College+,Technical,Medicaid,Current,Moderate,26.2,3.7,0.17,Not Pregnant,Spanish,Yes,4.5,0-30
+P0009548,64,M,High,Urban,College+,Management,Employer,Never,Moderate,32.0,5.7,0.55,NA,Spanish,Yes,2.8,51-70
+P0002824,75,F,Low,Urban,Less than High School,Retired,Medicare,Never,Moderate,27.5,3.3,0.4,NA,Spanish,Yes,17.0,71+
+P0005468,56,M,Middle,Rural,High School,Clerical,Marketplace,Current,None,32.3,5.7,0.31,NA,English,Yes,5.4,51-70
+P0003530,39,M,Low,Rural,Less than High School,Skilled Labor,Medicaid,Never,Moderate,27.1,2.3,0.09,NA,Spanish,No,2.2,31-50
+P0008684,51,M,Middle,Urban,High School,Clerical,Employer,Former,Moderate,31.3,5.8,0.4,NA,English,No,3.6,51-70
+P0001156,67,F,High,Urban,High School,Retired,Medicare Advantage,Never,Moderate,30.5,5.3,0.5,NA,Spanish,Yes,2.8,51-70
+P0006548,90,F,Low,Rural,Less than High School,Part-time,Medicare,Former,Moderate,24.9,3.6,0.51,NA,English,Yes,13.9,71+
+P0009089,53,M,Low,Urban,Less than High School,Skilled Labor,Medicaid,Former,Heavy,34.2,6.5,0.43,NA,Spanish,Yes,2.0,51-70
+P0007621,68,M,High,Urban,High School,Retired,Private,Never,Heavy,34.7,6.3,0.57,NA,English,Yes,4.6,51-70
+P0008297,61,F,High,Urban,College+,Professional,Private,Never,Moderate,29.9,4.0,0.41,NA,Spanish,Yes,6.4,51-70
+P0004541,68,F,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,30.9,5.5,0.48,NA,English,Yes,4.9,51-70
+P0009135,5,M,Middle,Urban,College+,Student,Employer,Never,None,20.0,0.0,0.0,NA,English,No,0.8,0-30
+P0006483,14,F,Middle,Urban,College+,Student,Employer,Never,None,22.1,0.0,0.0,NA,Spanish,Yes,8.2,0-30
+P0005827,47,M,Middle,Urban,High School,Skilled Labor,Employer,Current,Heavy,27.0,7.4,0.27,NA,English,Yes,4.2,31-50
+P0001191,49,F,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Heavy,25.6,5.3,0.29,NA,English,No,0.7,31-50
+P0007445,37,F,High,Urban,College+,Technical,Private,Never,Moderate,20.1,1.6,0.11,Not Pregnant,English,Yes,0.6,31-50
+P0008521,31,F,Middle,Urban,College+,Technical,Employer,Never,Heavy,24.8,2.6,0.13,Not Pregnant,English,Yes,3.7,31-50
+P0000961,80,M,High,Urban,College+,Part-time,Medicare,Never,Moderate,17.4,4.6,0.57,NA,English,Yes,8.9,71+
+P0007455,99,M,Middle,Urban,High School,Retired,Medicare,Never,Moderate,29.5,3.8,0.61,NA,English,Yes,4.6,71+
+P0000037,53,F,Middle,Rural,Less than High School,Service,Marketplace,Never,Moderate,30.6,4.6,0.37,NA,Other,Yes,40.7,51-70
+P0007517,92,F,Middle,Rural,College+,Retired,Medicare,Never,None,26.7,3.9,0.62,NA,English,Yes,4.7,71+
+P0007645,55,F,Middle,Urban,College+,Professional,Marketplace,Never,Moderate,28.6,2.1,0.15,NA,English,Yes,0.7,51-70
+P0004439,65,F,Middle,Urban,High School,Service,Medicare,Never,None,20.8,2.3,0.18,NA,English,No,4.8,51-70
+P0006162,48,M,High,Urban,College+,Professional,Employer,Never,Moderate,15.4,3.0,0.22,NA,English,Yes,1.5,31-50
+P0007745,65,F,Low,Urban,High School,Service,Medicare Advantage,Never,None,30.2,5.4,0.4,NA,English,No,0.1,51-70
+P0009588,14,M,Middle,Urban,College+,Student,Employer,Never,None,21.8,0.1,0.02,NA,English,No,12.8,0-30
+P0008120,45,M,Middle,Urban,Less than High School,Unemployed,Employer,Current,Heavy,16.7,5.7,0.26,NA,English,Yes,7.6,31-50
+P0006968,8,M,High,Urban,Less than High School,Student,Private,Never,None,17.0,0.8,0.0,NA,English,Yes,1.4,0-30
+P0005719,30,F,Middle,Urban,High School,Clerical,Marketplace,Former,None,25.1,2.3,0.1,Not Pregnant,English,Yes,1.0,0-30
+P0000578,47,M,Middle,Rural,High School,Clerical,Employer,Never,Moderate,29.5,3.0,0.23,NA,English,Yes,6.3,31-50
+P0009834,19,M,High,Urban,High School,Clerical,Private,Never,None,25.1,0.7,0.05,NA,English,Yes,11.4,0-30
+P0004103,18,M,High,Urban,College+,Professional,Employer,Never,None,18.7,0.0,0.0,NA,English,Yes,5.8,0-30
+P0007647,94,F,High,Rural,High School,Retired,Medicare Advantage,Never,Moderate,18.8,3.7,0.52,NA,English,Yes,25.4,71+
+P0004152,72,M,Low,Urban,Less than High School,Retired,Medicare,Former,None,32.5,6.2,0.62,NA,English,No,2.3,71+
+P0003131,3,M,Middle,Urban,College+,Student,Employer,Never,None,22.9,0.3,0.06,NA,English,Yes,0.2,0-30
+P0004891,46,M,High,Urban,College+,Management,Employer,Never,Moderate,26.5,3.7,0.24,NA,English,Yes,3.8,31-50
+P0009976,74,F,Low,Urban,High School,Retired,Medicare Advantage,Never,Moderate,30.1,6.0,0.56,NA,English,Yes,4.4,71+
+P0007472,48,M,Middle,Urban,High School,Skilled Labor,Private,Former,None,30.8,5.5,0.31,NA,Spanish,Yes,7.6,31-50
+P0001834,9,F,Low,Urban,Less than High School,Student,Marketplace,Never,None,29.6,0.3,0.0,NA,English,Yes,1.4,0-30
+P0009149,33,M,High,Rural,College+,Management,Employer,Never,Moderate,31.6,2.5,0.11,NA,English,Yes,36.2,31-50
+P0004892,97,F,High,Urban,College+,Retired,Private,Current,Moderate,20.1,5.9,0.77,NA,English,No,0.9,71+
+P0002288,41,F,Middle,Urban,High School,Skilled Labor,Employer,Never,None,20.4,1.5,0.08,Not Pregnant,English,Yes,18.2,31-50
+P0001331,82,F,Low,Rural,High School,Retired,Medicare Advantage,Never,None,31.0,5.1,0.69,NA,Spanish,No,5.7,71+
+P0002772,65,M,Middle,Urban,College+,Management,Medicare Advantage,Never,Moderate,27.1,4.1,0.33,NA,English,Yes,1.1,51-70
+P0003687,5,M,High,Urban,Less than High School,Student,Employer,Never,None,22.8,0.0,0.03,NA,English,Yes,3.9,0-30
+P0008284,57,M,Middle,Urban,High School,Service,Employer,Never,Moderate,31.9,4.1,0.41,NA,English,No,5.0,51-70
+P0005929,64,M,Middle,Urban,College+,Technical,Private,Former,Moderate,28.1,6.5,0.53,NA,Other,Yes,0.7,51-70
+P0000638,8,F,Middle,Urban,High School,Student,Employer,Never,None,18.9,0.3,0.06,NA,English,Yes,8.2,0-30
+P0000048,4,F,High,Urban,College+,Student,Employer,Never,None,30.1,2.0,0.09,NA,English,No,6.7,0-30
+P0002603,72,F,Middle,Rural,College+,Retired,Private,Former,Moderate,31.3,6.4,0.67,NA,Spanish,No,25.0,71+
+P0001966,81,F,Middle,Urban,High School,Retired,Medicare,Never,None,27.2,3.6,0.6,NA,English,Yes,6.8,71+
+P0002169,0,M,Middle,Rural,High School,Student,Employer,Never,None,27.4,0.1,0.02,NA,English,No,8.4,
+P0005050,64,F,Middle,Rural,College+,Management,Marketplace,Former,None,33.1,6.6,0.53,NA,English,No,20.0,51-70
+P0003335,87,M,Middle,Urban,High School,Part-time,Medicare,Never,Moderate,28.5,4.6,0.6,NA,English,Yes,1.5,71+
+P0003020,11,F,Low,Urban,Less than High School,Student,Medicaid,Never,None,20.5,0.4,0.02,NA,Other,No,2.7,0-30
+P0008765,56,F,High,Urban,College+,Professional,Employer,Never,Heavy,34.9,5.8,0.39,NA,Other,Yes,8.6,51-70
+P0009177,76,F,High,Urban,Less than High School,Retired,Medicare Advantage,Former,Heavy,32.3,7.5,0.73,NA,English,No,1.9,71+
+P0001361,56,M,Low,Rural,Less than High School,Unemployed,Medicaid,Never,None,21.1,2.2,0.13,NA,English,No,21.0,51-70
+P0005799,33,M,Middle,Urban,Less than High School,Service,Marketplace,Current,None,24.3,3.5,0.17,NA,English,Yes,0.8,31-50
+P0009401,21,F,High,Urban,High School,Service,Employer,Never,Moderate,26.9,1.3,0.02,Not Pregnant,Spanish,Yes,0.5,0-30
+P0003252,61,M,Low,Rural,Less than High School,Skilled Labor,Medicaid,Never,Moderate,24.1,2.7,0.32,NA,English,No,0.6,51-70
+P0006301,13,M,Middle,Urban,High School,Student,Marketplace,Never,None,18.7,0.2,0.0,NA,English,Yes,8.1,0-30
+P0002252,3,M,Low,Rural,College+,Student,Medicaid,Never,None,24.4,1.0,0.03,NA,Spanish,No,37.6,0-30
+P0006028,83,F,High,Urban,College+,Retired,Medicare,Former,Moderate,33.7,7.1,0.77,NA,Spanish,Yes,0.7,71+
+P0001176,75,M,Middle,Urban,High School,Retired,Medicare,Never,Moderate,31.6,5.8,0.6,NA,English,Yes,6.9,71+
+P0008800,40,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Moderate,23.6,1.3,0.1,Not Pregnant,English,No,3.4,31-50
+P0003280,74,M,High,Urban,College+,Retired,Medicare Advantage,Never,Moderate,32.8,5.3,0.65,NA,English,Yes,1.1,71+
+P0002974,39,F,Middle,Urban,High School,Clerical,Employer,Never,None,18.1,1.5,0.08,Not Pregnant,English,Yes,13.3,31-50
+P0003397,11,F,High,Urban,College+,Student,Employer,Never,None,29.7,1.0,0.05,NA,Spanish,Yes,4.1,0-30
+P0006940,55,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Former,Moderate,23.9,4.0,0.27,NA,English,No,12.7,51-70
+P0000966,27,F,High,Urban,College+,Management,Private,Never,Moderate,26.8,0.7,0.09,Not Pregnant,English,No,0.2,0-30
+P0008575,33,M,Middle,Urban,High School,Clerical,Employer,Former,None,22.6,1.9,0.07,NA,English,No,2.5,31-50
+P0000743,15,M,Low,Rural,Less than High School,Student,Medicaid,Never,None,23.9,0.0,0.0,NA,English,No,8.1,0-30
+P0007515,15,F,Low,Urban,High School,Student,Medicaid,Never,None,22.6,0.1,0.0,Not Pregnant,English,Yes,2.2,0-30
+P0003315,57,F,Low,Rural,High School,Service,Medicaid,Never,Heavy,28.4,4.6,0.34,NA,English,No,91.7,51-70
+P0004899,53,M,Middle,Urban,High School,Unemployed,Private,Never,None,26.6,2.7,0.31,NA,Spanish,Yes,7.8,51-70
+P0009341,24,M,Low,Urban,High School,Skilled Labor,Uninsured,Never,None,26.0,1.0,0.0,NA,English,Yes,4.4,0-30
+P0004673,26,M,Middle,Urban,College+,Professional,Marketplace,Never,None,23.6,0.3,0.02,NA,English,Yes,6.4,0-30
+P0008619,40,F,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,26.0,2.9,0.12,Not Pregnant,English,Yes,1.1,31-50
+P0001218,2,M,Middle,Rural,Less than High School,Student,Employer,Never,None,27.5,0.9,0.07,NA,English,No,37.7,0-30
+P0004398,27,F,Middle,Rural,Less than High School,Skilled Labor,Employer,Former,Moderate,31.5,3.7,0.25,Not Pregnant,Spanish,No,14.4,0-30
+P0006081,69,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,Moderate,27.1,4.7,0.48,NA,English,Yes,4.1,51-70
+P0002615,39,M,Low,Rural,Less than High School,Unskilled,Marketplace,Never,Moderate,24.7,1.6,0.1,NA,Other,Yes,7.4,31-50
+P0002621,42,F,Middle,Rural,High School,Service,Employer,Former,Heavy,25.2,4.9,0.37,Not Pregnant,English,No,38.6,31-50
+P0008715,80,F,Low,Urban,High School,Retired,Medicare Advantage,Current,None,26.4,5.9,0.56,NA,English,Yes,5.7,71+
+P0007283,63,M,Middle,Urban,High School,Skilled Labor,Private,Former,Heavy,35.0,8.1,0.6,NA,English,Yes,1.5,51-70
+P0003380,83,F,High,Urban,Less than High School,Part-time,Medicare,Former,Moderate,27.4,5.0,0.64,NA,Spanish,Yes,4.1,71+
+P0007302,36,M,Middle,Rural,High School,Service,Employer,Never,Moderate,23.3,1.3,0.09,NA,English,No,11.1,31-50
+P0009858,46,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Heavy,26.9,5.3,0.25,NA,English,Yes,6.4,31-50
+P0005606,26,M,Middle,Urban,College+,Management,Private,Former,Moderate,24.8,1.2,0.13,NA,Other,No,3.5,0-30
+P0009814,12,F,High,Urban,College+,Student,Employer,Never,None,24.5,0.3,0.0,NA,English,Yes,3.1,0-30
+P0005787,66,M,Middle,Urban,Less than High School,Retired,Medicare,Never,None,27.0,4.1,0.43,NA,English,Yes,2.9,51-70
+P0008519,39,F,Low,Rural,High School,Skilled Labor,Uninsured,Former,Moderate,35.8,4.8,0.3,Not Pregnant,English,No,6.8,31-50
+P0006851,25,F,High,Urban,College+,Unemployed,Employer,Never,Moderate,21.7,0.0,0.03,Not Pregnant,English,Yes,2.5,0-30
+P0001517,32,F,High,Rural,High School,Skilled Labor,Private,Never,Moderate,25.9,2.7,0.11,Not Pregnant,English,Yes,5.8,31-50
+P0005099,39,F,High,Urban,College+,Technical,Employer,Never,Moderate,26.5,2.9,0.29,Not Pregnant,English,Yes,1.7,31-50
+P0007637,24,M,Low,Urban,Less than High School,Unskilled,Marketplace,Former,Moderate,35.3,2.9,0.13,NA,Other,No,7.1,0-30
+P0009086,50,M,Middle,Urban,High School,Service,Private,Never,Moderate,27.8,4.1,0.22,NA,English,Yes,4.5,31-50
+P0008024,15,M,Low,Rural,Less than High School,Student,Uninsured,Never,None,29.6,1.1,0.11,NA,English,Yes,12.3,0-30
+P0002393,1,M,Middle,Urban,Less than High School,Student,Employer,Never,None,29.2,0.4,0.01,NA,English,No,2.2,0-30
+P0000587,72,F,Low,Rural,High School,Retired,Medicare,Current,Moderate,32.9,8.0,0.83,NA,English,No,16.6,71+
+P0003520,73,M,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,32.6,6.6,0.66,NA,English,Yes,1.2,71+
+P0007654,8,M,High,Rural,College+,Student,Employer,Never,None,21.8,0.0,0.0,NA,English,Yes,3.5,0-30
+P0008947,39,F,Low,Urban,High School,Clerical,Uninsured,Never,Moderate,25.1,2.4,0.15,Not Pregnant,English,No,1.4,31-50
+P0000851,23,F,High,Urban,Less than High School,Service,Employer,Never,Moderate,24.9,0.4,0.0,Not Pregnant,English,Yes,1.3,0-30
+P0000336,74,F,Middle,Urban,College+,Retired,Private,Never,Moderate,35.8,5.8,0.66,NA,English,Yes,11.0,71+
+P0006635,78,F,Middle,Urban,High School,Part-time,Medicare Advantage,Former,None,24.5,4.1,0.55,NA,English,Yes,0.3,71+
+P0008973,33,F,High,Rural,High School,Service,Employer,Never,Moderate,23.8,1.3,0.04,Not Pregnant,English,Yes,24.8,31-50
+P0007494,68,F,Low,Rural,Less than High School,Retired,Private,Never,Moderate,28.0,4.7,0.46,NA,English,No,6.0,51-70
+P0002869,36,M,Middle,Rural,High School,Skilled Labor,Employer,Former,Moderate,28.1,3.6,0.26,NA,English,Yes,6.4,31-50
+P0004873,22,F,Middle,Rural,High School,Skilled Labor,Employer,Never,Heavy,20.5,2.2,0.1,Not Pregnant,Spanish,Yes,8.0,0-30
+P0003551,27,M,Middle,Urban,High School,Service,Marketplace,Never,None,22.3,0.0,0.0,NA,English,Yes,1.4,0-30
+P0003843,59,M,Low,Urban,Less than High School,Unskilled,Uninsured,Never,Heavy,22.2,5.1,0.37,NA,English,No,7.1,51-70
+P0007263,9,M,Middle,Urban,College+,Student,Employer,Never,None,25.0,0.0,0.0,NA,English,Yes,3.1,0-30
+P0005825,46,F,Low,Urban,Less than High School,Service,Medicaid,Former,Moderate,30.4,4.2,0.17,NA,English,Yes,0.3,31-50
+P0000024,33,M,Low,Rural,Less than High School,Unskilled,Uninsured,Never,Moderate,32.2,3.5,0.16,NA,English,No,1.2,31-50
+P0001454,30,M,Middle,Urban,High School,Service,Employer,Current,Heavy,24.8,4.3,0.22,NA,English,Yes,1.7,0-30
+P0001685,68,F,Middle,Urban,High School,Retired,Medicare,Never,Moderate,30.5,5.7,0.46,NA,English,No,0.2,51-70
+P0002311,33,F,High,Urban,College+,Technical,Employer,Never,Moderate,22.5,1.1,0.09,Not Pregnant,English,Yes,0.3,31-50
+P0009064,20,F,Middle,Urban,High School,Service,Marketplace,Never,None,27.5,0.8,0.02,Not Pregnant,Spanish,No,3.1,0-30
+P0009407,22,M,High,Urban,High School,Clerical,Employer,Former,Moderate,20.6,1.9,0.15,NA,English,Yes,1.9,0-30
+P0000382,48,M,Middle,Urban,High School,Clerical,Marketplace,Former,Heavy,22.2,5.0,0.28,NA,English,Yes,2.8,31-50
+P0005815,36,M,Low,Rural,Less than High School,Skilled Labor,Uninsured,Current,Moderate,21.6,3.3,0.13,NA,English,No,30.1,31-50
+P0005551,64,F,High,Urban,Less than High School,Service,Employer,Never,Moderate,29.5,4.2,0.34,NA,English,Yes,0.9,51-70
+P0009309,94,F,Low,Urban,Less than High School,Retired,Medicare,Never,Heavy,27.7,6.3,0.68,NA,Spanish,Yes,5.4,71+
+P0001619,51,M,Middle,Urban,High School,Service,Employer,Never,Moderate,34.0,5.0,0.39,NA,English,Yes,7.6,51-70
+P0000790,30,F,Low,Urban,High School,Service,Medicaid,Never,Heavy,25.7,3.2,0.16,Not Pregnant,Spanish,Yes,12.0,0-30
+P0005984,72,F,Middle,Rural,High School,Retired,Medicare,Former,Moderate,22.9,4.6,0.49,NA,English,Yes,12.0,71+
+P0008673,54,M,Low,Urban,High School,Skilled Labor,Marketplace,Never,Heavy,32.3,6.8,0.43,NA,English,Yes,21.5,51-70
+P0004476,64,F,Middle,Rural,High School,Clerical,Employer,Never,None,33.8,5.0,0.42,NA,Spanish,Yes,40.6,51-70
+P0005607,42,M,Middle,Urban,High School,Skilled Labor,Employer,Current,Moderate,27.1,3.9,0.18,NA,English,No,2.4,31-50
+P0009313,90,M,Middle,Urban,High School,Retired,Medicare,Former,Moderate,27.9,5.3,0.75,NA,English,Yes,1.4,71+
+P0005649,27,F,Low,Urban,High School,Skilled Labor,Uninsured,Current,Moderate,30.1,4.1,0.21,Pregnant,English,No,3.7,0-30
+P0006217,4,M,High,Urban,High School,Student,Employer,Never,None,15.1,1.3,0.03,NA,English,No,3.3,0-30
+P0002287,92,M,Middle,Urban,Less than High School,Part-time,Medicare,Current,Moderate,24.4,5.8,0.68,NA,English,Yes,4.4,71+
+P0009994,46,F,High,Urban,College+,Technical,Private,Never,None,19.2,1.5,0.11,NA,English,Yes,2.3,31-50
+P0007579,54,F,Low,Rural,Less than High School,Unskilled,Medicaid,Former,Heavy,27.5,5.7,0.35,NA,English,No,32.0,51-70
+P0001184,11,F,Low,Rural,Less than High School,Student,Medicaid,Never,None,24.5,1.1,0.14,NA,English,No,21.0,0-30
+P0006002,82,F,High,Urban,College+,Retired,Medicare Advantage,Never,Moderate,26.7,3.7,0.61,NA,English,Yes,6.7,71+
+P0005091,51,M,Middle,Urban,High School,Unemployed,Employer,Never,Moderate,29.7,3.2,0.27,NA,English,No,5.8,51-70
+P0002517,9,M,High,Urban,Less than High School,Student,Employer,Never,None,30.9,1.5,0.11,NA,English,Yes,23.4,0-30
+P0004123,73,F,High,Rural,High School,Retired,Medicare,Never,Moderate,29.5,4.5,0.5,NA,English,Yes,32.3,71+
+P0005522,38,M,Middle,Urban,High School,Clerical,Marketplace,Never,None,25.8,2.4,0.07,NA,English,Yes,21.1,31-50
+P0005628,80,F,High,Urban,High School,Retired,Medicare,Never,Moderate,16.5,4.2,0.49,NA,English,No,2.8,71+
+P0008361,72,M,Low,Urban,High School,Retired,Medicare Advantage,Former,Moderate,34.8,5.7,0.62,NA,Spanish,No,0.4,71+
+P0005873,26,F,Low,Urban,High School,Clerical,Uninsured,Former,Moderate,25.4,2.3,0.15,Not Pregnant,English,No,0.7,0-30
+P0008613,14,F,High,Urban,College+,Student,Private,Never,None,27.4,1.2,0.02,NA,Spanish,Yes,0.1,0-30
+P0007728,24,F,Low,Rural,High School,Skilled Labor,Medicaid,Never,Heavy,27.1,2.9,0.08,Not Pregnant,English,Yes,33.2,0-30
+P0005969,63,F,High,Urban,College+,Management,Employer,Never,Heavy,23.0,5.1,0.45,NA,English,Yes,4.7,51-70
+P0001181,10,M,Low,Rural,College+,Student,Uninsured,Never,None,24.0,0.0,0.01,NA,English,No,13.3,0-30
+P0008763,17,F,Low,Urban,High School,Student,Medicaid,Never,None,26.0,0.7,0.0,Not Pregnant,English,No,3.0,0-30
+P0008236,4,F,Middle,Urban,High School,Student,Employer,Never,None,24.8,0.3,0.0,NA,English,Yes,1.9,0-30
+P0002819,70,F,High,Urban,College+,Retired,Medicare,Former,Moderate,28.0,5.4,0.45,NA,English,Yes,1.0,51-70
+P0009965,87,F,Low,Rural,Less than High School,Retired,Medicare,Never,Moderate,22.8,4.6,0.61,NA,English,Yes,32.3,71+
+P0008704,65,M,Middle,Urban,High School,Clerical,Medicare Advantage,Former,None,25.7,5.5,0.4,NA,English,No,3.7,51-70
+P0006609,37,M,Low,Urban,Less than High School,Service,Marketplace,Never,None,22.1,0.1,0.05,NA,English,No,6.6,31-50
+P0002821,92,M,Middle,Rural,College+,Retired,Medicare,Never,Moderate,30.7,5.7,0.57,NA,English,No,3.3,71+
+P0007536,35,M,Middle,Rural,College+,Technical,Marketplace,Current,Moderate,28.8,4.1,0.15,NA,English,No,63.9,31-50
+P0002261,49,F,High,Urban,College+,Management,Private,Never,Heavy,28.3,5.0,0.33,NA,English,Yes,3.9,31-50
+P0002240,24,F,High,Urban,High School,Skilled Labor,Employer,Former,Heavy,27.5,3.8,0.08,Not Pregnant,English,Yes,4.1,0-30
+P0006022,51,M,Middle,Rural,High School,Clerical,Employer,Never,Moderate,29.0,3.1,0.24,NA,Spanish,Yes,66.9,51-70
+P0000783,16,M,Middle,Urban,Less than High School,Student,Employer,Never,None,17.4,0.8,0.0,NA,Other,No,3.3,0-30
+P0000933,68,M,Middle,Urban,High School,Retired,Medicare,Former,Moderate,28.3,5.4,0.4,NA,Other,Yes,10.9,51-70
+P0006203,22,F,Low,Urban,College+,Professional,Uninsured,Never,Moderate,27.0,1.9,0.11,Not Pregnant,Spanish,Yes,2.8,0-30
+P0002413,57,F,Middle,Rural,Less than High School,Unskilled,Employer,Never,Heavy,30.5,6.5,0.35,NA,Spanish,Yes,13.5,51-70
+P0006998,27,M,High,Rural,High School,Service,Private,Former,Moderate,20.9,0.1,0.0,NA,English,Yes,57.2,0-30
+P0009116,25,M,Low,Rural,College+,Technical,Medicaid,Never,Moderate,27.2,1.1,0.03,NA,English,No,83.2,0-30
+P0001157,32,M,High,Rural,College+,Management,Employer,Never,Moderate,24.1,1.6,0.04,NA,English,Yes,9.6,31-50
+P0008108,33,F,Middle,Urban,College+,Management,Private,Former,Moderate,25.3,3.5,0.23,Not Pregnant,English,No,5.6,31-50
+P0005806,65,M,Low,Urban,College+,Professional,Private,Never,Moderate,32.2,4.8,0.4,NA,English,No,6.1,51-70
+P0004880,48,M,Low,Rural,High School,Skilled Labor,Medicaid,Never,None,31.9,3.8,0.27,NA,English,No,6.5,31-50
+P0003310,74,M,Middle,Urban,College+,Retired,Private,Former,None,25.5,4.7,0.5,NA,English,Yes,1.4,71+
+P0008962,63,M,Middle,Rural,Less than High School,Unemployed,Employer,Former,None,22.3,4.4,0.38,NA,English,Yes,22.6,51-70
+P0001703,25,M,Middle,Urban,High School,Service,Employer,Never,Heavy,25.8,3.1,0.12,NA,English,Yes,4.7,0-30
+P0002493,38,M,High,Urban,High School,Service,Employer,Never,Moderate,27.0,2.7,0.15,NA,English,Yes,0.0,31-50
+P0003707,78,M,Middle,Rural,High School,Retired,Private,Former,Moderate,27.5,6.0,0.55,NA,Spanish,No,9.6,71+
+P0008277,37,M,Middle,Urban,High School,Skilled Labor,Marketplace,Never,Heavy,29.8,4.1,0.2,NA,Spanish,Yes,12.6,31-50
+P0000287,7,M,Middle,Urban,High School,Student,Employer,Never,None,26.6,0.7,0.03,NA,English,Yes,4.2,0-30
+P0001609,37,F,High,Urban,College+,Management,Employer,Never,None,24.8,0.5,0.0,Not Pregnant,English,Yes,9.1,31-50
+P0006632,45,F,Low,Urban,High School,Service,Medicaid,Former,Moderate,19.9,1.9,0.08,Not Pregnant,Spanish,No,4.5,31-50
+P0008279,5,M,Low,Rural,College+,Student,Uninsured,Never,None,23.3,0.0,0.0,NA,Spanish,No,20.1,0-30
+P0007316,80,F,Low,Urban,Less than High School,Retired,Medicare,Never,Moderate,27.1,4.5,0.59,NA,English,Yes,6.6,71+
+P0002253,32,F,High,Urban,High School,Skilled Labor,Employer,Never,Moderate,31.3,3.6,0.18,Not Pregnant,Spanish,Yes,3.3,31-50
+P0007416,0,F,High,Rural,College+,Student,Private,Never,None,26.8,0.4,0.04,NA,English,Yes,18.8,
+P0008366,22,F,Middle,Urban,High School,Skilled Labor,Employer,Never,None,34.3,1.9,0.17,Pregnant,Spanish,Yes,4.7,0-30
+P0001892,89,F,Low,Urban,High School,Part-time,Private,Never,Moderate,20.6,4.3,0.62,NA,English,No,4.0,71+
+P0005063,99,F,High,Urban,High School,Part-time,Medicare Advantage,Former,Moderate,31.1,7.4,0.83,NA,English,Yes,1.4,71+
+P0006121,63,F,Low,Rural,College+,Technical,Uninsured,Former,Heavy,33.1,8.1,0.61,NA,English,No,21.8,51-70
+P0000564,22,M,Middle,Urban,High School,Skilled Labor,Marketplace,Never,None,35.0,2.0,0.12,NA,English,No,0.1,0-30
+P0000292,39,M,High,Urban,College+,Management,Employer,Never,None,28.5,2.3,0.16,NA,English,Yes,1.8,31-50
+P0004717,63,F,Low,Rural,Less than High School,Service,Medicaid,Never,None,33.3,4.4,0.41,NA,English,Yes,61.8,51-70
+P0007709,14,M,Low,Rural,High School,Student,Medicaid,Never,None,26.5,1.0,0.01,NA,English,No,0.4,0-30
+P0006350,73,F,Middle,Rural,College+,Part-time,Private,Never,Moderate,33.4,5.6,0.51,NA,English,Yes,16.8,71+
+P0000170,45,F,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,30.6,2.9,0.22,Not Pregnant,Spanish,No,9.9,31-50
+P0000268,31,F,Middle,Urban,Less than High School,Skilled Labor,Employer,Former,Moderate,24.2,2.4,0.11,Not Pregnant,English,No,7.3,31-50
+P0004639,18,M,Low,Urban,High School,Service,Marketplace,Current,None,33.3,4.3,0.17,NA,English,No,5.6,0-30
+P0007078,58,M,Low,Rural,Less than High School,Unskilled,Uninsured,Former,Moderate,34.3,5.3,0.43,NA,English,No,16.7,51-70
+P0003356,79,F,Middle,Urban,Less than High School,Retired,Medicare Advantage,Former,Moderate,25.1,6.1,0.55,NA,English,No,9.7,71+
+P0008280,10,F,High,Rural,College+,Student,Employer,Never,None,26.4,1.2,0.05,NA,Other,No,125.1,0-30
+P0000316,35,M,Middle,Urban,High School,Service,Employer,Never,Moderate,27.6,2.3,0.11,NA,English,Yes,8.3,31-50
+P0006729,38,M,Middle,Rural,High School,Skilled Labor,Employer,Current,Moderate,29.3,5.1,0.26,NA,English,Yes,1.3,31-50
+P0009496,76,F,Middle,Urban,High School,Retired,Medicare,Current,None,26.0,7.1,0.64,NA,English,Yes,4.7,71+
+P0004068,51,F,Middle,Urban,High School,Service,Private,Never,Moderate,27.3,3.1,0.24,NA,English,No,2.1,51-70
+P0000246,96,F,Middle,Urban,High School,Retired,Medicare Advantage,Former,Moderate,28.7,5.1,0.61,NA,English,No,5.0,71+
+P0000253,65,M,Middle,Urban,Less than High School,Skilled Labor,Private,Former,Moderate,32.3,7.4,0.56,NA,Other,No,0.8,51-70
+P0001112,44,F,Middle,Urban,College+,Professional,Marketplace,Former,Heavy,34.8,5.9,0.33,Not Pregnant,English,Yes,2.3,31-50
+P0004802,38,F,Low,Urban,High School,Skilled Labor,Medicaid,Never,Moderate,29.0,2.3,0.13,Not Pregnant,Spanish,No,2.1,31-50
+P0001714,84,F,Middle,Rural,High School,Retired,Medicare,Never,Heavy,21.2,4.8,0.66,NA,English,Yes,27.3,71+
+P0000051,23,M,High,Urban,College+,Professional,Employer,Never,Heavy,24.6,2.0,0.12,NA,English,Yes,5.9,0-30
+P0001836,71,M,High,Rural,High School,Part-time,Medicare,Former,Moderate,23.4,4.2,0.46,NA,English,No,5.1,71+
+P0007897,25,M,Middle,Urban,High School,Clerical,Marketplace,Never,Moderate,29.8,0.9,0.08,NA,Spanish,No,7.2,0-30
+P0003384,73,M,Middle,Urban,Less than High School,Retired,Medicare,Never,Heavy,35.7,7.4,0.69,NA,English,No,2.4,71+
+P0006411,9,M,High,Urban,High School,Student,Employer,Never,None,24.7,0.1,0.0,NA,English,Yes,7.0,0-30
+P0004314,49,M,High,Urban,College+,Technical,Private,Never,Moderate,24.6,2.9,0.16,NA,English,Yes,2.1,31-50
+P0000873,54,M,Low,Rural,High School,Skilled Labor,Medicaid,Current,Moderate,27.0,5.9,0.34,NA,English,No,31.3,51-70
+P0001255,20,F,High,Urban,High School,Service,Employer,Current,None,21.8,2.0,0.07,Not Pregnant,Spanish,Yes,2.2,0-30
+P0008882,66,M,Low,Rural,High School,Retired,Medicare,Former,None,30.5,5.4,0.53,NA,English,No,7.7,51-70
+P0005852,99,F,Middle,Urban,College+,Retired,Medicare Advantage,Former,Moderate,24.0,4.1,0.58,NA,English,Yes,1.8,71+
+P0005703,30,F,Middle,Urban,High School,Clerical,Marketplace,Current,Moderate,30.5,4.2,0.13,Not Pregnant,Spanish,No,4.3,0-30
+P0008104,68,F,High,Rural,High School,Part-time,Medicare,Never,None,22.6,3.3,0.39,NA,Spanish,Yes,3.5,51-70
+P0002099,44,M,Middle,Urban,Less than High School,Unskilled,Employer,Former,Moderate,21.4,1.9,0.14,NA,Spanish,No,0.5,31-50
+P0005129,24,M,Middle,Rural,High School,Skilled Labor,Employer,Never,Moderate,20.0,0.6,0.04,NA,English,Yes,29.2,0-30
+P0000249,85,M,Low,Urban,Less than High School,Part-time,Medicare,Never,Moderate,30.8,5.7,0.73,NA,English,Yes,0.1,71+
+P0006562,75,M,Middle,Urban,High School,Retired,Medicare,Never,Moderate,23.9,3.1,0.51,NA,Spanish,Yes,0.2,71+
+P0001340,26,F,Low,Urban,High School,Clerical,Uninsured,Current,Heavy,25.0,3.2,0.22,Not Pregnant,English,No,4.7,0-30
+P0007018,61,M,Middle,Urban,High School,Service,Employer,Never,Moderate,29.0,3.9,0.32,NA,English,Yes,6.8,51-70
+P0002111,8,M,Low,Urban,High School,Student,Uninsured,Never,None,22.9,0.7,0.0,NA,English,No,2.3,0-30
+P0001570,9,M,Middle,Urban,High School,Student,Marketplace,Never,None,30.7,1.6,0.08,NA,English,No,1.0,0-30
+P0001727,20,F,Middle,Urban,High School,Service,Marketplace,Former,None,30.7,3.1,0.14,Not Pregnant,Spanish,Yes,0.4,0-30
+P0008385,19,M,Middle,Rural,High School,Service,Employer,Current,None,21.9,1.6,0.12,NA,English,Yes,11.5,0-30
+P0006941,78,F,Middle,Urban,High School,Retired,Medicare Advantage,Never,None,18.4,4.0,0.52,NA,English,Yes,0.3,71+
+P0004396,41,F,Low,Rural,College+,Technical,Marketplace,Current,Moderate,16.6,4.0,0.23,Not Pregnant,English,No,17.1,31-50
+P0002421,0,M,High,Urban,College+,Student,Employer,Never,None,16.2,1.3,0.04,NA,English,Yes,0.4,
+P0003046,27,M,Middle,Urban,Less than High School,Service,Employer,Never,Moderate,25.1,1.6,0.03,NA,English,Yes,1.6,0-30
+P0005504,16,F,Low,Rural,College+,Student,Medicaid,Never,None,25.0,0.0,0.0,Not Pregnant,Spanish,No,8.5,0-30
+P0003704,29,M,Middle,Urban,High School,Service,Marketplace,Never,Moderate,28.1,1.2,0.01,NA,English,Yes,4.4,0-30
+P0008192,42,M,Middle,Urban,High School,Service,Employer,Never,Moderate,21.7,0.8,0.08,NA,English,Yes,2.7,31-50
+P0005332,25,M,Low,Urban,High School,Service,Medicaid,Never,Moderate,31.0,2.7,0.15,NA,English,Yes,5.1,0-30
+P0009809,1,F,Low,Urban,College+,Student,Medicaid,Never,None,29.6,1.4,0.0,NA,Other,Yes,0.5,0-30
+P0000448,77,M,Middle,Urban,Less than High School,Retired,Medicare Advantage,Never,None,31.7,5.1,0.58,NA,English,No,0.2,71+
+P0007895,73,F,Middle,Rural,High School,Retired,Medicare Advantage,Never,None,28.0,3.7,0.51,NA,English,No,0.1,71+
+P0008729,47,M,Middle,Rural,College+,Professional,Employer,Former,Moderate,32.4,5.6,0.26,NA,English,No,25.1,31-50
+P0007829,36,F,Middle,Urban,High School,Service,Employer,Never,Moderate,19.3,1.5,0.1,Not Pregnant,English,Yes,3.5,31-50
+P0001769,8,M,Low,Rural,High School,Student,Medicaid,Never,None,17.7,1.5,0.12,NA,English,No,3.7,0-30
+P0006809,44,F,Low,Urban,High School,Skilled Labor,Marketplace,Never,Moderate,28.7,2.7,0.19,Not Pregnant,English,No,5.6,31-50
+P0004705,30,F,Middle,Urban,Less than High School,Skilled Labor,Marketplace,Never,Heavy,23.1,1.1,0.05,Not Pregnant,English,Yes,4.8,0-30
+P0003870,68,M,Middle,Urban,High School,Retired,Medicare,Former,Moderate,21.2,5.1,0.56,NA,English,Yes,5.2,51-70
+P0001656,72,F,Middle,Rural,High School,Retired,Medicare,Never,Moderate,29.2,5.5,0.62,NA,English,Yes,1.1,71+
+P0003188,28,M,Low,Urban,Less than High School,Service,Uninsured,Current,Heavy,28.4,5.6,0.16,NA,English,Yes,6.3,0-30
+P0000684,31,M,Middle,Rural,High School,Skilled Labor,Employer,Current,None,22.6,3.1,0.13,NA,English,No,1.4,31-50
+P0004171,88,F,Middle,Rural,College+,Retired,Private,Never,Moderate,23.8,4.3,0.63,NA,English,No,16.8,71+
+P0004478,75,F,High,Urban,College+,Retired,Private,Never,Moderate,21.7,2.8,0.43,NA,English,Yes,13.0,71+
+P0000462,78,M,Low,Urban,High School,Part-time,Medicare,Current,Moderate,32.0,7.5,0.7,NA,Spanish,Yes,17.6,71+
+P0005765,94,M,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,27.0,4.5,0.69,NA,English,No,10.9,71+
+P0007523,43,M,Low,Rural,High School,Clerical,Medicaid,Current,None,36.0,4.4,0.27,NA,English,No,4.1,31-50
+P0004503,89,M,High,Urban,College+,Part-time,Medicare,Former,Moderate,30.2,6.3,0.71,NA,English,Yes,3.3,71+
+P0009710,85,F,Low,Urban,Less than High School,Part-time,Medicare Advantage,Never,Moderate,34.0,5.2,0.67,NA,English,Yes,5.7,71+
+P0000319,1,M,Low,Urban,Less than High School,Student,Medicaid,Never,None,24.7,0.0,0.02,NA,English,Yes,5.3,0-30
+P0001146,56,F,Middle,Urban,High School,Service,Marketplace,Never,Heavy,34.9,6.0,0.37,NA,English,No,3.2,51-70
+P0005095,59,M,Middle,Rural,College+,Technical,Marketplace,Never,Moderate,33.1,4.0,0.38,NA,English,Yes,30.0,51-70
+P0001394,76,F,High,Urban,College+,Part-time,Medicare Advantage,Never,Heavy,17.6,6.5,0.57,NA,Other,Yes,1.2,71+
+P0006624,94,M,Low,Rural,Less than High School,Retired,Medicare,Former,Moderate,29.5,5.6,0.7,NA,English,No,0.2,71+
+P0001502,24,M,High,Urban,College+,Technical,Private,Never,Moderate,25.9,1.2,0.11,NA,English,Yes,3.5,0-30
+P0006409,25,F,Middle,Urban,High School,Service,Marketplace,Former,None,31.3,3.4,0.24,Not Pregnant,English,Yes,3.0,0-30
+P0000377,31,F,Middle,Urban,Less than High School,Service,Employer,Former,None,24.5,1.6,0.1,Not Pregnant,English,Yes,1.4,31-50
+P0000411,23,F,High,Urban,High School,Clerical,Employer,Never,Moderate,21.7,1.0,0.0,Pregnant,Spanish,Yes,5.2,0-30
+P0001661,1,F,Middle,Urban,High School,Student,Marketplace,Never,None,27.9,0.3,0.0,NA,Spanish,Yes,1.1,0-30
+P0003152,36,F,Middle,Urban,College+,Management,Marketplace,Never,Heavy,25.3,4.1,0.23,Not Pregnant,English,Yes,4.2,31-50
+P0001624,40,F,Low,Urban,Less than High School,Unskilled,Uninsured,Never,Moderate,33.8,3.7,0.12,Not Pregnant,English,No,7.6,31-50
+P0005610,32,M,Middle,Urban,High School,Service,Private,Current,Moderate,22.8,2.5,0.16,NA,English,Yes,4.4,31-50
+P0008533,54,M,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,25.1,2.6,0.22,NA,English,No,0.8,51-70
+P0005803,42,M,High,Urban,Less than High School,Skilled Labor,Employer,Never,Moderate,26.6,3.6,0.26,NA,English,Yes,2.0,31-50
+P0005307,93,M,Middle,Urban,Less than High School,Retired,Medicare,Never,Moderate,30.1,5.3,0.65,NA,English,No,4.8,71+
+P0007087,24,M,Middle,Urban,High School,Skilled Labor,Employer,Never,None,22.8,1.3,0.01,NA,Spanish,No,0.3,0-30
+P0008898,3,F,Low,Urban,High School,Student,Medicaid,Never,None,28.0,1.0,0.05,NA,English,Yes,0.7,0-30
+P0007489,29,F,Middle,Urban,High School,Service,Private,Never,Moderate,27.6,2.0,0.17,Not Pregnant,English,Yes,0.1,0-30
+P0009616,46,M,Middle,Urban,High School,Unemployed,Employer,Never,Moderate,24.7,2.1,0.08,NA,English,Yes,1.3,31-50
+P0009218,26,F,Middle,Rural,High School,Skilled Labor,Employer,Former,None,20.7,0.7,0.0,Not Pregnant,English,No,43.3,0-30
+P0001673,73,F,High,Urban,College+,Part-time,Private,Never,Heavy,28.9,5.9,0.52,NA,English,Yes,8.7,71+
+P0002359,28,M,High,Urban,College+,Technical,Employer,Never,Moderate,27.6,1.6,0.05,NA,English,Yes,1.3,0-30
+P0008468,22,F,Middle,Urban,High School,Clerical,Marketplace,Current,Heavy,30.5,5.3,0.24,Pregnant,English,Yes,12.7,0-30
+P0000275,77,F,High,Urban,College+,Retired,Medicare,Current,Moderate,28.5,5.8,0.59,NA,English,Yes,0.5,71+
+P0002474,51,M,Low,Rural,Less than High School,Unemployed,Medicaid,Former,Heavy,29.2,5.8,0.39,NA,English,No,3.8,51-70
+P0005490,47,F,Middle,Rural,Less than High School,Unskilled,Marketplace,Former,Moderate,30.6,6.4,0.3,NA,English,Yes,26.2,31-50
+P0004772,59,M,Low,Urban,College+,Management,Uninsured,Current,None,24.8,4.3,0.26,NA,Spanish,No,4.0,51-70
+P0002108,21,F,Low,Urban,Less than High School,Skilled Labor,Medicaid,Never,None,26.0,1.4,0.12,Not Pregnant,Spanish,Yes,0.6,0-30
+P0007501,31,F,Low,Rural,Less than High School,Unskilled,Uninsured,Former,Moderate,27.8,2.4,0.13,Not Pregnant,Spanish,No,2.9,31-50
+P0004415,100,F,Middle,Urban,Less than High School,Retired,Medicare,Former,Moderate,28.3,5.0,0.78,NA,English,No,8.2,71+
+P0008139,62,F,Middle,Rural,High School,Clerical,Marketplace,Never,None,28.3,3.9,0.41,NA,Spanish,No,1.5,51-70
+P0008661,24,M,Middle,Urban,Less than High School,Unskilled,Marketplace,Never,Moderate,24.5,0.0,0.0,NA,Spanish,Yes,1.2,0-30
+P0008240,23,F,Low,Urban,Less than High School,Unskilled,Uninsured,Never,Moderate,32.7,2.2,0.1,Not Pregnant,English,Yes,6.4,0-30
+P0002418,23,F,Middle,Rural,Less than High School,Service,Employer,Never,None,23.1,0.6,0.08,Not Pregnant,English,Yes,4.3,0-30
+P0008772,22,F,Low,Rural,Less than High School,Unskilled,Medicaid,Never,Moderate,34.5,2.0,0.14,Not Pregnant,English,Yes,22.8,0-30
+P0002237,57,F,Low,Rural,High School,Clerical,Marketplace,Never,Moderate,25.5,3.2,0.25,NA,English,Yes,39.2,51-70
+P0003768,38,F,High,Urban,College+,Technical,Private,Never,Moderate,24.9,1.3,0.06,Not Pregnant,Other,Yes,6.7,31-50
+P0009792,1,F,Low,Rural,High School,Student,Marketplace,Never,None,31.8,1.9,0.08,NA,Spanish,No,11.5,0-30
+P0009990,52,F,Middle,Rural,Less than High School,Unskilled,Private,Never,Moderate,29.7,3.5,0.27,NA,English,No,24.3,51-70
+P0009966,68,F,Middle,Rural,College+,Part-time,Medicare,Never,Moderate,29.0,4.4,0.44,NA,English,Yes,16.9,51-70
+P0007324,79,F,Low,Rural,Less than High School,Retired,Medicare,Former,None,34.0,6.5,0.7,NA,English,No,8.9,71+
+P0001384,16,F,Middle,Urban,High School,Student,Employer,Never,None,22.9,0.1,0.0,Not Pregnant,English,Yes,2.4,0-30
+P0003102,87,F,Middle,Rural,College+,Part-time,Medicare Advantage,Never,Moderate,28.7,4.3,0.64,NA,English,Yes,20.5,71+
+P0003922,40,M,Middle,Rural,College+,Management,Marketplace,Former,None,21.0,1.7,0.0,NA,English,Yes,0.0,31-50
+P0006686,13,M,Low,Rural,High School,Student,Uninsured,Never,None,18.2,0.9,0.0,NA,English,No,6.6,0-30
+P0003195,31,M,Middle,Urban,Less than High School,Service,Employer,Never,None,31.5,2.3,0.1,NA,English,Yes,8.5,31-50
+P0001942,56,M,Low,Urban,Less than High School,Skilled Labor,Uninsured,Never,Moderate,18.5,2.5,0.23,NA,English,No,5.1,51-70
+P0007714,42,F,Low,Urban,High School,Skilled Labor,Medicaid,Current,Moderate,30.5,5.4,0.33,Not Pregnant,English,Yes,4.8,31-50

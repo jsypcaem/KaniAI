@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Logo-derived palette: Deep Blue + Cyan/Teal + Lime Green */
+    --background: 200 20% 98%;
+    --foreground: 210 40% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 14%;
+    --primary: 204 75% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 65% 93%;
+    --secondary-foreground: 174 80% 28%;
+    --muted: 200 15% 94%;
+    --muted-foreground: 210 15% 45%;
+    --accent: 174 85% 36%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 200 15% 89%;
+    --input: 200 15% 89%;
+    --ring: 204 75% 38%;
+    --chart-1: 204 75% 38%;
+    --chart-2: 174 85% 36%;
+    --chart-3: 82 55% 48%;
+    --chart-4: 262 52% 55%;
+    --chart-5: 0 84% 60%;
+    --radius: 0.625rem;
+    --sidebar-background: 200 20% 97%;
+    --sidebar-foreground: 210 30% 26%;
+    --sidebar-primary: 204 75% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 174 30% 94%;
+    --sidebar-accent-foreground: 210 30% 14%;
+    --sidebar-border: 200 15% 89%;
+    --sidebar-ring: 204 75% 38%;
+    /* ESI Color Tokens */
+    --esi-1-emergent: 0 90% 56%;
+    --esi-2-urgent: 25 92% 48%;
+    --esi-3-semi-urgent: 47 96% 53%;
+    --esi-4-non-urgent: 142 71% 45%;
+    --esi-5-non-emergent: 217 91% 60%;
+  }
+  .dark {
+    --background: 215 25% 8%;
+    --foreground: 200 15% 95%;
+    --card: 215 20% 11%;
+    --card-foreground: 200 15% 95%;
+    --popover: 215 20% 11%;
+    --popover-foreground: 200 15% 95%;
+    --primary: 204 70% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 174 40% 16%;
+    --secondary-foreground: 174 60% 70%;
+    --muted: 215 15% 16%;
+    --muted-foreground: 200 10% 60%;
+    --accent: 174 70% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 215 15% 18%;
+    --input: 215 15% 18%;
+    --ring: 204 70% 52%;
+    --chart-1: 204 70% 52%;
+    --chart-2: 174 70% 45%;
+    --chart-3: 82 50% 55%;
+    --chart-4: 262 55% 62%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 215 25% 7%;
+    --sidebar-foreground: 200 15% 92%;
+    --sidebar-primary: 204 70% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 15% 14%;
+    --sidebar-accent-foreground: 200 15% 92%;
+    --sidebar-border: 215 15% 18%;
+    --sidebar-ring: 204 70% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Static geometric pattern utilities */
+@layer utilities {
+  .pattern-hex {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='52' viewBox='0 0 60 52' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l25.98 15v30L30 60 4.02 45V15z' fill='none' stroke='%23ffffff' stroke-width='0.5' opacity='0.06'/%3E%3C/svg%3E");
+  }
+  .pattern-circuit {
+    background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40h20m0 0v-20m0 20h20m0 0v20m0-20h20m0 0v-20m0 20h20' fill='none' stroke='%23ffffff' stroke-width='0.5' opacity='0.04'/%3E%3Ccircle cx='20' cy='40' r='2' fill='%23ffffff' opacity='0.06'/%3E%3Ccircle cx='40' cy='40' r='2' fill='%23ffffff' opacity='0.06'/%3E%3Ccircle cx='60' cy='40' r='2' fill='%23ffffff' opacity='0.06'/%3E%3C/svg%3E");
+  }
+  .pattern-grid-dots {
+    background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .pattern-diagonal {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 10px,
+      currentColor 10px,
+      currentColor 10.5px
+    );
+  }
+  .pattern-cross-grid {
+    background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='18' y='12' width='4' height='16' rx='1' fill='%23ffffff' opacity='0.03'/%3E%3Crect x='12' y='18' width='16' height='4' rx='1' fill='%23ffffff' opacity='0.03'/%3E%3C/svg%3E");
+  }
+}
+
+/* Stagger delays */
+@layer utilities {
+  .stagger-1 { animation-delay: 50ms; }
+  .stagger-2 { animation-delay: 100ms; }
+  .stagger-3 { animation-delay: 150ms; }
+  .stagger-4 { animation-delay: 200ms; }
+  .stagger-5 { animation-delay: 250ms; }
+  .stagger-6 { animation-delay: 300ms; }
+  .stagger-7 { animation-delay: 350ms; }
+  .stagger-8 { animation-delay: 400ms; }
+
+  /* Initially hidden for forwards fill */
+  .animate-hidden { opacity: 0; }
+
+  /* Hinge-style input focus glow */
+  .input-glow:focus-within {
+    box-shadow: 0 0 0 3px hsl(204 75% 38% / 0.12);
+    border-color: hsl(204, 75%, 55%);
+  }
+  .input-glow-teal:focus-within {
+    box-shadow: 0 0 0 3px hsl(174 85% 36% / 0.12);
+    border-color: hsl(174, 85%, 45%);
+  }
+
+  /* Card hover lift */
+  .card-lift {
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Button press (tactile mobile feel) */
+  .btn-press:active {
+    transform: scale(0.97);
+  }
+
+  /* Animated bar growth for charts */
+  .bar-animate {
+    animation: bar-grow 0.8s ease-out forwards;
+  }
+}
